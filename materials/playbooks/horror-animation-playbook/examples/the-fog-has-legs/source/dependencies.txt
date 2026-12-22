@@ -1,0 +1,7 @@
+Runtime checklist (plain text, not a pip requirements file)
+macOS on a Mac with a Metal GPU, tested on Apple silicon
+Apple Command Line Tools for Xcode with clang++ (C++17), Metal, Foundation, CoreText, CoreGraphics
+Python 3.9+ with its standard library
+FFmpeg and ffprobe with libx264 and native AAC, plus h264_videotoolbox for optional hardware encoding
+cwebp from the WebP tools
+No Python packages, network access, paid credits, downloaded fonts or other assets required for rendering

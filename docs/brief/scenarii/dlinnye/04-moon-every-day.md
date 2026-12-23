@@ -2,7 +2,7 @@
 
 **По-русски:** Луна каждый день на тысячу километров ближе
 
-**Длинный 04** · **Длина:** 16:21 · **Слов по-английски:** 2131 · **Факты проверены:** 2026-12-23
+**Длинный 04** · **Длина:** 16:14 · **Слов по-английски:** 2119 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -37,7 +37,7 @@
 
 **Двести пятидесятый.** Земля под ногами поднимается и опускается дважды в день. Она всегда это делала, на локоть, и ты не замечал. Теперь — на семь метров.
 
-**Трёхсотый.** На плато, на самой старой скале материка. История настоящего проводника: король назначает его, платит двадцать фунтов в год, и один человек водил людей пятьдесят шесть лет.
+**Трёхсотый.** На плато, на самой старой скале материка. История настоящего проводника: его назначает король, и один человек водил людей по пескам пятьдесят шесть лет — и всегда шёл первым.
 
 **Триста двадцатый.** Дальше на поверхности остаться нельзя, и мы честно говорим: сюда ты дойти не можешь, смотри снаружи.
 
@@ -72,16 +72,16 @@ You know the Moon better than you know your own family. She's your boss. She say
 **Слышно:** весёлые голоса, чайки. Щелчок. Щелчок. пауза 2 с
 
 ```text
-Day thirty. Three hundred and fifty-four thousand kilometers. And nothing's wrong.
+Day thirty. Three hundred and fifty-four thousand kilometers.
 It's been this close before, you know. The Moon's path isn't a perfect circle. A few times a year, she swings in to about this distance. The newspapers call it a supermoon, and people go outside and take terrible photos of it.
-It's the same tonight. The whole seafront's out there with their arms up.
+It's the same tonight. The whole town's down on the beach with their arms up.
 You try the pea. It still works. There's just a thin bright line showing around the edge.
-The tides are a quarter bigger. So the sea goes out a bit farther, and you can show people places you've never been able to show anyone. You've never had so many bookings.
+The tides are a quarter bigger. So the sea goes out a bit farther, and you can show people places you've never been able to show anyone. It also comes back faster. You leave that off the poster.
 Honestly? It's the best month you've ever had.
 The next one's shorter.
 ```
 
-### 2:20 · Day one hundred
+### 2:21 · Day one hundred
 
 **На экране:** набережная: в полдень вода на ступенях кафе, стулья плавают; через шесть часов те же ступени сухие, а яхты лежат на дне гавани набок. Ускоренно: море дышит туда-сюда. Ночь светлая, как пасмурный день: человек читает газету на балконе, птицы поют в три часа. Календарь: художник зачёркивает строчки.
 
@@ -97,7 +97,7 @@ And the month is shrinking. The closer she gets, the faster she has to go around
 It isn't a good year to be a person who makes calendars.
 ```
 
-### 3:43 · Day one hundred and fifty
+### 3:45 · Day one hundred and fifty
 
 **На экране:** рассвет, отлив до горизонта. Сорок человек идут по дну: ил блестит, якорь выше человека, ржавая машина, остов деревянного корабля с рёбрами, рыба в лужах. Ветки за спиной уходят точками. Старик нагибается за монетой. На горизонте тонкая белая черта — она растёт. Бег. Туман, колокол, каменные ступени острова в водорослях. Рука тянет последнего на ступень, и под ним проходит вода.
 
@@ -106,7 +106,7 @@ It isn't a good year to be a person who makes calendars.
 ```text
 Day one hundred and fifty. There's an island off your coast, twenty-two kilometers out. All your life, you've gone there on the ferry.
 This morning, there isn't any sea.
-Forty people are waiting on the beach. You look at your tables. You do the sum again. If you leave now, and nobody stops, you can walk there.
+Forty people are waiting on the beach. You look at your tables. You do the math again. If you leave now, and nobody stops, you can walk there.
 Nobody has done that for eight thousand years. Back then the sea was lower, and it was just a hill.
 You go past an anchor, taller than you are. Past a car, and you decide not to think about how that got there. Past the ribs of a wooden ship, with crabs living in them. Every hundred meters, you push a branch into the mud. Always leave a way back.
 Three hours in, an old man at the end of the line bends down. He's found a coin. He wants to show you whose head is on it.
@@ -117,7 +117,7 @@ There's fog. You can't see the island. But somebody over there is ringing the ch
 You're the last one up the steps. The water goes past underneath your boots, brown and very fast, and it's full of your branches.
 ```
 
-### 5:39 · Day one hundred and ninety-two
+### 5:41 · Day one hundred and ninety-two
 
 **На экране:** Луна вдвое шире: в пальцах уже не горошина, а пуговица. По земле бежит чёткая лунная тень с цветами: видно, что куртка жёлтая. Карта берега: прибрежные города гаснут, огни уходят вглубь. Твой городок: на ступенях ратуши водоросли. Ты стоишь на холме в сорока километрах от старого берега, и по долине к тебе идёт море.
 
@@ -128,12 +128,12 @@ Day one hundred and ninety-two. Halfway. You could draw a line through the middl
 The pea's no use anymore. She's twice as wide as she was. You take a button off your coat, and that just about covers her.
 You can see colors at night now. That's a strange thing to notice. Moonlight was always gray. It was only because there wasn't enough of it.
 And the tide's eight times what it used to be.
-There aren't any seaside towns. There's no point in saying it more politely. London, Mumbai, Shanghai, New York, twice a day, the ocean walks in, looks around, and walks out again. And every time, it takes something with it. So everybody's moved uphill, and then they've moved uphill again.
+There aren't any seaside towns anymore. There's no nice way to say it. London, Mumbai, Shanghai, New York, twice a day, the ocean walks in, looks around, and walks out again. And every time, it takes something with it. So everybody's moved uphill, and then they've moved uphill again.
 You used to walk out to meet the sea. You had to go eleven kilometers. Now you sit on a hill, forty kilometers inland, with your boots off.
 And it comes to you.
 ```
 
-### 6:52 · Day two hundred and twenty
+### 6:53 · Day two hundred and twenty
 
 **На экране:** Луна в небе, к ней — облако спичек-ракет всех времён, приклеенных рядами; все зажигаются разом — и ничего; крупно рядом: волосок, который растёт быстрее. Плакат на стене сарая: серебряный корабль, улыбки, «Two days, one way» (без марок). Холм: человек с билетом в руке, твои таблицы на коленях, палец ползёт до последней строки. Билет рвётся пополам.
 
@@ -147,14 +147,14 @@ It's a shorter trip than it used to be, less than half. A company puts up poster
 A man comes up your hill with a ticket. It cost him everything he had. It isn't for him, it's for his daughter. He wants to know what you think. You're the person with the tables.
 You've got them on your knees. You run your finger down the column, all the way to the last page.
 "Don't," you say.
-He looks up at her. "So she's going to hit us."
-"No," you say. "She isn't. But I wouldn't want to be on her."
+He looks up at the Moon. "So it's going to hit us."
+"No," you say. "It isn't. But I wouldn't want to be standing on it."
 He stands there for a while. Then he tears it in half.
 ```
 
-### 8:20 · Day two hundred and fifty
+### 8:22 · Day two hundred and fifty
 
-**На экране:** поле; горизонт медленно наклоняется; колодец то переливается, то пересыхает; рельсы изгибаются волной. Вид сбоку: сама суша поднимается и опускается, как грудь спящего. Ио: рыжая луна Юпитера в фонтанах вулканов. Солнечное затмение среди дня: Луна втрое шире Солнца, полчаса ночи, звёзды.
+**На экране:** поле; горизонт медленно наклоняется; колодец то переливается, то пересыхает; по сухой земле идёт трещина, забор сдвигается на шаг, чашки едут по полке. Вид сбоку, ускоренно: сама суша поднимается и опускается, как грудь спящего. Ио: рыжая луна Юпитера в фонтанах вулканов. Солнечное затмение среди дня: Луна втрое шире Солнца, полчаса ночи, звёзды.
 
 **Слышно:** стон камня на самом низу слышимого. Собаки ложатся на землю за минуту до каждого подъёма. пауза 3 с
 
@@ -163,12 +163,12 @@ Day two hundred and fifty. A hundred and thirty-four thousand kilometers. And th
 There's something you were never told about the ground. It has tides, too. It always did. Twice a day, for your whole life, the floor under your bed has been going up about a foot, and then back down. Your house went up with it. So did your street. So nobody ever noticed.
 Now it's seven meters.
 You notice.
-Wells overflow, and an hour later they're dry. Railway lines bend like a rope. And every time rock bends, it gets a little warmer. Try it with a paper clip. Bend it back and forth, quickly, and then touch it to your lip.
+Wells overflow in the morning, and by lunchtime they're dry. Old cracks in the ground start to slip, and the cups walk along the shelf. And every time rock bends, it gets a little warmer. Try it with a paper clip. Bend it back and forth, quickly, and then touch it to your lip.
 There's a moon next to Jupiter that gets squeezed like that. It's called Io. It has more than four hundred volcanoes, and it's never quiet.
-Up here, a month is less than six days long. And in the middle of some of those days, she slides across the Sun, and it's night for half an hour. The birds go to sleep, and then they wake up, and they've stopped complaining about it.
+Back on Earth, a month is less than six days long now. And in the middle of some of those days, she slides across the Sun, and it's night for half an hour. The birds go to sleep, and then they wake up, and they've stopped complaining about it.
 ```
 
-### 9:47 · Day three hundred
+### 9:54 · Day three hundred
 
 **На экране:** высокое каменное плато, тысячи палаток, привязанных к скале. Луна — как большой грецкий орех на вытянутой руке, видно горы на её краю. Ты ведёшь людей цепочкой: втыкаешь ветки. Рассказ: залив в Англии, старый человек с посохом идёт впереди шестисот человек по мокрому песку, за ним — ветки лавра (со спины, фигуры мелкие).
 
@@ -176,18 +176,16 @@ Up here, a month is less than six days long. And in the middle of some of those 
 
 ```text
 Day three hundred. If you want to cover her now, you need a walnut.
-You're on a high plateau, in the middle of the continent, on some of the oldest rock there is. Old rock's stiff. It bends the least. There are nine thousand people up here. When the ground's going down, you walk. When it's coming up, you sit, and hold on to each other.
+You're on a high plateau, in the middle of the continent, on some of the oldest rock there is. Old rock's stiff. It bends the least. There are nine thousand people up here. The shaking comes with the rising ground. So when it's going down, you walk. When it's coming up, you sit, and hold on to each other.
 They follow you. You're the one with the tables.
-One night, somebody asks if yours was ever a real job. It is, you tell them. There's a bay in England called Morecambe Bay. The sands there have been drowning people for as long as anyone's kept count. So for about five hundred years, the King or the Queen has appointed a guide.
-It pays twenty pounds a year. It used to be fifteen. It does come with a cottage.
-One of them was a fisherman, and he got the job in 1963. The day before every walk, he went out by himself. He tested the sand with a stick, and he marked the safe way with branches of laurel. And the next day, he'd lead people over. Sometimes six hundred of them at once. Once, a prince, in a carriage with horses.
-He did that for fifty-six years. When he stopped, he was eighty-six.
+One night, somebody asks if yours was ever a real job. It is, you tell them. There's a bay in England, Morecambe Bay, where the sands have been drowning people for as long as anyone's kept count. So for about five hundred years, the King or the Queen has appointed a guide.
+One of them was a fisherman. The day before every walk, he went out by himself. He tested the sand with a stick, and he marked the safe way with branches of laurel. And the next day, he'd lead people over. Sometimes six hundred of them at once. He did that for fifty-six years.
 What was he like? somebody asks.
 You say, he always went first.
 Then you get up, because the ground's going down, and you pick up your branches.
 ```
 
-### 11:37 · Day three hundred and twenty
+### 11:30 · Day three hundred and twenty
 
 **На экране:** ты стоишь на краю плато, небо над горизонтом красное снизу. Камера мягко отрывается от плеча героя и впервые за фильм уходит вверх, всё выше, пока вся Земля не помещается в кадр: ночная сторона в красных трещинах. Горошина плывёт рядом в невесомости. На щелчке счётчика — `64,000 km`.
 
@@ -196,13 +194,13 @@ Then you get up, because the ground's going down, and you pick up your branches.
 ```text
 Day three hundred and twenty.
 This is where I have to be honest with you.
-About now, more heat is coming up out of the ground than comes down from the Sun. The oldest rock there is won't help you with that. I can't leave you standing there and tell you it's going to be all right.
-So come up here. Take my hand. Bring the pea.
-From now on, we're only watching.
+Somewhere around now, as much heat is coming up out of the ground as comes down from the Sun. The oldest rock there is won't help you with that.
+There's nowhere left to walk to. Not for you, and not for the nine thousand.
+So from here on, we watch from above. Bring the pea.
 And you still want to know, don't you? You've got a number in your head. You want to see it hit.
 ```
 
-### 12:23 · Day three hundred and forty-two
+### 12:15 · Day three hundred and forty-two
 
 **На экране:** Земля и Луна в одном кадре, рядом. Луна медленно догоняет поверхность — и замирает над одним местом: под ней гора воды стоит неподвижно. Затем Луна обгоняет Землю: восход на западе. Марс: рыжая пустыня, маленькая неровная луна быстро встаёт не с той стороны.
 
@@ -219,7 +217,7 @@ And it's getting closer. About two centimeters a year. In twenty million years, 
 This isn't only a story. It's already happening, next door.
 ```
 
-### 13:51 · Day three hundred and sixty-six
+### 13:43 · Day three hundred and sixty-six
 
 **На экране:** Луна закрывает полнеба, трещины светятся. Ближняя сторона начинает падать быстрее дальней: шар вытягивается в каплю; камни отрываются, как песок с ладони. Никакого взрыва. Поток огибает Землю, замыкается; за день нить становится дугой, дуга — кольцом. Счётчик останавливается на `18,400 km` и гаснет.
 
@@ -232,11 +230,11 @@ Day three hundred and sixty-six. Eighteen thousand kilometers. Look at the side 
 Today, Earth pulls harder than she does.
 There's no crash. There's no explosion. She opens up. Rocks lift off her, slowly, like sand off the palm of your hand. The near side slides ahead. The far side falls behind. In a few hours, she's an egg. By the evening, she's a river.
 The river goes all the way around, and it meets itself.
-And that's the end of the Moon. She never touched us.
+And that's the end of the Moon. She never got here in one piece.
 We have a ring.
 ```
 
-### 15:01 · Much later
+### 14:53 · Much later
 
 **На экране:** ускоренное время: красная Земля темнеет, покрывается облаками, долгие дожди, первый океан. Кольцо бледнеет; за его внешним краем пыль собирается в комок, комок — в маленький круглый шар. Берег. Крошечная волна доходит «по щиколотку». Мокрый песок, отлив, цепочка незнакомых следов. Кто-то стоит спиной к нам; силуэт не разобрать. Он закрывает один глаз и поднимает руку. В пальцах — что-то маленькое. Фокус уходит на новую луну. Чёрный экран.
 
@@ -248,7 +246,7 @@ The ground cools down. It rains, and it goes on raining for longer than there ha
 Look at the ring. It's thinner. Most of it has come down. But some of the dust drifted outward, past the line where Earth can pull it apart. And out there, in the quiet, one grain touches another grain. And they stay together.
 It's worked before. That's how we got the first one. Something hit the young Earth, and there was a ring, and the ring became the Moon.
 This one's smaller. But she pulls on the sea, just a bit.
-The first tide comes in. It's about as high as your ankle. And then it goes out again, and it leaves the sand wet.
+And the tide comes in. It's only about as high as your ankle. And then it goes out again, and it leaves the sand wet.
 And one night, somebody walks out there, to see how far you can go.
 They stop. They look up.
 They close one eye.
@@ -263,7 +261,7 @@ And they hold up something small.
 | Размер, прилив и месяц по дням: 100-й — ×2,5 и 18 дней; 192-й — вдвое шире, ×8; 250-й — ×23 и 5,7 дня; 300-й — 27 мм на вытянутой руке, ×94 | наш расчёт: `src/analiz/raschyoty_whatif.py luna`; прилив обратен кубу расстояния |
 | Так близко Луна подходит и сама: в перигее около 356 500 км | NASA, supermoon |
 | Суша тоже поднимается дважды в день, примерно на 30–40 см; в 23 раза больше — 7–9 м | Википедия, Earth tide; наш расчёт |
-| С 320-го дня жар из недр сильнее Солнца | наш расчёт по приливному нагреву; порядок величины |
+| Примерно с 320-го дня жар из недр сравним с солнечным | наш расчёт по приливному нагреву; порядок величины |
 | День 342, 42 164 км — Луна висит неподвижно, дальше встаёт на западе | наш расчёт; Википедия, Geosynchronous orbit |
 | Фобос встаёт на западе, обращается за 7 ч 39 мин, приближается примерно на 2 см в год и через 20–40 млн лет станет кольцом | Black, Mittal, Nature Geoscience, 2015; Википедия, Phobos |
 | День 366, 18 400 км — предел Роша | наш расчёт; Википедия, Roche limit |

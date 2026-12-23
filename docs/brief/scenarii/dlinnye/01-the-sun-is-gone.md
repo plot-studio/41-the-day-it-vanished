@@ -2,7 +2,7 @@
 
 **По-русски:** Солнце исчезло. Сколько ты продержишься?
 
-**Длинный 01** · **Длина:** 17:12 · **Слов по-английски:** 2258 · **Факты проверены:** 2026-12-23
+**Длинный 01** · **Длина:** 17:13 · **Слов по-английски:** 2261 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -75,7 +75,7 @@ The Moon was up. A second later, it goes out, too. It never had any light of its
 Street lamps click on by themselves. Every dog in town starts barking at once.
 Now look at your coffee. It isn't even shaking. That's strange, because the biggest thing that ever happened to this planet just happened. For four and a half billion years, Earth has been going around something. Now there's nothing to go around. So it leaves. In a straight line, thirty kilometers every second. The same speed as yesterday, just without the curve. You can't feel a thing.
 You can watch it, though. The planets are mirrors, like the Moon. They're just farther away, so the news hasn't reached them yet.
-Jupiter shines for another hour and a bit, as if nothing happened. Then somebody switches it off.
+Jupiter shines for a little over an hour, as if nothing happened. Then somebody switches it off.
 An hour after that, Saturn.
 And then the sky is finished. Everything that's still shining up there has its own fire.
 Down here, almost nothing does.
@@ -90,26 +90,26 @@ Down here, almost nothing does.
 ```text
 Day three. And honestly? It isn't that bad.
 It's like one long winter night. The lights work. The heating works. The shops are open, and everyone in line is telling everyone else where they were when it happened.
-Why isn't the whole planet frozen already? Because it's big, and it's been soaking up heat for months. The oceans most of all. Now they're giving it back. Think of a bath with the tap turned off and the plug pulled out. It's still warm. It just isn't getting any warmer.
-By the end of the first week, the average temperature on Earth is eighteen below zero. In Cairo and in Miami, people are standing in the street, taking pictures of ice.
+Why isn't the whole planet frozen already? Because it's big, and it's been soaking up heat for months. The oceans most of all. Now they're giving it back. Think of a bathtub with the faucet off and the plug pulled out. It's still warm. It just isn't getting any warmer.
+By the end of the first week, the average temperature on Earth is zero Fahrenheit. That's minus eighteen Celsius. In Cairo and in Miami, people are standing in the street, taking pictures of ice.
 You put your hand on the radiator. How long is that going to last?
 Depends what's behind it. And here's where it gets uncomfortable.
 Coal? That's an old forest. Old sunshine, pressed flat. So is gas. So is oil. They'll burn, as long as somebody keeps digging.
 Wind? Wind is air moving from warm places to cold places. No Sun, no warm places. In a few weeks, the turbines are standing still.
 Rivers? The Sun carried that water up into the mountains. Now it stays there, as ice.
 Nearly everything you've ever plugged in was running on that one star.
-Only two things on this planet never needed it. One is uranium. The other one's right under your feet.
-And that's why you get to stay in this story. You live in Iceland.
+Only two big sources never needed it. One is uranium. The other one's right under your feet.
+Most houses won't make it. So let's put you in one that might. Iceland.
 ```
 
-### 4:25 · Day sixteen
+### 4:26 · Day sixteen
 
 **На экране:** теплица изнутри: ряды помидоров, золотой свет ламп, за стеклом чёрный снег и мигалка полицейской машины. Мировая картинка: поля, трава, зелёная вода гаснут до серого. Кухня: три чайника кипят, рядом тарелка с одним ужином. Пульт завода: рука тянет рычаг, километр печей гаснет. Лампы загораются в гаражах, в пустом бассейне, на трибунах стадиона.
 
 **Слышно:** капли полива, шорох листьев. Три чайника свистят разными нотами и мешают голосу. Щелчок рычага, гул завода уходит вниз. пауза 2 с
 
 ```text
-You grow tomatoes. That's your job. You work in a glasshouse next to a hot spring. The ground boils the water, the water heats the house, the steam turns a turbine, and the turbine runs the lamps.
+You grow tomatoes. That's your job. You work in a greenhouse next to a hot spring. The ground boils the water, the water heats the house, the steam turns a turbine, and the turbine runs the lamps.
 It's always been like that. In December you used to get four hours of daylight, and the tomatoes never noticed.
 Two weeks ago, you sold them to hotels. Now there's a police car outside the door, day and night.
 Because everyone on the island has done the same math. Nobody here is going to freeze. The water in your radiator comes straight out of the ground, and the ground doesn't care about the Sun. It'll stay hot for billions of years.
@@ -118,14 +118,14 @@ On day one, everything green on Earth stopped growing. Grass. Wheat. The tiny gr
 The big trees can wait. They're asleep, living on their own sugar, and some of them could last for decades. But you can't eat a tree.
 So it's down to lamps. How much light does it take to feed one person?
 Go into your kitchen and fill three kettles. Switch them all on. Now leave them on. Boiling, day and night, all year.
-That's one person's dinner.
+That's what it takes to feed one person.
 You've got a daughter. So, six kettles. And there are almost four hundred thousand people on this island.
 But here's a piece of luck. Iceland was already burning a ridiculous amount of power. It just wasn't for people. Two thirds of it went into three smelters that make aluminum. Foil. Cans. Bits of airplanes.
 On day sixteen, somebody walks into a control room and pulls the handle. The smelters go quiet. And all over the island, in garages, in swimming pools, in the football stadium, people are hanging up lamps.
 It's almost enough.
 ```
 
-### 6:43 · Day forty
+### 6:45 · Day forty
 
 **На экране:** спальня, часы `7:00`, чёрное окно. Берег: белое море до горизонта, вмёрзшие лодки, звёзды. Камера ныряет сквозь лёд, ниже и ниже: огоньки рыб, темнота, и на дне — чёрные курильщики, белые крабы, двухметровые черви. Потом лунка во льду, рыбаки с фонарями, как на озере.
 
@@ -144,7 +144,7 @@ So people cut holes in the ice, the way you would on a lake, and they fish. Ther
 But it buys you some time.
 ```
 
-### 8:20 · Day one hundred and twenty
+### 8:22 · Day one hundred and twenty
 
 **На экране:** пустые силосы, пустой трюм, последняя банка на полке. Ночная Земля: огоньки гаснут, остаются редкие точки. Стадион, бассейн, гаражи — лампы выключаются одна за другой, теплица у источника горит. Радиоприёмник у кровати: рука крутит ручку, шорох вместо голосов. Утро без утра: открытые глаза девочки в темноте.
 
@@ -157,7 +157,7 @@ It's been four months.
 Couldn't everybody do what you did? Hang up some lamps?
 Three kettles each, remember. So take every power plant on the planet. Every single one, and point them all at food.
 You can feed one person in fifteen.
-And even here, it's shrinking. Most of the island's electricity came from rivers, and the rivers are solid now. First the stadium goes dark. Then the swimming pools. The glasshouse by the hot spring is still on.
+And even here, it's shrinking. Most of the island's electricity came from rivers, and the rivers are solid now. First the stadium goes dark. Then the swimming pools. The greenhouse by the hot spring is still on.
 At night, you lie there with the radio, turning the dial. At the beginning you could count sixty stations. Lagos. São Paulo. Seoul.
 Tonight there are six.
 You don't tell your daughter. The next morning you lie there in the dark, waiting for the question.
@@ -166,7 +166,7 @@ You can hear that she's awake. She just doesn't ask.
 She doesn't ask the next day, either.
 ```
 
-### 9:50 · Day one hundred and fifty-one
+### 9:52 · Day one hundred and fifty-one
 
 **На экране:** ночной берег, люди в капюшонах, полосы фонарей. Далеко на льду — прожектор; лёд ломается плитами, нос корабля поднимается и падает. Ты идёшь по льду навстречу, пар изо рта. Руки крупно: перчатка снята, бумажный стаканчик, серая земля, мёртвый стебель. Кабель толщиной с руку ползёт вверх по склону. Щелчок — и вся долина, склоны и гора выходят из темноты.
 
@@ -178,7 +178,7 @@ You go out in everything you own. Half the town is on the beach, pointing at the
 There's a light on it. It's moving. And there's a sound you feel in your stomach before you hear it.
 It's a ship. It's coming straight at you, through ice three meters thick, and the ice is snapping like a plate.
 There are people on the deck. Ninety, maybe a hundred.
-And you know exactly what's in the glasshouse. You count it every night. There's enough for the people you've already got. There isn't one spare dinner.
+And you know exactly what's in the greenhouse. You count it every night. There's enough for the people you've already got. There isn't one spare dinner.
 So what do you say to them? Really. What would you say?
 You walk out across the ice to tell them no. You practice it the whole way.
 But the captain doesn't ask you for food. The captain takes off one glove, reaches inside a coat, and holds out a paper cup. It's full of gray dirt. There's one dead stalk in it.
@@ -190,7 +190,7 @@ That night, they lay a cable across the ice, as thick as your arm. You walk next
 The whole valley comes out of the dark. You'd forgotten there was a mountain there.
 ```
 
-### 12:01 · Day two hundred and ninety-six
+### 12:03 · Day two hundred and ninety-six
 
 **На экране:** Земля, маленькая, с десятком огоньков, пересекает пустое место, где когда-то шёл Юпитер: на миг проступает его призрачный полосатый шар и тает. Ты стоишь на льду, запрокинув голову; небо то же, что в первую ночь, — показать тем же кадром. Потом свет теплицы за спиной.
 
@@ -205,7 +205,7 @@ This is it. This is the house. You'd better make it a nice one.
 The funny thing is, somebody's done this before.
 ```
 
-### 13:06 · The town with no sun
+### 13:08 · The town with no sun
 
 **На экране:** документальный ход: узкая долина, солнце лежит на вершинах, а улица в синей тени. 1913: чертёж зеркала на горе, усатые люди смеются. 1928: красная кабина поднимается из тени в свет, рабочие в пиджаках стоят с закрытыми глазами. 2013: три зеркала на склоне поворачиваются; на площади — яркое пятно, шезлонги, дети с нарисованными солнцами. Люди со спины и общим планом.
 
@@ -213,7 +213,7 @@ The funny thing is, somebody's done this before.
 
 ```text
 There's a town in Norway called Rjukan. It sits at the bottom of a valley so deep that the mountains block out the Sun. For half the year. From September until March, people there can see daylight on the tops of the mountains, and none of it ever comes down to the street.
-More than a hundred years ago, the man who built the town had an idea. Couldn't you put a mirror up there? It was a lovely idea. Nobody knew how to do it.
+More than a hundred years ago, somebody in that town had an idea. Couldn't you put a mirror up there? It was a lovely idea. Nobody knew how to do it.
 So in 1928, the factory built a cable car. It wasn't for skiing. It was for the people who worked in the valley. On your day off, you could ride up, stand in the sunshine for a while, and go back down.
 They did that for eighty-five years.
 And in 2013, somebody finally built the mirrors. Three of them, high on the mountain, turning slowly all day to follow the Sun, and throwing its light down into the town square.
@@ -223,17 +223,17 @@ It wasn't warm. It didn't grow anything. Nobody needed it to stay alive.
 They just wanted it to be day.
 ```
 
-### 14:55 · Day three hundred and sixty-five
+### 14:56 · Day three hundred and sixty-five
 
 **На экране:** теплица, лица снизу освещены красным светом приборов. Радио на полке, счёт станций растёт. Угол теплицы: подсолнух выше взрослого, головка повёрнута в стену. Ускоренно: молодые подсолнухи на летнем поле крутятся за солнцем, взрослые стоят лицом к востоку. Ночь, сорок человек с лестницами молча перевешивают лампы. Темнота. Рука на рубильнике, маленькая рука берётся за другую. Щелчок: свет встаёт с востока, стена листьев загорается, подсолнух — весь золотой. Тёплый квадрат света ложится на пол, точно как в первом кадре.
 
 **Слышно:** шёпот, лестницы, шуршание листьев. Перед вопросом — полная тишина. Щелчок рубильника — самый громкий звук главы. На «Now it is» возвращается одна птица; обрыв. пауза 5 с
 
 ```text
-Day three hundred and sixty-five. You tell that story in the glasshouse, and for a while nobody says anything. Then the captain asks: who decides when the lamps go on?
+Day three hundred and sixty-five. You tell that story in the greenhouse, and for a while nobody says anything. Then the captain asks: who decides when the lamps go on?
 You've never thought about it. The tomatoes do. Eighteen hours on, six hours off, whenever it suits the wiring. Some days it's noon. Some days it's three in the morning.
 It's been one year. It's minus seventy outside. One day, a long time from now, the air itself is going to fall out of the sky as snow, and you'll need thicker walls. You've got time.
-What was your number? In an ordinary house, it came down to what was in the cupboard. In here? The ground under this floor is going to stay hot for billions of years. You'll run out of light bulbs first.
+So what was your number? In an ordinary house, about four months, and only if the heating held. In here? The ground under this floor is going to stay hot for billions of years. You'll run out of light bulbs first.
 And the radio? Eleven stations. Last month it was nine. Somebody out there has worked out the same thing you did.
 There's one more plant you should see. It isn't on any list. Somebody small pushed a seed into the corner, months ago, without saying a word to anyone. It's taller than you are now.
 It's a sunflower.

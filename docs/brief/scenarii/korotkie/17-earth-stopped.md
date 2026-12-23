@@ -13,7 +13,7 @@
 What if Earth stopped spinning, right now?
 You wouldn't stop. At the equator, you're already moving at one thousand six hundred and seventy kilometers an hour. So is the air. So is the ocean. So is your coffee.
 Everything flies east.
-One place barely feels it. The South Pole. There, you were only turning on the spot.
+One place barely feels it. The South Pole. There, you were only turning in place.
 Then the ocean leaves. The spin was holding it up around the middle. Now it runs to the poles.
 And a new continent rises, right around the equator. One giant belt of land.
 A day now lasts a year. Six months of Sun. Six months of stars.

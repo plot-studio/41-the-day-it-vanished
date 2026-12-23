@@ -2,7 +2,7 @@
 
 **По-русски:** Все океаны исчезли. Ты идёшь на дно
 
-**Длинный 15** · **Длина:** 16:24 · **Слов по-английски:** 2106 · **Факты проверены:** 2026-12-23
+**Длинный 15** · **Длина:** 16:24 · **Слов по-английски:** 2105 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -60,8 +60,8 @@ All the oceans disappeared yesterday. You're a day late.
 You've got your grandpa with you, in the front seat, with his hat on. He's eighty-one. He's kept goats on top of a mountain for his whole life, and he's never seen the sea. You've been promising to bring him since you were seven.
 So here's the beach. There are the umbrellas. There's the diving board. And after that, it just goes down.
 What's going to run out first? Is it the water, the food, or the air? Pick one.
-Your grandpa has a good look at where it ought to be.
-"Well," he says. "Where's it gone?"
+Your grandpa takes a good look at where it ought to be.
+"Well," he says. "Where'd it go?"
 ```
 
 ### 0:50 · The air
@@ -71,17 +71,17 @@ Your grandpa has a good look at where it ought to be.
 **Слышно:** ночь назад: гул, как поезд за стеной, занавески тянет в одну сторону. Утром — слишком тихо, каждый вдох слышно. пауза 3 с
 
 ```text
-It's gone, that's all. Don't ask where. Everything that lived in it has gone as well. And every ship that was out there got put down on the bottom, as gently as an egg.
+It's gone, that's all. Don't ask where. Everything that lived in it is gone, too. And every ship that was out there got put down on the bottom, as gently as an egg.
 But it's the middle of July, and you can see your breath.
 If you said the air, you were right. There's a very big hole, where the oceans used to be. And air's lazy. It'll always go to the lowest place that it can find. So the minute that the water went, the air started to run downhill, off the land, and into the hole. You heard it go. It went on all night, like a train. You thought that it was a storm.
 There's as much of it as there ever was. It's just moved downstairs. And what's left up here is thin. You're standing on a beach, and it's like standing on top of a mountain, almost three kilometers up.
-And your grandpa's house? That was a mile high to start with. Now it's like living halfway up Everest. He wouldn't get up his own stairs. It's the same in Denver, and in Mexico City, and Johannesburg. There are half a billion people who live as high up as he does, and they've all got to come down.
+And your grandpa's house? That was a mile high to start with. Now it's like living halfway up Everest. He couldn't get up his own stairs. It's the same in Denver, and in Mexico City, and Johannesburg. There are half a billion people who live as high up as he does, and they've all got to come down.
 So he can't go home.
 "I left the goats," he says.
 You don't have to worry about the goats. They had more sense than anybody. They started down at breakfast.
 ```
 
-### 2:39 · Down
+### 2:38 · Down
 
 **На экране:** белый прогулочный поезд на резиновых колёсах: четыре вагончика, гирлянда, медный колокольчик. Рыбаки в сапогах идут впереди с шестами, щупают дно. Поезд съезжает с лодочного спуска. Сзади, до самого города, тянется цепочка людей с сумками.
 
@@ -94,7 +94,7 @@ You know those little white trains that they have in beach towns? They don't run
 "Where does it go?"
 The driver looks out at where the sea was.
 "Down, I suppose," he says.
-The fishermen walk out in front, because they know where it's hard, and where you'd sink. And the train goes off the end of the slipway, very slowly, and it rings its bell.
+The fishermen walk out in front, because they know where it's hard, and where you'd sink. And the train goes off the end of the boat ramp, very slowly, and it rings its bell.
 ```
 
 ### 3:35 · Day 1
@@ -120,15 +120,15 @@ There were always the goats.
 
 ```text
 And then the beach is finished, and it tips over. All of that was only the porch. These are the steps.
-There's a ship on its side. It's Roman. It's been here for two thousand years. All its jars are still standing in rows, and some of them have still got their corks in.
-And a bit farther along, off Marseille, the driver slows down, without being asked.
-In 1944, a pilot took off from Corsica, on a clear morning. He never came back, and nobody could say where he'd gone. He wrote books, as well. One of them was about a boy who lived on a planet the size of a house. People looked for him for fifty-four years. And then one day, a fisherman was cleaning out his net, just about here. There was a silver bracelet in it, with a name on it.
+There's a ship on its side. It's Roman. It's been here for two thousand years. All its jars are still standing in rows, and some of them still have their corks in.
+And a little farther along, off Marseille, the driver slows down, without being asked.
+In 1944, a pilot took off from Corsica, on a clear morning. He never came back, and nobody could say where he'd gone. He wrote books, too. One of them was about a boy who lived on a planet the size of a house. People looked for him for fifty-four years. And then one day, a fisherman was cleaning out his net, just about here. There was a silver bracelet in it, with a name on it.
 It was his.
 Your grandmother used to read you that book. She did all of the voices.
 Your grandpa takes off his hat. Then he puts it back on again, because it's cold.
 ```
 
-### 6:09 · Day 4
+### 6:08 · Day 4
 
 **На экране:** крупно: чёрный шланг через дорогу, герой перешагивает. Камера вдоль него: он уходит за горизонт, к нему сходятся другие; карта мира, оплетённая нитками по дну. В третьем вагоне кто-то смотрит сериал, лицо синее от экрана.
 
@@ -137,7 +137,7 @@ Your grandpa takes off his hat. Then he puts it back on again, because it's cold
 ```text
 You step over the internet.
 It's about as thick as a garden hose. It comes down off the beach at Marseille, and it goes off along the bottom, all the way to Asia. Everyone thinks that it's up there, in the satellites. It never was. Nearly all of it was down here in the mud, with the crabs walking over it. If you've ever talked to anybody on the other side of an ocean, this is the way that you went.
-It still works, too. There's a woman in the third carriage who's watching a show.
+It still works, too. There's a woman in the third car who's watching a show.
 ```
 
 ### 6:53 · Day 5
@@ -148,7 +148,7 @@ It still works, too. There's a woman in the third carriage who's watching a show
 
 ```text
 And now something nice starts to happen.
-You'd both been puffing like a pair of old dogs. But every time you go down another hundred meters, it's a bit easier. All the air's down here. It got here first, and it's been waiting for you.
+You'd both been puffing like a pair of old dogs. But every time you go down another hundred meters, it's a little easier. All the air's down here. It got here first, and it's been waiting for you.
 It's warm, too. You get about one more degree for every hundred meters. So the coat comes off. Then it's the sweater. The driver's in his shorts.
 Your grandpa stops puffing. And he starts to talk. He talks about the goats, and he does all their names. He talks about the winter when the snow came up over the door. He tells you how he met your grandmother, and you've never heard that one. It was at a dance. He'd only gone in to get warm.
 You've known him all your life, and that's the most that he's ever said.
@@ -163,7 +163,7 @@ You've known him all your life, and that's the most that he's ever said.
 ```text
 That night, you stop on something white. Your grandpa puts a finger on it, and he tastes it.
 It's salt. It comes up through the mud here. Under your feet, it goes down for more than a kilometer.
-In 1970, there was a ship out here, drilling holes in the bottom, to see what was in it. They got mud, like you'd expect. And then they got this. They got salt, and the sort of rock that you only find where the sun's dried up a lake. It was at the bottom of the sea, and nobody could think how it'd got there. And there was only one way that it could've happened.
+In 1970, there was a ship out here, drilling holes in the bottom, to see what was in it. They got mud, like you'd expect. And then they got this. They got salt, and the kind of rock that you only find where the sun's dried up a lake. It was at the bottom of the sea, and nobody could figure out how it got there. And there was only one way that it could've happened.
 This has all been dry before.
 It was about six million years ago. The way in from the Atlantic got shut, and the sun did the rest. The whole of the Mediterranean was a hole in the ground, with salt in the bottom of it. The Nile had to dig itself a canyon, two and a half kilometers deep, just to get down there.
 "And then what?" says your grandpa.
@@ -181,15 +181,15 @@ It did that time.
 
 ```text
 In the middle of nothing at all, there's a cruise ship.
-It's got all its lights on. It was on its way to Barcelona. Three thousand people went to bed on the sea, and when they woke up, it'd stopped rocking. It's leaning over a bit. So all of the soup's been leaning for a week.
-You did say the food, didn't you? Somebody did. And everybody thinks that it'd be the fish. It isn't so much the fish. It's the ships. There were more than fifty thousand big ones, carrying things about. Nearly everything that you've ever bought came on one of those, or a bit of it did. Well, they're all down here now. They're parked. You can see them from here, going off into the distance, like a town that nobody's finished. That one's full of wheat. That one's bananas.
+It's got all its lights on. It was on its way to Barcelona. Three thousand people went to bed on the sea, and when they woke up, it'd stopped rocking. It's leaning over a little. So all of the soup's been leaning for a week.
+You did say the food, didn't you? Somebody did. And everybody thinks that it'd be the fish. It isn't so much the fish. It's the ships. There were more than fifty thousand big ones, carrying things around. Nearly everything that you've ever bought came on one of those, or some part of it did. Well, they're all down here now. They're parked. You can see them from here, going off into the distance, like a town that nobody's finished. That one's full of wheat. That one's bananas.
 So it's the same as it was with the air. Everything that you need came down here before you did.
 The captain's up on the deck, in his white uniform, with his binoculars. Breakfast's at seven, he says, the same as always. He's expecting to get going again shortly.
 And he won't hear of anybody leaving with nothing. So he gives your grandpa a deckchair.
 Your grandpa carries it to the train by himself. He's never had a chair that was only for looking at things.
 ```
 
-### 11:32 · Day 8
+### 11:31 · Day 8
 
 **На экране:** небо без единого облака, резкое, тёмно-синее; все в поезде смотрят вверх. Схема: капля поднимается, дождит, течёт — и круг разрывается там, где было море. Белый материк внизу глобуса блестит, целый. Лужа. Над ней — первое облачко величиной с овцу.
 
@@ -204,7 +204,7 @@ Not quite. There's one thing that the oceans didn't take with them, and that's t
 It won't be an ocean. But you could live next to it.
 ```
 
-### 12:58 · Day 9
+### 12:57 · Day 9
 
 **На экране:** ночь, поезд стоит, лампочки погашены; люди подняли головы. Склон в лунном свете, и по нему — серебряная нитка, рвущаяся на уступах, всё ниже. Ближе: бурая река в клочьях пены, она сворачивает то влево, то вправо, как собака по следу.
 
@@ -218,7 +218,7 @@ Nobody's told the Rhône. It's been coming down to the sea for longer than there
 It's still looking.
 ```
 
-### 13:42 · The bottom
+### 13:41 · The bottom
 
 **На экране:** `−2,600 m`, `AIR 97%`. Плоскость до горизонта, тёплый туман, утро. Палатки, печка, очередь за хлебом, зубной врач с креслом под зонтиком. В четыре часа из тумана одна за другой выходят козы. Дед стоит, руки в карманах, смотрит во все стороны.
 
@@ -228,7 +228,7 @@ It's still looking.
 And then one morning, it's flat.
 It's as flat as a table, whichever way you look. It's warm. You can breathe. It's just the way that it used to be, up there, at the beach.
 This is it. This is the bottom of the sea. There's a man putting up a tent. Somebody's got a stove going. There's a dentist. By lunchtime, there's a line for bread.
-The goats turn up at about four.
+The goats show up at about four.
 "Well," says your grandpa. "So where is it?"
 He's come all this way. And you've got to tell him that this was it. This is where it was. You're sorry. You should've brought him when you were eighteen. You should've brought him last summer. There was always something. But you were always going to.
 "So was I," he says.

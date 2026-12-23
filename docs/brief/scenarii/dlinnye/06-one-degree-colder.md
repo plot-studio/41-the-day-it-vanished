@@ -2,7 +2,7 @@
 
 **По-русски:** Каждый день на градус холоднее. Всегда
 
-**Длинный 06** · **Длина:** 16:59 · **Слов по-английски:** 2222 · **Факты проверены:** 2026-12-23
+**Длинный 06** · **Длина:** 17:02 · **Слов по-английски:** 2228 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -52,14 +52,14 @@
 **Слышно:** заставка прогноза — четыре ноты; она вернётся каждый вечер и будет звучать всё тише. пауза 1 с
 
 ```text
-Good evening. It's twenty degrees, and it's sunny. Tomorrow will be one degree colder.
+Good evening. It's twenty degrees, and it's sunny. If you're in America, that's sixty-eight. Tomorrow will be one degree colder.
 And that's the whole forecast. The day after that will be one degree colder again. And the next. And it'll be right, every single day, for two hundred and ninety-three days.
 You read the weather on a small radio station. It used to be a hard job. People blamed you for the rain. Now it's the easiest job in the world. The whole planet has the same temperature, and every night it drops by one.
 So where do you give up? At zero? At minus twenty? Minus fifty?
 Pick a number. Write it down. And then let's see how far you really get.
 ```
 
-### 0:54 · Zero
+### 0:57 · Zero
 
 **На экране:** та же улица: дыхание паром, лужа берётся стеклом. Город в тропиках: люди выбежали на балконы, ловят снежинки ладонями и языком. Лестница, на каждом этаже ни одной батареи. Рука вырезает в одеяле дыру для головы. Студия: телефон.
 
@@ -76,7 +76,7 @@ Your mother calls the station. She wants to know when it's going to get warmer.
 "I know that," she says. "You don't have to say it in that voice."
 ```
 
-### 2:07 · Minus forty
+### 2:09 · Minus forty
 
 **На экране:** два термометра рядом, стрелки встают на одно число. Грузовики стоят колонной, из бака ложкой достают мутное желе. Самолёт в сугробе. Покрышка рассыпается, как печенье. Порт 1943 года: огромный новый танкер у причала в тихую ночь с треском раскалывается пополам.
 
@@ -92,7 +92,7 @@ So nothing's moving anymore. Whatever you have is whatever's within walking dist
 Did you write down minus twenty? That was three weeks ago.
 ```
 
-### 3:21 · Minus fifty-five
+### 3:24 · Minus fifty-five
 
 **На экране:** посёлок в тайге, столбы дыма стоят прямо. Дети в шарфах до глаз, ресницы белые, идут мимо термометра `−54`. Машина тарахтит у дома днём и ночью. Рыба стоит у двери торчком, как дрова. Холодильник в сенях: внутри — самое тёплое место.
 
@@ -108,7 +108,7 @@ There's a pause. Then somebody says: it's a dry cold.
 It's the best show you've ever done. It's also the last piece of advice that anyone can give you. Nobody has ever lived in anything colder than this.
 ```
 
-### 4:32 · Minus eighty-nine
+### 4:34 · Minus eighty-nine
 
 **На экране:** антарктическая ночь, термометр `−89.2`, дата `21 July 1983`. Дома на твоей улице стоят белые внутри. Карта Земли в разрезе: камера проваливается вниз, порода из синей становится рыжей. Шахта в разгар обычной работы: люди в майках, по трубам идёт ледяная каша. Клеть, полная народу с узлами; двери открываются — все снимают шапки, у всех запотевают очки. Ты держишь микрофон под пальто.
 
@@ -126,7 +126,7 @@ The doors open at the bottom, and it's twenty-six degrees. People take off their
 And you've got the hottest cellar and the coldest roof there's ever been. Put a pipe between them, and that's a power station.
 ```
 
-### 6:22 · The weather from Vostok
+### 6:25 · The weather from Vostok
 
 **На экране:** в шахте гаснет свет; тысячи лиц едва видны; загорается красная лампочка на твоём микрофоне. Антарктида, апрель, ночь: красное зарево за метелью (пожар — издали). Утро: чёрное пятно на снегу. Комната: печка из газового баллона, капля за каплей; люди в саже спят вповалку; шапка снята, а валенок примёрз к полу. Маленький генератор тарахтит, рука на телеграфном ключе. Январь: самолёт на снегу, цепочка чёрных от копоти людей. Со спины и силуэтами.
 
@@ -142,11 +142,11 @@ Then they find one little old generator. It gives two kilowatts. That's one kett
 So what would you do with it? Boil some water? Make some tea?
 They run the radio. Because every day, at the same time, that station sends its weather to the coast. And if the weather doesn't come, people will know that something's wrong.
 So they send the weather.
-They have a vote, too, and they decide not to tell their families. There's no point in frightening them. Outside, it goes down to minus eighty-seven. And they stay until the next summer, and finish their work, and walk out to the plane.
+They take a vote, too, and they decide not to tell their families. There's no point in frightening them. Outside, it goes down to minus eighty-seven. And they stay until the next summer, and finish their work, and walk out to the plane.
 The lights come back on. Nobody claps. But nobody's crying, either.
 ```
 
-### 8:38 · Minus one hundred and forty
+### 8:41 · Minus one hundred and forty
 
 **На экране:** ты в толстом костюме открываешь люк наверх. Небо чистейшее, ни облачка, а сверху сыплется белая пудра; она визжит под сапогом. Рука в перчатке ловит крупинку. Термометр. Пузырьки в стакане лимонада — короткая вставка.
 
@@ -157,11 +157,11 @@ Day one hundred and sixty. Minus one hundred and forty.
 Twice a week, you still go up to read the thermometer. You could do it in your head. Everybody knows what it's going to say. But that isn't really the point of a weather report.
 It takes an hour to get dressed. And today, when you open the hatch, it's snowing.
 There isn't a cloud up there. There hasn't been any water in the air for months. But something's coming down, a fine, dry, white powder, and it squeaks when you step on it.
-It's what makes the bubbles in your soda. It's what you've been breathing out, all your life. Carbon dioxide. It's got too cold for it to stay up there.
+It's what makes the bubbles in your soda. It's what you've been breathing out, all your life. Carbon dioxide. It's gotten too cold for it to stay up there.
 It's the first piece of the sky to fall.
 ```
 
-### 9:38 · Blue rain
+### 9:41 · Blue rain
 
 **На экране:** люк открывается — дождь. Капли бледно-голубые, танцуют на перчатке и исчезают паром. Белый город, по улицам бегут голубые ручьи, над ними стелется туман; на рельсах голубая река. Ты стоишь, подняв лицо в стекле шлема. Самый красивый кадр ролика, держать долго.
 
@@ -171,14 +171,14 @@ It's the first piece of the sky to fall.
 Day two hundred and eleven. Minus one hundred and ninety-one.
 It's raining.
 You stand in the hatch, and you don't believe it. You hold out your glove. A drop lands on it, and it dances, and then it's gone. And it was blue. Pale blue, like a swimming pool.
-It's coming down all over the city. It runs along the streets. There's a little river of it between the railway tracks, and it's smoking.
+It's coming down all over the city. It runs along the streets. There's a little river of it between the railroad tracks, and it's smoking.
 It's air.
 You're standing in a rain of air. The first drops are mostly oxygen, and that's what color oxygen is, when you can see it. It's the loveliest thing you've ever looked at. It's also everything you breathe.
 That night, you sit down at the microphone.
 "Tomorrow will be one degree colder," you say. "And there'll be a little less sky."
 ```
 
-### 10:44 · The door
+### 10:47 · The door
 
 **На экране:** схема: скала вокруг шахты, синий холод вошёл в неё на толщину обоев. Стальные ворота четыре на четыре метра; стрелки снаружи тают, внутри остаются; металл выгибается наружу, лопается сварной шов. Цепочка людей на весь тоннель, вёдра, кружки, кастрюли; вода летит и застывает, не долетев. Слой за слоем. Прозрачная пробка в тридцать метров, внутри — пузырьки и чья-то варежка. День 230: гул, вся пробка вздыхает.
 
@@ -198,7 +198,7 @@ On day two hundred and thirty, the last of the sky comes down. You can hear it, 
 And it holds.
 ```
 
-### 12:58 · A bucket of sky
+### 13:01 · A bucket of sky
 
 **На экране:** поверхность: чёрное небо в полдень, Солнце с короной, звёзды не мигают; белый снег по колено, под ним голубой слой. Лопата, ведро. Внутри: ведро на столе, вокруг люди и дети, над ним ползёт туман и заливает столешницу. Очередь желающих с вёдрами.
 
@@ -214,7 +214,7 @@ One bucket. That's two weeks of breathing, for one person.
 So that's the new job. A few thousand buckets a day. It's heavy, and it's freezing, and there's a waiting list. Because it's the only job in the mine where you get to see the stars.
 ```
 
-### 14:27 · Minus two hundred and seventy
+### 14:30 · Minus two hundred and seventy
 
 **На экране:** камера уходит от Земли всё дальше, за галактику, в самое пустое место; там висит термометр и показывает `−270.4`. Обратно: белая неподвижная Земля. Крупно: решётка атомов, каждый дрожит; дрожь медленнее, медленнее.
 
@@ -229,7 +229,7 @@ You see, heat isn't a thing. It's shaking. Everything's made of tiny pieces, and
 And they've almost stopped.
 ```
 
-### 15:32 · The last forecast
+### 15:35 · The last forecast
 
 **На экране:** люк, скафандр, долгий тоннель; пустые койки. Большой зал: вся шахта сидит на полу, тысячи лиц, лампа «в эфире». Первый ряд: мама в двух пальто. Крупно: её губы. Термометр: ниже последней черты делений нет, бумага кончилась. Твои руки на столе, листок с одной и той же фразой, исписанной 293 раза. Крупно микрофон. Обрыв сразу после последнего слова.
 

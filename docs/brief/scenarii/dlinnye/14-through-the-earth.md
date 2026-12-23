@@ -2,7 +2,7 @@
 
 **По-русски:** Ты падаешь сквозь всю Землю. В реальном времени
 
-**Длинный 14** · **Длина:** 22:07 · **Слов по-английски:** 2380 · **Факты проверены:** 2026-12-23
+**Длинный 14** · **Длина:** 22:07 · **Слов по-английски:** 2374 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -78,9 +78,9 @@ Twenty years. It took you fifty seconds.
 **Слышно:** тиканье, дыхание. Лёгкий звон монеты о стекло шлема. Алмаз — одна высокая нота, падающая вверх. пауза 12 с
 
 ```text
-And that was the crust. That's all of it. That's every city, and every mountain, and the bottom of every sea, and every dinosaur that anybody's ever dug up. You've gone by the lot in under a minute and a half. If the Earth was an apple, that was the skin.
+And that was the crust. That's all of it. That's every city, and every mountain, and the bottom of every sea, and every dinosaur that anybody's ever dug up. You went by the whole thing in under a minute and a half. If the Earth was an apple, that was the skin.
 From here on, it's somewhere that nobody's ever been.
-So we'd better do the rules. There's no air in this hole, or you'd never have got up any speed. That's why you've got a helmet on. The walls are glass, and we're keeping it nice and cool. And we've had to stop the Earth from turning, because if we hadn't, you'd be scraping down one side of the hole the whole way. What that does to everybody upstairs is another video.
+So we'd better do the rules. There's no air in this hole, or you'd never have picked up any speed. That's why you've got a helmet on. The walls are glass, and we're keeping it nice and cool. And we've had to stop the Earth from turning, because if we hadn't, you'd be scraping down one side of the hole the whole way. What that does to everybody upstairs is another video.
 All the rest of it's real.
 What does it feel like? The first second was horrible. You know that one. It's the step that isn't there. And then it went away. You aren't falling onto anything. You're only falling. It's what astronauts have got, all day long. People think that there's no gravity up there. There's plenty. They're falling, just like you are, and they keep on missing.
 Your coin's hanging there, right next to your hand. Give it a push. Off it goes. It isn't in any hurry.
@@ -89,7 +89,7 @@ It's green.
 Nobody expects that. Everyone thinks that it's all red down here, and runny, because of volcanoes. It isn't runny. It's as hard as the street outside your house. It's only that most of it's a green stone called olivine. People wear it in rings. There's more of it than there is of anything else around here, and it goes on for hundreds of kilometers. If you could peel the Earth, it'd be green.
 There goes a diamond.
 This is where they come from. They've been sitting down here for a billion years, or two, or three. And once in a very long while, there's a certain kind of volcano that picks some up, and doesn't stop until it gets to the top. Nearly every diamond that anyone's ever been given came up the way that you've just gone down.
-You're doing eight thousand kilometers an hour, by the way. That's about ten times as fast as a plane. And there's no wind in your ears. It's lovely and quiet. You could have a nap.
+You're doing eight thousand kilometers an hour, by the way. That's about ten times as fast as a plane. And there's no wind in your ears. It's nice and quiet. You could take a nap.
 ```
 
 ### 4:48 · Blue
@@ -116,10 +116,10 @@ And that's the end of the blue. The deepest earthquakes in the world are just ab
 There won't be a lot to look at now for the next two thousand kilometers. It's all one kind of rock. There's more of this than there is of anything else in the whole Earth, and nobody's heard of it. It didn't even get a name until 2014. They couldn't give it one before that, because they'd never had a real piece of it to look at. And when they did get one, it hadn't come up from down here. It had fallen out of the sky, onto Australia, inside a meteorite.
 So how does anybody know what's down here, if nobody's ever been?
 It's because the Earth rings.
-You know how you knock on a wall, to find out where it's hollow? It's that. Only you can't knock on the Earth. It's too big. So you have to wait for an earthquake. When there's a big one, the whole planet shakes. The shaking goes right down through all of this, and it comes up again on the other side. It speeds up in the hard parts. It bends. And there's one sort that can't get through anything that's liquid, so if it doesn't come out, you know that there's something runny in the way.
+You know how you knock on a wall, to find out where it's hollow? It's that. Only you can't knock on the Earth. It's too big. So you have to wait for an earthquake. When there's a big one, the whole planet shakes. The shaking goes right down through all of this, and it comes up again on the other side. It speeds up in the hard parts. It bends. And there's one kind that can't get through anything that's liquid, so if it doesn't come out, you know that there's something runny in the way.
 And on the other side of the world, there's somebody sitting there with a clock.
 That's all that we've got. That's how anybody knows any of this. We've been listening at a door for more than a hundred years, and nobody's ever opened it.
-You've been falling for eight minutes. It's funny, what you think about. You think about whether you locked the car. You sing a bit. It's very loud in the helmet.
+You've been falling for eight minutes. It's funny, what you think about. You think about whether you locked the car. You sing a little. It's very loud in the helmet.
 You've started talking to the coin.
 ```
 
@@ -130,11 +130,11 @@ You've started talking to the coin.
 **Слышно:** басовая нота, на которую не сразу обращаешь внимание. Удар — без звука, только вспышка. Снизу — гул, как от печи. пауза 14 с
 
 ```text
-You're doing twenty thousand kilometers an hour now. You could be in America for lunch, and it's a quarter of an hour until lunch. And you still don't weigh anything.
+You're doing twenty thousand kilometers an hour now. You could be in America for lunch, and lunch is in fifteen minutes. And you still don't weigh anything.
 There's something funny about that. You've got nearly two thousand kilometers of rock over your head. That's all pulling you back up. So you'd think that you'd be slowing down by now. But what's underneath you is so heavy, and you're getting so close to it, that it comes out even. It's still pulling on you every bit as hard as it did in the field.
 Now look over to your left.
 There's something in there. You can only see one side of it. It's about as big as South America. It's hundreds of kilometers high, and it's sitting right on top of the core. Most of it's under Africa. And there's another one, just as big, on the other side of the world, under the Pacific.
-They aren't quite like the rest of the rock. When an earthquake goes through them, it slows down. They've been there for longer than anyone can work out. And nobody knows what they are.
+They aren't quite like the rest of the rock. When an earthquake goes through them, it slows down. They've been there for longer than anyone can figure out. And nobody knows what they are.
 There is one idea, though.
 You know the Moon had to come from somewhere? Well, about four and a half billion years ago, something the size of Mars ran into us. What splashed off turned into the Moon. And for years, people wondered what had happened to the rest of the thing that hit us. You can't lose a planet. They looked everywhere for it.
 Then, in 2023, some people sat down and did the math. And they said that it could be right here. It never left. It sank, all the way down, and it's been lying on top of the core ever since, in two lumps.
@@ -157,9 +157,9 @@ That's the core. The rock just stops, and after that, it's metal. It's nearly al
 It's moving. Do you see it? It goes around in great big curls. It's slower than a snail.
 And that's why you've got a sky.
 When you get that much metal going around, it turns into a magnet. And the magnet reaches up through all of that rock, and out through the air, and a long way off into space. The Sun throws things at us all day long, and most of them just slide off around it. Every compass that ever pointed north was pointing because of this. So was every goose that ever found its way home. You think of all those old sailors, with nothing but a needle, in the middle of the night. They were being told the way by a river of iron, three thousand kilometers under the boat.
-And if you've ever been up north, on a cold night, and seen those green curtains hanging in the sky, that was this as well. That's what it looks like when it's working.
+And if you've ever been up north, on a cold night, and seen those green curtains hanging in the sky, that was this, too. That's what it looks like when it's working.
 Mars used to have one. It was smaller than ours, so it went cold, and it stopped. And after that, there was nothing to hold the Sun off, and it lost its air, a little bit at a time, and then its seas. You've seen the pictures. That's what it looks like when it isn't.
-It isn't all that steady, either. Every few hundred thousand years, it gets in a muddle. And when it settles down again, north is south. It's done that about a hundred and eighty times since the dinosaurs were around. The last one was seven hundred and eighty thousand years ago. There were people about, of a sort. Nobody complained. Nobody had a compass.
+It isn't all that steady, either. Every few hundred thousand years, it gets mixed up. And when it settles down again, north is south. It's done that about a hundred and eighty times since the dinosaurs were around. The last one was seven hundred and eighty thousand years ago. There were people around, sort of. Nobody complained. Nobody had a compass.
 Here's a nice one. You see your speed? You've just overtaken the Space Station. They needed a rocket for that. You tripped.
 And something's changed. You can't feel it, but it has. All the way down, you've been pulled just as hard as you were in the field. Now it's letting go. There's less and less of the Earth underneath you, and more and more of it on top. If you could stop here, and stand on a scale, you'd weigh half of what you did this morning.
 You're still getting faster. You're just not getting faster as fast.
@@ -176,9 +176,9 @@ The coin's turned itself around. It's got a king on one side. You'd never notice
 It's gone solid.
 That's a ball, inside the ball. It's as hot as the face of the Sun, and it ought to be liquid. It can't be. The whole weight of the world's leaning on it, from every side at once, and there's no room for it to melt.
 And until 1936, nobody had any idea that it was here.
-There'd been an earthquake in New Zealand, in 1929, not very far from where you're going to come out. The shaking went through the middle, along the same road as you, only the other way. And it came up in places where it had no business to be. It was as if it'd bounced off something.
+There'd been an earthquake in New Zealand, in 1929, not very far from where you're going to come out. The shaking went through the middle, along the same road as you, only the other way. And it came up in places where it had no business being. It was as if it'd bounced off something.
 There was a woman in Denmark called Inge Lehmann, who wrote all the times down on little cards. She kept them in old oatmeal boxes. In the summer, she'd carry the boxes out into the garden. She'd spread the whole lot out on a table on the grass, and look at them.
-And she worked out what it had bounced off.
+And she figured out what it had bounced off.
 It's this. She found it from her garden.
 Now be quiet for a minute. We're nearly there.
 ```
@@ -193,7 +193,7 @@ Now be quiet for a minute. We're nearly there.
 Now.
 That's the middle of the Earth. Whichever way you point, it's up. There's as much of the world over your head as there is under your feet, and it's all pulling on you, and it all cancels out. This is the only place there is where nothing's got hold of you.
 And you're going through it at thirty-five thousand seven hundred kilometers an hour. So, no. You don't stop.
-From here on, you're going up. It's the same again, only backward, and it takes exactly as long. That's another nineteen minutes and five seconds. You've seen it. We'll do that bit fast.
+From here on, you're going up. It's the same again, only backward, and it takes exactly as long. That's another nineteen minutes and five seconds. You've seen it. We'll do that part fast.
 Iron. The other lump. Blue. Green. There's a diamond.
 ```
 

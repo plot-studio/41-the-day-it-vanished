@@ -2,7 +2,7 @@
 
 **По-русски:** Пошёл дождь и не кончается. Сколько простоит твой дом?
 
-**Длинный 03** · **Длина:** 16:19 · **Слов по-английски:** 2154 · **Факты проверены:** 2026-12-23
+**Длинный 03** · **Длина:** 16:19 · **Слов по-английски:** 2152 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -163,7 +163,7 @@ Did the dinosaurs have boats? one of them says.
 
 ```text
 Day two hundred and thirty-one. The phone rings at ten at night. It's the engineer from the dam.
-There's a lake above your town. Your grandfather's generation built the dam that holds it. It's a good dam, made of earth and stone, and it has one weakness. Water can lean on it forever. Water must never run over the top. If it does, it takes a little earth with it. Then a bit more. And in a few hours, there isn't a dam.
+There's a lake above your town. Your grandfather's generation built the dam that holds it. It's a good dam, made of earth and stone, and it has one weakness. Water can lean on it forever. Water must never run over the top. If it does, it takes some earth with it. Then a little more. And in a few hours, there isn't a dam.
 You're standing on it now. The water's a hand's width below the road.
 She shows you both ways it can go. You can leave the gates shut. If the rain stops tonight, nobody loses a thing. If it doesn't, then some time tomorrow night it spills over, and the whole lake comes down the valley at once. Your town's in the way. But that isn't the problem. Your town's half empty. An hour farther down, there's a city. Three hundred thousand people. They'll be asleep. She's called them four times. They'll send somebody in the morning.
 Or you can open the gates now. All of them, all the way. Then the dam holds, and the city gets a wet morning.
@@ -179,7 +179,7 @@ What do you do?
 **Слышно:** молоток по камню — единственный ритм. Колесо стонет, потом гул, от которого дрожит экран. Утром — тише всего фильма, только дождь по воде. пауза 6 с
 
 ```text
-You ask her for a number. How high? She works it out, twice, and she tells you.
+You ask her for a number. How high? She runs the numbers, twice, and she tells you.
 And before you touch the wheel, you go back down to the square, with a ladder.
 All your life, you've marked floods after they came. So did your mother. So did her father. Tonight you do it the other way around.
 You climb past his line. You climb past hers. You climb past the one from five hundred years ago, the one everybody laughs at. You're not laughing now. Above it, you take the chisel, and you cut a new line. Somebody has to know how far to run. And next to it, you put tomorrow's date.
@@ -195,8 +195,8 @@ So, how long did your house last? What did you say? A week? A season?
 Two hundred and thirty-two days. And the rain never broke it. You did.
 In the morning, you take the boat down to the town hall. It's very quiet, there's only the rain. You find the top of the ladder, and then you find your line.
 The water stopped a hand's width below it.
-And an hour down the valley, three hundred thousand people get up, look out of the window, and complain about the weather.
-It takes them nine days to work out why it wasn't worse. Then the trucks start coming, up what's left of the hill road. Bread. Stoves. Four hundred tents. And a card, with so many names on it that you can't read any of them. It says: we slept really well.
+And an hour down the valley, three hundred thousand people get up, look out the window, and complain about the weather.
+It takes them nine days to figure out why it wasn't worse. Then the trucks start coming, up what's left of the hill road. Bread. Stoves. Four hundred tents. And a card, with so many names on it that you can't read any of them. It says: we slept really well.
 ```
 
 ### 15:12 · Day three hundred and sixty-five

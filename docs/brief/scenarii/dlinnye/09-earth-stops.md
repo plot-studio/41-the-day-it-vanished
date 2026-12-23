@@ -2,7 +2,7 @@
 
 **По-русски:** Земля тормозит десять лет. Потом останавливается
 
-**Длинный 09** · **Длина:** 15:49 · **Слов по-английски:** 2074 · **Факты проверены:** 2026-12-23
+**Длинный 09** · **Длина:** 15:48 · **Слов по-английски:** 2072 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -50,7 +50,7 @@
 **Слышно:** крик петуха — первый звук фильма, громкий, смешной. Прибой чуть дальше, чем надо. пауза 2 с
 
 ```text
-The Earth's slowing down. In ten years' time, it stops.
+The Earth's slowing down. In ten years, it stops.
 Today's twenty-four seconds longer than yesterday. You didn't notice. Nobody did.
 You live in a fishing village, right on the equator. You've got a boat that used to be your father's. And you've got a rooster, who wakes up the whole village at six every morning, whether it wants to or not.
 So what's going to make you leave? The heat? The dark? The sea? Or the day when there's no tomorrow? Pick one.
@@ -58,7 +58,7 @@ Here's your first clue. You walk down to the water with your oars over your shou
 The sea's gone down by a meter and a half. It did it overnight, and it didn't make a sound.
 ```
 
-### 0:59 · A cup of coffee
+### 0:58 · A cup of coffee
 
 **На экране:** рука размешивает кофе, он взбирается по стенкам, в середине ямка; ложку вынимают — поверхность выравнивается. Тот же кадр превращается в Землю сверху: океан, прижатый к экватору, стекает к полюсам. Стокгольм: вода на ступенях; Лондон: `9 DAYS`.
 
@@ -85,14 +85,14 @@ Year one. There are twenty-six hours and forty minutes in a day.
 And everybody loves it. You get almost three hours extra, every single day. People learn the guitar. They have a second lunch. It's the best year anyone can remember.
 It's just that there's half a kilometer of hill between you and your job.
 So the whole village goes after it. You put the boats on logs, and you pull. Then you go back for the nets. Then the church bell. You've built the pier four times.
-There was a town that did that. It's called Moynaq, and it used to be a port. In the nineteen sixties, the rivers that filled its sea were sent off to water the cotton fields, and the sea began to walk away. And the people went after it. They dug a channel, so that the boats could still get out. The next year, they dug it a bit longer. They kept on digging until you couldn't see the end of it.
+There was a town that did that. It's called Moynaq, and it used to be a port. In the nineteen sixties, the rivers that filled its sea were sent off to water the cotton fields, and the sea began to walk away. And the people went after it. They dug a channel, so that the boats could still get out. The next year, they dug it a little longer. They kept on digging until you couldn't see the end of it.
 There was a cannery there, for fish. After a while, there wasn't any fish. So they had some sent in, from an ocean thousands of kilometers away. And they went on putting it into cans.
 They weren't stupid. You're a fisherman. You get up in the morning, and you go to the sea.
 Their boats are still there, in a row, in the sand. From the last one, it's about a hundred and fifty kilometers to the water.
 You look at yours. And you leave it where it is.
 ```
 
-### 4:01 · The ferry
+### 4:00 · The ferry
 
 **На экране:** белый паром с разметкой для машин стоит далеко внизу, на последней воде; по склону вверх идёт цепочка людей с чемоданами, у одного на плече лыжи. Женщина в тёплой куртке садится у твоей лодки и вытряхивает камешек из ботинка. Ты показываешь пальцем вверх: там, на горе, висит в воздухе самый первый причал.
 
@@ -123,9 +123,9 @@ He crows at noon. He crows at midnight. He crows right through somebody's weddin
 Except he isn't crazy. Some scientists in Japan once kept roosters in a room where the light never changed, so that they couldn't tell what time it was. And they went on crowing at dawn anyway. He's got a clock in there. It's set to about twenty-four hours, and nobody's told it.
 You've got one, too. And you can't reset it. It's been tried.
 In 1997, there was a little rover on Mars, and the people who drove it had to live on Mars time. A day on Mars is thirty-nine minutes longer than ours. That's all it is. That's one phone call with your mother. And it was only supposed to last for a week.
-It lasted for eighty-five days. These were some of the cleverest, most patient people in the world. They'd wanted to do this since they were children. And after a month, there was a mutiny.
+It lasted for eighty-five days. These were some of the smartest, most patient people in the world. They'd wanted to do this since they were children. And after a month, there was a mutiny.
 Thirty-nine minutes. You've got ten hours.
-So the village gives up on the Sun. You go to bed by the church clock. You have your breakfast in the dark, or you have it in the blazing afternoon. You nail the shutters closed. You lie there, and you've nearly dropped off.
+So the village gives up on the Sun. You go to bed by the church clock. You have your breakfast in the dark, or you have it in the blazing afternoon. You nail the shutters closed. You lie there, and you've almost drifted off.
 And he starts again.
 ```
 
@@ -143,11 +143,11 @@ And look at the view.
 It used to be water, right out to the edge. Now it's a country. There are valleys, and there's a gray plain that goes on forever, with ships on it that weren't on anybody's map. There's a whale, only the bones, like a boat that somebody's just started to build.
 All your life, there's been another island out there, on the horizon. When you were little, you used to wave at it. Everybody did.
 One morning, you and Astrid pack some bread, and you walk there. You go down, and down, and across, and up. It takes three days, or one and a half. It depends on who's counting.
-There's an old man sitting on a wall. He watches you come up the last bit of the hill. He looks at you for a long time.
+There's an old man sitting on a wall. He watches you come up the last of the hill. He looks at you for a long time.
 "So it was you," he says.
 ```
 
-### 8:51 · Year eight
+### 8:50 · Year eight
 
 **На экране:** полдень, который не кончается: воздух дрожит над камнями, люди спят в погребах. Потом ночь: иней на рыбацких сетях, пальма в инее. Лампа, спелёнутый ребёнок (со спины родителей). Долгая темнота. Полоса света ползёт по стене и касается крошечной руки. Вечером вся деревня стоит и провожает солнце.
 
@@ -163,7 +163,7 @@ These days, when the Sun goes down, everybody comes out of their houses to watch
 They're all thinking the same thing. One of these is going to be the last one.
 ```
 
-### 9:55 · Year ten
+### 9:54 · Year ten
 
 **На экране:** огромное красное солнце касается края серой равнины — и замирает. Облако стоит. Тень от руки стоит. Вид из космоса: Земля неподвижна, половина белая, половина чёрная, между ними узкое оранжевое кольцо. Схема: Земля идёт вокруг Солнца, и кольцо медленно обходит шар. Астрид стучит костяшками по борту лодки.
 
@@ -181,11 +181,11 @@ You do the math on the wall. Forty thousand kilometers, in one year. That's four
 That's a walk! The night's coming, and it's coming at walking speed.
 It just never sits down.
 So it isn't the heat that gets you out of your house, and it isn't the dark, and it isn't the sea. The place where people can live has started to move. If you want to stay in it, you have to leave.
-Astrid walks around your father's boat. She knocks on the side. She has a look underneath.
+Astrid walks around your father's boat. She knocks on the side. She takes a look underneath.
 "That's a house," she says. "It only needs wheels."
 ```
 
-### 12:01 · The evening people
+### 12:00 · The evening people
 
 **На экране:** пила идёт по килю; автобусные колёса. Тысячи повозок от края до края оранжевой полосы: лодки, автобусы, кровати, пианино на тачке — все катят к солнцу. Пшеница по грудь, её косят на ходу, рука бросает зерно в борозду, позади сразу ложится иней. Берег последнего моря: колёса снимают, лодка плывёт. Петух на носу смотрит вперёд и молчит.
 
@@ -196,12 +196,12 @@ So you saw the bottom off your father's boat. You tell him you're sorry. And you
 There are thousands of you. Boats, and buses, and beds, and somebody with a piano, in one long line, rolling east. That's where the Sun sets now. It's always right in front of you, sitting on the edge of the world. Everything's orange. Everybody looks wonderful.
 Behind you, there's frost. In front of you, there's wheat that's had the Sun on it for months. You cut it as you go, and you put some of the seed back in the ground. It'll sleep through the night. It'll come up in the morning. And in a year, when you come past again, it'll be ready.
 Out in the deepest part of the Pacific, there's still some sea. When you get to that, you take the wheels off. It's a boat.
-You could follow the sunrise instead. Some people do. They say it's lovely and fresh over there.
+You could follow the sunrise instead. Some people do. They say it's nice and cool over there.
 But you've got a rooster.
 Not that he'd bother anyone. He isn't the one you started with. He's that one's son. He hatched on the road, in the evening, and he's never made a sound in his life.
 ```
 
-### 13:35 · What's he for?
+### 13:34 · What's he for?
 
 **На экране:** Лус, четыре года, сидит на носу лодки напротив петуха, нос к клюву. Родная деревня на вершине горы, первый причал над пустотой. Лодка сворачивает на обочину; караван катит мимо, все машут. Солнце уходит за край целиком. Звёзды; маленькая рука держит рукав. Зима внутри: печка, парус вместо одеяла. Темнота. На западе — серая нитка. В изножье кровати силуэт встаёт, отряхивается, вытягивает шею. Чёрный экран.
 

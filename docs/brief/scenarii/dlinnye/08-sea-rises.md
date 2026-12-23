@@ -2,7 +2,7 @@
 
 **По-русски:** Море поднимается на метр в день. Когда оно дойдёт до тебя?
 
-**Длинный 08** · **Длина:** 16:01 · **Слов по-английски:** 2098 · **Факты проверены:** 2026-12-23
+**Длинный 08** · **Длина:** 16:00 · **Слов по-английски:** 2097 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -59,7 +59,7 @@ It's how high above the water you live. You've probably never looked it up. If i
 Venice is one. Miami's two. Shanghai's four. Kolkata's nine. Rome's twenty-one.
 Your house is thirty-one. Your father paints it on the front door, in white, like an address.
 So do you stay, or do you go? And does it ever stop?
-It does, actually. There's a day when it stops. You can work it out from how much ice there is in the world. I'll tell you when we get there.
+It does, actually. There's a day when it stops. You can figure it out from how much ice there is in the world. I'll tell you when we get there.
 And that first evening, after dinner, your father picks up two chairs from the kitchen, and he carries them down to the beach.
 ```
 
@@ -77,7 +77,7 @@ So he puts the two chairs down, right at the edge of the water, and he sits on o
 You don't have time for this. You've got a van to pack. You've got lists.
 "Who's the other one for?" you ask him. He doesn't hear you. Or he says that he doesn't. And then you think of your mother, and you don't ask again.
 Day three. Some places have gone already. There were whole countries, out in the middle of the ocean, that were never more than a few meters high. This morning, they're the tops of some palm trees.
-Everybody got off in time. They've got their flags, and their passports, and their football team. They just don't have a country to put them in.
+Everybody got off in time. They've got their flags, and their passports, and their soccer team. They just don't have a country to put them in.
 ```
 
 ### 2:26 · Day five
@@ -92,7 +92,7 @@ A ship doesn't care about any of this. The water goes up, and the ship goes up. 
 But they've got nowhere to park. Every dock in the world is underwater. You could build a new one. By the time the concrete's dry, it's seven meters down.
 And four fifths of everything that travels between countries travels by sea. Bread. Shoes. Medicine. The part for your washing machine. It's all sitting one kilometer off the beach, in the sunshine. You can see it from the kitchen window. You just can't have it.
 So people row out, and they bring back whatever there is. In front of your town, it's a ship full of pineapples.
-You have pineapple for breakfast. You have pineapple soup. By day nine, nobody in your street can say the word without feeling ill.
+You have pineapple for breakfast. You have pineapple soup. By day nine, nobody on your street can say the word without feeling sick.
 ```
 
 ### 3:42 · Day seven
@@ -107,7 +107,7 @@ It's still dry.
 They've been building walls for a thousand years over there. They know what a leak sounds like.
 In 1953, in the worst storm that anyone could remember, in the middle of the night, one of those walls broke open. It was a hole fourteen meters wide, and it was getting wider. The mayor went and found a skipper. He had a barge, called the Two Brothers. And the mayor told him to put it in the hole.
 Think about that for a second. It's his boat. It's how he makes a living. It's probably where he sleeps.
-He tied a rowing boat to the back of it, so that he'd have a way to get home. Then he let the current take him, and he turned her sideways at the last moment. And she went in like a cork into a bottle.
+He tied a rowboat to the back of it, so that he'd have a way to get home. Then he let the current take him, and he turned her sideways at the last moment. And she went in like a cork into a bottle.
 And that was that. The hole was shut.
 So now they're standing up there again, a whole country of them, passing sandbags. They hold it for a week. By then, Venice has been gone for six days, and Miami for five.
 Then the sea comes over the top, all the way along. You can't put a barge in that.
@@ -126,7 +126,7 @@ It has. They lived right there, between England and Denmark, where the map's blu
 In 1931, a fishing boat was working out in the North Sea, forty kilometers from land. The net came up with a big lump of black earth in it. The skipper hit it with a shovel, to break it up and throw it back. And something fell out onto the deck.
 It was the point of a spear. Somebody had carved it out of a piece of antler, with a neat row of teeth down one side. It must've taken them days.
 Nobody goes hunting for deer at the bottom of the sea.
-There was a country down there. It had hills, and rivers, and birch trees, and people lived in it for thousands of years. Then the ice melted, and the water came. It didn't do a meter in a day. It did a meter in a lifetime. One after another, the hills turned into islands. And every so often, somebody must have picked up the fire, and carried it a bit higher.
+There was a country down there. It had hills, and rivers, and birch trees, and people lived in it for thousands of years. Then the ice melted, and the water came. It didn't do a meter in a day. It did a meter in a lifetime. One after another, the hills turned into islands. And every so often, somebody must have picked up the fire, and carried it a little higher.
 You tell your father about it that evening. He nods, as if they were neighbors of his.
 Then he moves the chairs.
 ```
@@ -140,14 +140,14 @@ Then he moves the chairs.
 ```text
 Day twenty. Rome's got until tomorrow.
 And then there's a man on the radio. He's a fisherman, in a village in Greenland. He says that where he lives, it isn't coming up at all. Some mornings, he says, it's lower than it was the night before.
-Everybody thinks he's been drinking. He's quite right.
-Ice is heavy. There's a piece of it on Greenland that's three kilometers thick. It's so heavy that it pulls on things. It pulls the sea toward it, just like the Moon does, only it never stops. So there's a sort of hill of water, leaning against Greenland. Nobody ever noticed. You can't see a hill when you're floating on it.
+Everybody thinks he's been drinking. He's absolutely right.
+Ice is heavy. There's a piece of it on Greenland that's three kilometers thick. It's so heavy that it pulls on things. It pulls the sea toward it, just like the Moon does, only it never stops. So there's a hill of water, leaning against Greenland. Nobody ever noticed. You can't see a hill when you're floating on it.
 Now the ice is going, and it's letting go of the hill. And all that water has to run off somewhere.
-One meter a day was only ever the average. Some of what's in your street tonight used to be his.
+One meter a day was only ever the average. Some of what's on your street tonight used to be his.
 He says he's very sorry. He sounds as if he means it.
 ```
 
-### 8:19 · Day twenty-five
+### 8:18 · Day twenty-five
 
 **На экране:** лодка скользит над затопленной улицей, вода прозрачная: под килем фонари, автобусная остановка, дверь `12` нараспашку. Из почтовой щели выплывает рыбка. Глубже всех — скамейка, на ней, раскинув руки по спинке, сидит осьминог.
 
@@ -155,7 +155,7 @@ He says he's very sorry. He sounds as if he means it.
 
 ```text
 Day twenty-five. The woman at number twenty-three left you a key, and asked you to water her plants. You row over there, just to look.
-It's very clear today. You lean over the side, and there's your street. There's the bus stop. There's number twelve, with the door standing open. A small fish comes out through the letterbox, as if it were late for something.
+It's very clear today. You lean over the side, and there's your street. There's the bus stop. There's number twelve, with the door standing open. A small fish comes out through the mail slot, as if it were late for something.
 And right down at the bottom, there's his bench. There's an octopus on it. It's got its arms spread out along the back, like somebody with the whole afternoon free.
 You tell him that evening. You're afraid that he might be upset.
 "Good," your father says. "It's a nice spot."
@@ -174,13 +174,13 @@ You've been ready for two weeks. Everything you own is in the van. The engine's 
 He's in the kitchen. He's wiping the table.
 "Dad," you say.
 "Nearly done," he says.
-He does the corners. He hangs the cloth over the tap. He looks around the room once, the way you do in a hotel, to see if you've left anything. Then he picks up the two chairs. He walks out through the back door, and up through the vegetable garden, and he puts them down at the edge of the water.
+He does the corners. He hangs the dishcloth over the faucet. He looks around the room once, the way you do in a hotel, to see if you've left anything. Then he picks up the two chairs. He walks out through the back door, and up through the vegetable garden, and he puts them down at the edge of the water.
 And he sits there, and he watches his own house.
 You stay by the van. You've got the straps to check.
 In the morning, there's only the chimney. He moves the chairs.
 ```
 
-### 10:24 · Day forty
+### 10:23 · Day forty
 
 **На экране:** карта: материки почти не изменились, но с узкой каймы у берегов поднимаются два с лишним миллиарда огоньков. Самый верхний дом на холме, дверь `74` открыта настежь: люди на лестнице, в коридоре, один спит в ванне; хозяйка ставит на полку ещё чашки. Берег: два стула. Три. Одиннадцать.
 
@@ -197,7 +197,7 @@ And in the evening, one of them wanders down the hill, and asks your father what
 The next day, there are three chairs. A day later, there are eleven.
 ```
 
-### 11:52 · Day fifty-two
+### 11:51 · Day fifty-two
 
 **На экране:** белый купол Антарктиды тает; из-под него проступает чёрная мокрая порода, хребты, долины, озёра впервые видят небо. Облёт: ни дороги, ни дома, ни следа. Люди на холме смотрят на экран одного телефона, прислонённого к чайнику.
 
@@ -209,7 +209,7 @@ There's been ice on it for thirty-four million years. In some places it was more
 It's coming out.
 There's a range of mountains down there as big as the Alps. They were found in 1958. Nobody's ever laid eyes on them. There are lakes that have been in the dark for millions of years. And there's old soil, with roots in it, because there was a forest here once.
 It's about the size of Australia. It's black, and it's wet, and it's freezing cold. There isn't a road. There isn't a grave. There isn't one door, with one number on it.
-Forty-one people are looking at it on a phone that's leaning against the kettle. Nobody says anything for quite a while.
+Forty-one people are looking at it on a phone that's leaning against the kettle. Nobody says anything for a good long while.
 Then the man from the bathtub says, "You could put a house there."
 ```
 
@@ -229,7 +229,7 @@ There isn't any more. There never was.
 So what's yours? Under sixty-six, it finds you. Over sixty-six, it can't. The middle of Los Angeles is seventy-one.
 ```
 
-### 14:22 · Day sixty-seven
+### 14:21 · Day sixty-seven
 
 **На экране:** вечер, триста человек на стульях, босые, вода у самых ножек. Привычное движение: все встают, наклоняются. Отец сидит. Крупно: ножки стула, вокруг них песок светлеет — сухой. Волна не доходит. По всему склону люди один за другим смотрят себе под ноги и опускают стулья. Рука старика похлопывает по сиденью второго стула. Два силуэта рядом, море стоит. Обрыв.
 

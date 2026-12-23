@@ -154,16 +154,16 @@ She gets hold of your hand, and she doesn't let go of it. And when the ten minut
 
 ```text
 So what stops it? You've been waiting for this. It wasn't food. It wasn't water, or air, or room. What do we run out of?
-In 1964, a physicist in England sat down to work it out. He was half joking, but the math was serious. Let's be generous, he said. Let's say they solve everything. They build over the oceans. They live in one building, two thousand floors high, that goes all the way around the planet. He gave them every invention he could think of. And he kept on doubling, for the better part of a thousand years.
+In 1964, a physicist in England sat down to figure it out. He was half joking, but the math was serious. Let's be generous, he said. Let's say they solve everything. They build over the oceans. They live in one building, two thousand floors high, that goes all the way around the planet. He gave them every invention he could think of. And he kept on doubling, for the better part of a thousand years.
 And then he hit a wall. There's one thing you can't invent your way out of.
 You're warm.
-Put your hand on your neck. That's about as much heat as an old light bulb, and you never switch it off. It drifts out into the room, and out of the window, and up into space. One of you doesn't matter.
+Put your hand on your neck. That's about as much heat as an old light bulb, and you never switch it off. It drifts out into the room, and out the window, and up into space. One of you doesn't matter.
 But now it's 2823, and there are sixty thousand trillion of you, packed together, all of you warm, with all your machines. And an air conditioner won't help. All it does is move the heat outside, and there isn't an outside. A planet can only cool down so fast.
 From space, the roof of the world is glowing orange. It's a thousand degrees out there.
 So we never ran out of bread. We never ran out of room. In the end, we'd cook ourselves, just by being alive.
 ```
 
-### 10:49 · The last doubling
+### 10:48 · The last doubling
 
 **На экране:** всё отматывается: этажи складываются вниз, стены выезжают из квартиры, пианино возвращается, солнце на полу. Тот же график 1960 года: линия взлетает — и на самом краю листа перо вздрагивает и плавно гнётся. Люди со спины в квартирах разных стран, за столом сначала восемь детских стульев, потом три, потом один.
 
@@ -177,7 +177,7 @@ In 1974, there were four billion people on Earth. In 2022, there were eight. Tha
 It was probably the last one.
 Those three scientists weren't fools. Their line fit two thousand years of people. It was a beautiful line. They published it in 1960. And about three years later, for the first time, it began to bend.
 Mostly, nobody ordered it. In nearly every country, for a hundred different reasons, people had fewer children than their parents did. Babies stopped dying. Girls stayed in school. You didn't need six more hands to bring in the harvest. That's really all it took. Think about it. How many did your great-grandmother have? How many did your mother?
-Today, the United Nations thinks we'll get to a bit over ten billion, sometime in the 2080s. And then there'll be fewer of us every year. That hasn't happened since the Black Death.
+Today, the United Nations thinks we'll get to a little over ten billion, sometime in the 2080s. And then there'll be fewer of us every year. That hasn't happened since the Black Death.
 One person in four already lives in a country where it's begun.
 ```
 
@@ -192,10 +192,10 @@ If you want to know what that looks like, there's a village in the mountains of 
 As you drive in, there's a man fishing in the river. There's a family waiting at the bus stop. Some workers are taking a break by the side of the road. You wave.
 Nobody waves back.
 They're dolls. They're as big as people, and they're wearing people's clothes.
-About three hundred people used to live there. Twenty-something years ago, a woman came home to look after her father. She needed a scarecrow for the field. So she made one that looked like him. And the next morning, the neighbors walked past, and they said hello to it.
+About three hundred people used to live there. Twenty-something years ago, a woman came home to take care of her father. She needed a scarecrow for the field. So she made one that looked like him. And the next morning, the neighbors walked past, and they said hello to it.
 So she made another one. After that, when somebody moved away, or died, she'd sew them again, and put them back where they used to sit. She's made more than four hundred.
 There are twenty-five people in the village now. And three hundred and fifty dolls.
-The school closed in 2012. It had two pupils left. Before they went, each of them made a doll of themselves, and dressed it in their own clothes.
+The school closed in 2012. It had two students left. Before they went, each of them made a doll of themselves, and dressed it in their own clothes.
 They're still in there, at their desks, looking at the board.
 ```
 

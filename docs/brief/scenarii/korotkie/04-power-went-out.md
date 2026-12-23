@@ -14,7 +14,7 @@ What if the power went out everywhere, forever?
 One second. Elevators stop between floors. In one Madrid blackout, firefighters opened two hundred and eighty-six of them.
 One minute. Ten thousand planes are in the air, and every runway just went dark.
 Four hours. The food in your fridge starts to spoil.
-One day. No pumps. The taps run dry.
+One day. No pumps. The faucets run dry.
 First night. Look up. When Los Angeles lost power in 1994, people called about a strange glowing cloud.
 It was the Milky Way. They had never seen it.
 So how long until someone fixes it?

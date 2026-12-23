@@ -89,7 +89,7 @@ By day nine, you've carried it up forty-one floors, one piece at a time. A searc
 You pick the tallest tower in the city, right on the bay. When you switch it on, it hits the clouds. You could see it from anywhere. It says one thing: somebody's here.
 And you can't miss a night. That's the whole point. What if you're sick? What if you're asleep, or stuck on the other side of town, and that's the one night somebody's passing by?
 So you put a timer on it. Every evening at eight, it comes on. At midnight, it goes off. It doesn't need you at all.
-You're quite proud of that timer.
+You're pretty proud of that timer.
 Then you sit down next to it, and you wait.
 ```
 
@@ -105,7 +105,7 @@ It's inland, low down, between some trees. Small. Steady. You don't take a jacke
 It's a garden lamp.
 One of those little ones on a stick, with a solar panel on top. It charges all day, and when it gets dark, it switches itself on.
 You sit on the grass next to it until the morning.
-After that, you see them everywhere. The city's full of lights that come on by themselves. Signs. Bus stops. A shop window with a wooden soldier that waves. Every night, right on time, and there's nobody behind any of them.
+After that, you see them everywhere. The city's full of lights that come on by themselves. Signs. Bus stops. A store window with a wooden soldier that waves. Every night, right on time, and there's nobody behind any of them.
 So you make yourself a rule. If a light comes on by itself, you don't run.
 ```
 
@@ -120,7 +120,7 @@ Day forty-four. Somebody's been stealing your sausages.
 He's small and brown, and only one of his ears stands up. You open him a can of dog food. He looks at it. Then he looks at yours. So you swap.
 You call him Tuesday, because that's what day it is. You're almost sure.
 Now let's do hunger. That's what most people pick.
-A scientist once worked it out. One ordinary supermarket, just one, could keep one person alive for fifty-five years. Sixty-three, if you eat the dog food, too. And there are two hundred supermarkets in this city.
+A scientist once did the math. One ordinary supermarket, just one, could keep one person alive for fifty-five years. Sixty-three, if you eat the dog food, too. And there are two hundred supermarkets in this city.
 The fresh food's gone in a week. Stay away from the meat counter for a year. But a can doesn't know what date is printed on it. If it isn't swollen, and it hasn't rusted through, it's dinner.
 Water comes off the roof. And cold? You live in a city full of furniture, and you've got a stove. That winter, you burn an entire conference table. It was ugly anyway.
 So hunger's out, and so is cold. Was one of those yours?

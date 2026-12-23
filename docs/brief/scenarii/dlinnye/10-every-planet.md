@@ -2,7 +2,7 @@
 
 **По-русски:** Сколько ты проживёшь на каждой планете?
 
-**Длинный 10** · **Длина:** 15:49 · **Слов по-английски:** 2052 · **Факты проверены:** 2026-12-23
+**Длинный 10** · **Длина:** 15:49 · **Слов по-английски:** 2053 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -94,7 +94,7 @@ The Moon doesn't get a button in here. It isn't a planet. But remember it. Three
 
 ### 4:01 · Two. Venus
 
-**На экране:** двери: ослепительно-рыжее, хруст, темнота; табло `0`. Скафандр: `0`. Поверхность: плоские камни, титановый шар с лапами, на нём бегут цифры `2:07:00`, лампочка гаснет. Лифт едет вверх сквозь жёлтый туман; двери: облака до горизонта, герой в рубашке, маске и дождевике; рядом висит в воздухе обычный дом с занавесками.
+**На экране:** двери: ослепительно-рыжее, хруст, темнота; табло `0`. Скафандр: `0`. Поверхность: плоские камни, титановый шар с лапами, на нём бегут цифры `2:07:00`, лампочка гаснет. Лифт едет вверх сквозь жёлтый туман; двери: облака до горизонта, рядом `+27 °C · 81 °F`, герой в рубашке, маске и дождевике; рядом висит в воздухе обычный дом с занавесками.
 
 **Слышно:** один удар, как пресс. Лифтовая музыка продолжается как ни в чём не бывало. Наверху — ветер, хлопают занавески. пауза 2 с
 
@@ -104,13 +104,13 @@ Well. That's a zero.
 It's four hundred and sixty degrees down there. That melts lead. And the air's so heavy that it's like having a kilometer of ocean on top of you. With the suit on, it's also a zero.
 So what's the best anyone's ever done? In 1982, there was a machine. It was a ball made of titanium, as thick as a safe, and they'd made it as cold as they could before they dropped it in. It was built to last for thirty-two minutes. It took photos. It drilled a hole. It lasted for two hours and seven minutes. Nothing's ever really beaten that.
 But hold the doors a second. Venus has an upstairs.
-Go up fifty-four kilometers, into the clouds, and it's twenty-seven degrees. The pressure's like on a high mountain. You still can't breathe that air, and the clouds are acid. So you want a mask and a good raincoat. But you don't need a suit.
+Go up fifty-four kilometers, into the clouds, and it's as warm as a day in June. The pressure's like on a high mountain. You still can't breathe that air, and the clouds are acid. So you want a mask and a good raincoat. But you don't need a suit.
 What would you stand on? That's the nice part. The air on Venus is so heavy that ours would float in it. If you filled a house with plain, ordinary air, it'd just hang there, like a balloon.
 In 1985, two real balloons did that. They lasted for two days. And it was only their batteries that died.
 Downstairs, zero. Upstairs, two days.
 ```
 
-### 5:42 · Four. Mars
+### 5:44 · Four. Mars
 
 **На экране:** двери: рыжая пустыня, холм, мягкий свет — как дома. Герой шагает, не раздумывая, и сразу хватается за косяк. Табло `90 s`. Скафандр, купол с грядками, календарь перелистывается; сквозь потолок и руку проходят тонкие искры. Голубой закат.
 
@@ -118,17 +118,17 @@ Downstairs, zero. Upstairs, two days.
 
 ```text
 We're skipping number three. We'll come back to that.
-Mars. It looks like home, doesn't it? There's sand. There's a hill. There's a bit of a breeze. You'd walk straight out there without thinking.
+Mars. It looks like home, doesn't it? There's sand. There's a hill. There's a little breeze. You'd walk straight out there without thinking.
 Ninety seconds.
 There's hardly anything in that breeze. It's less than one percent of the air we've got. As far as your blood's concerned, this is just Mercury with a nicer view.
 Now put the suit on. Bring a tent, and some potatoes. And finally, we're getting somewhere. Eight hours. A day. A month. You'd start giving names to the rocks.
 But there's something here that you can't see. It comes out of deep space, all the time, from everywhere. It's tiny pieces of stars that blew up a long time ago, and they go straight through your tent, and straight through you. At home, there's something in the way. Here, there isn't.
-It adds up, a bit more every day. After about two and a half years, your doctor says that's enough.
+It adds up, a little more every day. After about two and a half years, your doctor says that's enough.
 Two and a half years. That's the best number on the board by a long way.
 And every evening, you'd get a blue sunset.
 ```
 
-### 7:11 · Five. Jupiter
+### 7:12 · Five. Jupiter
 
 **На экране:** двери: под порогом нет пола, только небо. Падение: охристые облака-горы, термометр сбоку ползёт `−108°`, `−50°`, `0°`, `+20°` — секунда покоя, герой раскидывает руки, — `+80°`, `+150°`. Маленький зонд на парашюте мигает и гаснет.
 
@@ -146,7 +146,7 @@ We did send something down there, in 1995. It had a heat shield, and a parachute
 One hour.
 ```
 
-### 8:37 · Six. Saturn
+### 8:38 · Six. Saturn
 
 **На экране:** двери: то же падение, но через всё небо, от края до края, дуга колец. Старый аппарат с тарелкой входит в атмосферу, его мотает, тарелка упрямо поворачивается обратно к далёкой синей точке. Зал управления, спины. Экран, линия становится ровной.
 
@@ -157,19 +157,19 @@ Saturn. It's the same fall. The view's better.
 There was a machine that knew this place better than anybody. It was called Cassini, and it flew around Saturn for thirteen years. In 2017, it was running out of fuel. And the people who'd built it didn't want it to crash into one of the moons, because there might be something alive there.
 So they pointed it at the planet.
 It went in at more than a hundred thousand kilometers an hour. The air took hold of it, and tried to spin it around. And all the way down, it kept on firing its little engines, to keep its dish pointing back at us. So that it could go on talking. It wasn't sending pictures anymore. It was telling us what the air tasted like.
-They'd worked out to the second when it would go quiet.
+They'd figured out, to the second, when it would go quiet.
 It went on for thirty seconds longer than that.
 In the suit? Call it an hour. The same as Jupiter. But you'd spend it looking up.
 ```
 
-### 9:56 · Seven and eight
+### 9:57 · Seven and eight
 
 **На экране:** двери: бледно-бирюзовая пустота — нос морщится, двери закрываются. Двери: тёмно-синий ураган, на пороге едва светлее, чем на кухне вечером. Крохотный «Вояджер» пролетает мимо обоих и уменьшается. На табло два `?`.
 
 **Слышно:** Уран: мушиная тишина и «фу». Нептун: рёв, от которого трясётся кабина. пауза 2 с
 
 ```text
-Uranus. The clouds smell of rotten eggs. Fifteen seconds is plenty.
+Uranus. The clouds smell like rotten eggs. Fifteen seconds is plenty.
 Neptune. The wind does two thousand kilometers an hour. Far down, where nobody's ever going to go, it may be raining diamonds. It's the middle of the day, and it's about as bright as your kitchen in the evening.
 And how long would you last there, in the suit?
 Nobody knows. Nobody's ever tried it, not even with a machine. One spacecraft flew past each of them, once. It went by Uranus in 1986, and by Neptune in 1989. It took some pictures, and it kept on going, and nobody's been back.
@@ -177,7 +177,7 @@ Two question marks.
 So that's the board. A lot of zeros and minutes. And one good number, on Mars.
 ```
 
-### 10:52 · The little door
+### 10:54 · The little door
 
 **На экране:** под панелью — маленькая дверца, за ней ещё одна кнопка без номера. Двери: оранжевая дымка, пологий берег, тёмное озеро без волн. Герой в маске и гигантском пуховике стоит спокойно, ничего не происходит. Крылья из фанеры и ткани. Взмах, ещё — ноги отрываются. Полёт над озером. Внизу на гальке маленький замолчавший аппарат.
 
@@ -196,7 +196,7 @@ In 2005, we landed something there. Nothing that we've made has ever landed fart
 And you? Until your coat gets cold. That's the only place on the whole trip where I'd say that you might not want to come back.
 ```
 
-### 12:36 · G
+### 12:37 · G
 
 **На экране:** панель: третья кнопка, палец убран — на ней `G`. Двери: океан до горизонта, волна захлёстывает порог. Закрылись. Снова океан. Ночной океан. Ледяная пустыня. Лес, два глаза в темноте. На десятый раз — поле, мелкий дождь, корова смотрит в лифт и жуёт. Табло: `EARTH · NO SUIT · A FEW HOURS`.
 
@@ -210,11 +210,11 @@ Press it.
 The doors open. It's water. It's water all the way to the horizon, on every side, and it's cold.
 Try again. Water. Try again. Water, and it's night. You press it harder, as if that would help.
 You press it ten times. Seven times, it's the sea. Once it's ice, with a wind that hurts. Once it's a forest, and there's something in there looking at you.
-And once, the doors open, and it's a field. It's raining a bit. There's a cow.
+And once, the doors open, and it's a field. It's raining a little. There's a cow.
 So what do we put up there for Earth? A few hours? That's worse than Mars.
 ```
 
-### 13:52 · The other column
+### 13:53 · The other column
 
 **На экране:** крючок в кабине пуст. Герой оглядывает себя: куртка, носки. Камера выходит сквозь крышу лифта вверх: дождь, облака, самолёт, падающая звезда сгорает искрой; тонкая голубая кромка Земли. Искры из глубины космоса гаснут в ней, не долетев. Порез в голубой плёнке сам затягивается.
 
@@ -224,7 +224,7 @@ So what do we put up there for Earth? A few hours? That's worse than Mars.
 Hang on. That's without a suit. You still have to do the other column. You put on the best suit that there is, and you try it again.
 You look for it. It isn't on the hook.
 So here's what you ought to know about that suit.
-It's a hundred kilometers thick. There are ten tons of it above every square meter. It's pressing on you right now, exactly hard enough to stop the water on your tongue from boiling. Those little pieces of stars, the ones on Mars? It catches nearly all of them. Rocks fall on it, about fifty tons of them every day, and it burns them up. You lie on your back in the grass, and you call it a shooting star. It keeps you at fifteen degrees, more or less. If you make a hole in it, it closes up again.
+It's a hundred kilometers thick. There are ten tons of it above every square meter. It's pressing on you right now, exactly hard enough to stop the water on your tongue from boiling. Those little pieces of stars, the ones on Mars? It catches nearly all of them. Rocks fall on it, about fifty tons of them every day, and it burns them up. You lie on your back in the grass, and you call it a shooting star. It keeps you warm, more or less. If you make a hole in it, it closes up again.
 It wasn't sewn by anyone. It took a couple of billion years, and there's only one. It comes in one size.
 You've never been out of it. Not for a second.
 You're wearing it.
@@ -241,7 +241,7 @@ So here's the board. Mercury, eight hours. Venus, zero. Mars, two and a half yea
 And Earth, with the suit.
 It says: your whole life.
 The doors start to close. You look at the other seven buttons.
-You look at the field. It's still raining a bit.
+You look at the field. It's still raining a little.
 You get out.
 ```
 

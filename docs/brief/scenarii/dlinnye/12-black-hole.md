@@ -2,7 +2,7 @@
 
 **По-русски:** Чёрная дыра проходит через Солнечную систему. От 1-го дня до 365-го
 
-**Длинный 12** · **Длина:** 15:59 · **Слов по-английски:** 2068 · **Факты проверены:** 2026-12-23
+**Длинный 12** · **Длина:** 16:03 · **Слов по-английски:** 2076 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -70,7 +70,7 @@ Your daughter's sitting at the other table. She's six. They've got to learn all 
 So here's what's coming. It's round, it's black, and it's fifty-nine kilometers across. You could drive past it in forty minutes. And it weighs as much as ten Suns.
 There's no light on it. It doesn't make a sound. Nobody's ever going to see it. So how does anybody know that it's there?
 The same way that we found Neptune.
-In the 1840s, there was something the matter with Uranus. It kept on turning up in the wrong place. It was only a tiny bit off. But planets aren't supposed to be late. So a man in Paris sat down with a pen, and he tried to work out what could be pulling on it. It took him months. He didn't go anywhere near a telescope. And in the end, he knew where the thing had to be, and he put it in a letter to Berlin.
+In the 1840s, there was something the matter with Uranus. It kept showing up in the wrong place. It was only a tiny bit off. But planets aren't supposed to be late. So a man in Paris sat down with a pen, and he tried to work out what could be pulling on it. It took him months. He didn't go anywhere near a telescope. And in the end, he knew where the thing had to be, and he put it in a letter to Berlin.
 They got it on the twenty-third of September, 1846. They looked that same night. And there it was. It was a whole new planet, and he'd missed it by less than two widths of the Moon.
 That was Neptune.
 And now it's Neptune that's late.
@@ -86,17 +86,17 @@ And there's nothing there.
 
 ```text
 Is it going to swallow us?
-That's what everyone thinks. It's a hole, so things must go down it, like a bath. But it isn't like that. It's just very heavy. If you took the Sun away tonight, and you put a black hole there that weighed the same, the Earth wouldn't go anywhere. It'd carry on around it, year after year. It'd be dark, that's all.
-The trouble's the other way round. It doesn't suck. It throws.
+That's what everyone thinks. It's a hole, so things must go down it, like a bath. But it isn't like that. It's just very heavy. If you took the Sun away tonight, and you put a black hole there that weighed the same, the Earth wouldn't go anywhere. It'd keep going around it, year after year. It'd be dark, that's all.
+The trouble's the other way around. It doesn't suck. It throws.
 You're standing on the ice. Somebody comes past you, much too fast, and grabs your hand, and lets go. You don't end up in his pocket, do you? You end up on the other side of the rink.
-So we ran it. We put the Sun, and the Earth, and ten Suns' worth of nothing in a computer. And we sent it through four thousand times, a bit closer in, or a bit farther out.
-How many times did it swallow us? None. There was one time when it came near enough to pull us to pieces. That's one in four thousand.
+So we ran it. We put the Sun, and the Earth, and ten Suns' worth of nothing in a computer. And we sent it through four thousand times, a little closer in, or a little farther out.
+How many times did it swallow us? None. There was one time when it came close enough to pull us apart. That's one in four thousand.
 And how many times did it throw us away from the Sun, for good, into the dark? Well, that depends. If it comes in closer to the Sun than we are, it's nine times out of ten. If it goes by out past Mars, it's one in eight.
 So where's it going to go by?
 They'll know in the summer, they say.
 ```
 
-### 4:16 · Nobody calls
+### 4:15 · Nobody calls
 
 **На экране:** телефон на столе типографии, пыль на трубке. Февраль, март: на стене переворачиваются листы. Пустая графа «orders». Кабинет зубного: врач с карточкой и герой одновременно опускают глаза. Девочка выводит `JUNE`.
 
@@ -105,12 +105,12 @@ They'll know in the summer, they say.
 ```text
 By March, you'd normally have had the first orders in for next year. The bank always takes four thousand, with its name along the bottom. It hasn't called.
 Nobody says why. They say that they're still thinking about it.
-And then you start to hear it everywhere. People have stopped saying "next year." They say "later on." They say "we'll see." You go to the dentist, and he asks if you'd like to book in for the next one, and you both look at the floor.
+And then you start to hear it everywhere. People have stopped saying "next year." They say "later on." They say "we'll see." You go to the dentist, and he asks if you'd like to book the next one, and you both look at the floor.
 Can't we do anything about it? What would you do? You can't push it. It weighs ten Suns. Whatever you throw at it, it just gets a tiny bit heavier.
 Your daughter's got as far as June. She says that it's an easy one.
 ```
 
-### 5:17 · Day 137
+### 5:15 · Day 137
 
 **На экране:** крыши вечером, на каждой люди с задранными головами; над ними обыкновенное небо. Двор соседа, самодельный телескоп. В окуляре одна звезда. Ужин, пар над тарелкой. В окуляре — две, по обе стороны ничего. Орбитальный телескоп, шесть лет мелькают листами.
 
@@ -119,7 +119,7 @@ Your daughter's got as far as June. She says that it's an easy one.
 ```text
 It's gone past Uranus. You'd think there'd be something to look at by now. Everybody's up on the roof. And it's just the sky. It's the same one as always.
 That's the worst part, really. You'd be happier with a comet.
-But there's a man down the road who's got a telescope in his yard, and he lets you have a go. He isn't pointing it at the black hole. You can't. He's pointing it at the stars behind. "Look at that one," he says. It's one small star, all on its own.
+But there's a man down the road who's got a telescope in his yard, and he lets you take a turn. He isn't pointing it at the black hole. You can't. He's pointing it at the stars behind. "Look at that one," he says. It's one small star, all on its own.
 You go in and have your supper. You come back out. You look again.
 There are two of it. There's one on each side of nothing.
 Nobody's touched that star. It's only that the light's had to go around something to get to you, and it's come around both sides.
@@ -129,7 +129,7 @@ No. We'd know. And we'd have known about it for a lot longer than a year. Neptun
 It's on time. Somebody checks.
 ```
 
-### 7:15 · Day 200
+### 7:13 · Day 200
 
 **На экране:** июль, жара, вентилятор. По радио число: `1 in 8`. Дверь звякает: старая женщина в шляпке, со спины; кошелёк уже открыт. Она садится на стул у стены, ставит сумку на колени. Станок оживает, листы летят. Она уносит два свёрнутых в трубку календаря.
 
@@ -147,7 +147,7 @@ Well, what can you do? You print it. Your daughter does the pictures. There are 
 The lady takes two.
 ```
 
-### 8:14 · Day 307
+### 8:13 · Day 307
 
 **На экране:** в бинокль: Юпитер и четыре точки в ряд. Следующая ночь — три. Небо в ускоренной съёмке: Юпитер едет мимо неподвижных звёзд. Схема: большой чёрный шар дёргает Солнце за невидимую верёвку, четыре малые планеты держатся за него, как дети за пальто, четыре большие отстают и уходят в темноту.
 
@@ -158,12 +158,12 @@ You don't need a telescope for Jupiter. It's the bright one. If you've got a pai
 In November, it goes by Jupiter.
 The next night, there are three.
 And Jupiter's in the wrong place. Not by a little bit, like Neptune. You can see it from the street. The night after, it's farther off. It's going across the stars by two or three widths of the Moon, every night, and it doesn't slow down. It isn't lost. It's leaving.
-Saturn's leaving, too, with all its rings on. So are the last two. And here's the funny thing. Nobody's pulled them off the Sun. It's the Sun that's been pulled. It got such a jerk, sideways, that anything close enough went along with it. Mercury did. Venus did. We did, and so did Mars, like kids who've got hold of somebody's coat.
+Saturn's leaving, too, with all its rings on. So are the last two. And here's the funny thing. Nobody's pulled them off the Sun. It's the Sun that's been pulled. It got yanked sideways, so hard that anything close enough went along with it. Mercury did. Venus did. We did, and so did Mars, like kids who've got hold of somebody's coat.
 The big ones were too far back. They let go.
 You always think of the planets as ours. They were just never very far away.
 ```
 
-### 9:45 · Day 365
+### 9:44 · Day 365
 
 **На экране:** набережная: вода выше причальной стенки, лодки вровень с окнами кафе; на небе одна луна. Крыша, ночь, одеяло на двоих. Календарь: осталась клетка `31`. Одна звезда над трубой раздваивается, держится, снова одна. Девочка ставит крестик, смотрит вверх.
 
@@ -180,7 +180,7 @@ Your daughter crosses off the last square. She looks up. She waits.
 "Is that it?" she says.
 ```
 
-### 11:10 · Day 366
+### 11:08 · Day 366
 
 **На экране:** восход, все стоят у окон. Газетная полоса без марки: `STAYING`. Кухня соседа: дырочка в ставне, на стене солнечное пятно, он обводит его карандашом. Круги — один в другом, всё меньше. Май: на календаре ягнята, за окном снег, гавань во льду. Рука с карандашом — линия ложится в линию.
 
@@ -189,7 +189,7 @@ Your daughter crosses off the last square. She looks up. She waits.
 ```text
 In the morning, there's a Sun. Everybody's at the window, to make sure.
 They've done the math, and we're staying. It isn't going to be the same road as before. But we're staying. The black hole's already on its way out. It never even noticed.
-There's only one thing. The Sun's a bit small.
+There's only one thing. The Sun's a little small.
 The man down the road's got a hole in his shutter. It makes a round spot of light on the kitchen wall, and that's the Sun. Every day, at noon, he draws around it with a pencil. And every day, the circle's smaller than the one before.
 By February, it's three-quarters as wide as it was. It's snowing in places that don't have a word for it. Children have started to draw the Sun small. Everybody knows the math. They can say it by heart. It's supposed to do this. It'll turn around. And every morning, they go to the window, and it's smaller.
 You look at the calendar. It's May. It's got lambs on it. There's ice in the harbor.
@@ -198,9 +198,9 @@ And on the fifteenth of May, he draws around it, and he stops, and he calls you 
 It's gone right on top of yesterday's.
 ```
 
-### 12:59 · December
+### 12:58 · December
 
-**На экране:** октябрь: улица, пальто летят в воздух. Стена: новый круг шире самого первого. Белое небо, асфальт плывёт, все сидят по шею в море, в шляпах. Глобус: Норвегия и Новая Зеландия одинаково горят летом. В пустой типографии календарь: снеговик.
+**На экране:** октябрь: улица, пальто летят в воздух. Стена: новый круг шире самого первого. Белое небо. Дорога в пустыне: на асфальте шипит яичница, рядом `+60 °C · 140 °F`. Все сидят по шею в море, в шляпах. Глобус: Норвегия и Новая Зеландия одинаково горят летом. В пустой типографии календарь: снеговик.
 
 **Слышно:** колокола, крики радости — и постепенно только цикады, сухие, громкие. Плеск. пауза 4 с
 
@@ -208,14 +208,14 @@ It's gone right on top of yesterday's.
 It comes back. In October, it's just the size that it was when you were little. People run out into the street, and take their coats off, and hug each other.
 And the man draws his circle. The next day, it's bigger. The day after that, it's bigger still.
 Nobody told it to stop.
-By December, it's nearly half as wide again. It gives us twice as much heat. In the winter, we were out where Mars used to go. Now we're in where Venus used to be, and it's summer everywhere, all at once, in Norway and in New Zealand on the same day. Mars crosses our road now, by the way. It does it twice a lap. There's plenty of room.
-In the middle of Australia, it's over sixty degrees. Nobody lives in the middle of anything anymore.
+By December, it's almost one and a half times as wide as it ought to be. It gives us twice as much heat. In the winter, we were out where Mars used to go. Now we're in where Venus used to be, and it's summer everywhere, all at once, in Norway and in New Zealand on the same day. Mars crosses our road now, by the way. It does it twice a lap. There's plenty of room.
+In the middle of Australia, you could fry an egg on the road. Nobody lives in the middle of anything anymore.
 You live by the sea. Everybody does. It's the only thing that's kept its head. It takes so long to warm up that it still remembers the winter.
 So you sit there in the water, up to your neck, with a hat on. You've brought the calendar.
 It's a snowman.
 ```
 
-### 14:26 · The rest of it
+### 14:29 · The rest of it
 
 **На экране:** последний день декабря, типография, колокольчик. Старушка кладёт на прилавок календарь: все клетки зачёркнуты. Карандаш, столбики цифр: `434 ÷ 12`, `÷ 13`, `÷ 14 = 31`. Четырнадцать чистых листов в ряд, на двух нет названий. Девочка — ей уже восемь — встаёт на цыпочки и шепчет. Чёрный экран.
 
@@ -250,7 +250,7 @@ She thinks about it for a whole day. Then she comes over to your table, and she 
 | Прилив от дыры у Земли (256 млн км) — 0,9 лунного | наш расчёт |
 | Новая орбита: 0,71–1,54 а. е. (как Венера и как Марс), год 434 дня; дальше всего 15 мая, ближе всего 21 декабря; тепла от 0,42 до 1,98 нынешнего | наш расчёт |
 | Вода при такой вытянутой орбите не исчезает: океан сглаживает | Williams, Pollard, 2002; Dressing и др., 2010 |
-| «Больше шестидесяти градусов» в центре Австралии | наша оценка: рекорды сегодня — 50–57 °C, тепла вдвое больше |
+| Яичница на асфальте в центре Австралии: воздух больше 60 °C | наша оценка: рекорды сегодня — 50–57 °C, тепла вдвое больше |
 
 ## Осторожно
 

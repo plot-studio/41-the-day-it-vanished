@@ -2,7 +2,7 @@
 
 **По-русски:** Солнце исчезло. Сколько ты продержишься?
 
-**Длинный 01** · **Длина:** 17:13 · **Слов по-английски:** 2261 · **Факты проверены:** 2026-12-23
+**Длинный 01** · **Длина:** 17:14 · **Слов по-английски:** 2262 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -89,11 +89,11 @@ Down here, almost nothing does.
 
 ```text
 Day three. And honestly? It isn't that bad.
-It's like one long winter night. The lights work. The heating works. The shops are open, and everyone in line is telling everyone else where they were when it happened.
+It's like one long winter night. The lights work. The heat works. The stores are open, and everyone in line is telling everyone else where they were when it happened.
 Why isn't the whole planet frozen already? Because it's big, and it's been soaking up heat for months. The oceans most of all. Now they're giving it back. Think of a bathtub with the faucet off and the plug pulled out. It's still warm. It just isn't getting any warmer.
 By the end of the first week, the average temperature on Earth is zero Fahrenheit. That's minus eighteen Celsius. In Cairo and in Miami, people are standing in the street, taking pictures of ice.
 You put your hand on the radiator. How long is that going to last?
-Depends what's behind it. And here's where it gets uncomfortable.
+Depends on what's behind it. And here's where it gets uncomfortable.
 Coal? That's an old forest. Old sunshine, pressed flat. So is gas. So is oil. They'll burn, as long as somebody keeps digging.
 Wind? Wind is air moving from warm places to cold places. No Sun, no warm places. In a few weeks, the turbines are standing still.
 Rivers? The Sun carried that water up into the mountains. Now it stays there, as ice.
@@ -102,7 +102,7 @@ Only two big sources never needed it. One is uranium. The other one's right unde
 Most houses won't make it. So let's put you in one that might. Iceland.
 ```
 
-### 4:26 · Day sixteen
+### 4:27 · Day sixteen
 
 **На экране:** теплица изнутри: ряды помидоров, золотой свет ламп, за стеклом чёрный снег и мигалка полицейской машины. Мировая картинка: поля, трава, зелёная вода гаснут до серого. Кухня: три чайника кипят, рядом тарелка с одним ужином. Пульт завода: рука тянет рычаг, километр печей гаснет. Лампы загораются в гаражах, в пустом бассейне, на трибунах стадиона.
 
@@ -117,15 +117,15 @@ The problem is lunch.
 On day one, everything green on Earth stopped growing. Grass. Wheat. The tiny green stuff that drifts in the sea and feeds every fish you've ever eaten.
 The big trees can wait. They're asleep, living on their own sugar, and some of them could last for decades. But you can't eat a tree.
 So it's down to lamps. How much light does it take to feed one person?
-Go into your kitchen and fill three kettles. Switch them all on. Now leave them on. Boiling, day and night, all year.
+Go into your kitchen and fill three electric kettles. Switch them all on. Now leave them on. Boiling, day and night, all year.
 That's what it takes to feed one person.
 You've got a daughter. So, six kettles. And there are almost four hundred thousand people on this island.
-But here's a piece of luck. Iceland was already burning a ridiculous amount of power. It just wasn't for people. Two thirds of it went into three smelters that make aluminum. Foil. Cans. Bits of airplanes.
-On day sixteen, somebody walks into a control room and pulls the handle. The smelters go quiet. And all over the island, in garages, in swimming pools, in the football stadium, people are hanging up lamps.
+But here's a piece of luck. Iceland was already burning a ridiculous amount of power. It just wasn't for people. Two thirds of it went into three smelters that make aluminum. Foil. Cans. Airplane parts.
+On day sixteen, somebody walks into a control room and pulls the handle. The smelters go quiet. And all over the island, in garages, in swimming pools, in the soccer stadium, people are hanging up lamps.
 It's almost enough.
 ```
 
-### 6:45 · Day forty
+### 6:46 · Day forty
 
 **На экране:** спальня, часы `7:00`, чёрное окно. Берег: белое море до горизонта, вмёрзшие лодки, звёзды. Камера ныряет сквозь лёд, ниже и ниже: огоньки рыб, темнота, и на дне — чёрные курильщики, белые крабы, двухметровые черви. Потом лунка во льду, рыбаки с фонарями, как на озере.
 
@@ -144,7 +144,7 @@ So people cut holes in the ice, the way you would on a lake, and they fish. Ther
 But it buys you some time.
 ```
 
-### 8:22 · Day one hundred and twenty
+### 8:23 · Day one hundred and twenty
 
 **На экране:** пустые силосы, пустой трюм, последняя банка на полке. Ночная Земля: огоньки гаснут, остаются редкие точки. Стадион, бассейн, гаражи — лампы выключаются одна за другой, теплица у источника горит. Радиоприёмник у кровати: рука крутит ручку, шорох вместо голосов. Утро без утра: открытые глаза девочки в темноте.
 
@@ -152,7 +152,7 @@ But it buys you some time.
 
 ```text
 Day one hundred and twenty. This is the number nobody wanted to say out loud.
-When it happened, there was plenty of food on Earth. Silos of grain. Ships full of rice. Every shelf in every shop. Enough for everyone, for about four months.
+When it happened, there was plenty of food on Earth. Silos of grain. Ships full of rice. Every shelf in every store. Enough for everyone, for about four months.
 It's been four months.
 Couldn't everybody do what you did? Hang up some lamps?
 Three kettles each, remember. So take every power plant on the planet. Every single one, and point them all at food.
@@ -223,7 +223,7 @@ It wasn't warm. It didn't grow anything. Nobody needed it to stay alive.
 They just wanted it to be day.
 ```
 
-### 14:56 · Day three hundred and sixty-five
+### 14:57 · Day three hundred and sixty-five
 
 **На экране:** теплица, лица снизу освещены красным светом приборов. Радио на полке, счёт станций растёт. Угол теплицы: подсолнух выше взрослого, головка повёрнута в стену. Ускоренно: молодые подсолнухи на летнем поле крутятся за солнцем, взрослые стоят лицом к востоку. Ночь, сорок человек с лестницами молча перевешивают лампы. Темнота. Рука на рубильнике, маленькая рука берётся за другую. Щелчок: свет встаёт с востока, стена листьев загорается, подсолнух — весь золотой. Тёплый квадрат света ложится на пол, точно как в первом кадре.
 
@@ -233,8 +233,8 @@ They just wanted it to be day.
 Day three hundred and sixty-five. You tell that story in the greenhouse, and for a while nobody says anything. Then the captain asks: who decides when the lamps go on?
 You've never thought about it. The tomatoes do. Eighteen hours on, six hours off, whenever it suits the wiring. Some days it's noon. Some days it's three in the morning.
 It's been one year. It's minus seventy outside. One day, a long time from now, the air itself is going to fall out of the sky as snow, and you'll need thicker walls. You've got time.
-So what was your number? In an ordinary house, about four months, and only if the heating held. In here? The ground under this floor is going to stay hot for billions of years. You'll run out of light bulbs first.
-And the radio? Eleven stations. Last month it was nine. Somebody out there has worked out the same thing you did.
+So what was your number? In an ordinary house, about four months, and only if the heat held. In here? The ground under this floor is going to stay hot for billions of years. You'll run out of light bulbs first.
+And the radio? Eleven stations. Last month it was nine. Somebody out there has figured out the same thing you did.
 There's one more plant you should see. It isn't on any list. Somebody small pushed a seed into the corner, months ago, without saying a word to anyone. It's taller than you are now.
 It's a sunflower.
 When they're young, sunflowers follow the Sun across the sky, all day long. Then they grow up, and they stop. They turn to the east, and they stay like that. Waiting for the morning.

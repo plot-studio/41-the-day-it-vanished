@@ -2,7 +2,7 @@
 
 **По-русски:** Астероид падает в океан. У тебя 78 минут
 
-**Длинный 07** · **Длина:** 16:28 · **Слов по-английски:** 2152 · **Факты проверены:** 2026-12-23
+**Длинный 07** · **Длина:** 16:29 · **Слов по-английски:** 2154 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -112,7 +112,7 @@ It took more than a minute. Then the windows came in, all over the city.
 Not one of the forty-four was cut. She was. She'd stayed on her feet.
 Eight forty. You stop in the middle of the road, and you lie down on the floor, between the seats.
 Eight forty-one. It sounds like a door slamming. A door the size of the sky.
-When you get up, there's no glass left in the bus. It's quite fresh. And you can hear the town.
+When you get up, there's no glass left in the bus. It's pretty drafty. And you can hear the town.
 ```
 
 ### 6:04 · 8:52
@@ -127,7 +127,7 @@ And the beach is full of people.
 Well, of course it is. There's a white tower standing on the horizon. It's got a flat top now, and it's turned pink. It's the most beautiful thing that's ever happened here. They've brought their kids. They've brought sandwiches. The sea's as flat as a table. It couldn't look more innocent.
 You stand on the step of the bus, and you shout, and they wave at you.
 So how do you tell three hundred people something that they don't want to hear?
-In 2004, on a beach in Thailand, it was a girl who did it. She was ten. She saw the water start to froth and bubble, and she knew what that meant, because she'd had it in geography, two weeks before. She told her parents. They didn't get up. So she told them again, louder. And she kept on telling them until they did. About a hundred people walked off that beach because of her.
+In 2004, on a beach in Thailand, it was a girl who did it. She was ten. She saw the water start to froth and bubble, and she knew what that meant, because she'd learned it in geography, two weeks before. She told her parents. They didn't get up. So she told them again, louder. And she kept on telling them until they did. About a hundred people walked off that beach because of her.
 So you don't explain about the rock. You don't say anything clever. You pick one man, and you look straight at him, and you say, "That water's coming here." And you go on saying it.
 He looks at you. He looks at the sea. Then he puts his little girl on his shoulders, and he runs.
 And then they all run. It only ever takes one.
@@ -140,7 +140,7 @@ And then they all run. It only ever takes one.
 **Слышно:** гудок, потом ничего. Двенадцать секунд только часы и чей-то попугай. Голос мальчика тихий: «And another one. That's it.» пауза 12 с
 
 ```text
-Nine o'clock. The bus is full. Fifty seats, eighty people, and somebody's parrot. It's fifteen minutes up to the quarry. If you leave at five past, you're fine. If you leave at ten past, you aren't.
+Nine o'clock. The bus is full. Fifty seats, eighty people, and somebody's parrot. It's fifteen minutes up to the quarry. If you leave at five after, you're fine. If you leave at ten after, you aren't.
 Milo's building is the last one in the harbor. Four floors. No elevator. You lean on the horn.
 Nothing.
 Everybody on the bus is looking at you in the mirror. You're not supposed to wait. They've got children up there. They've got children right here.
@@ -148,7 +148,7 @@ Nine oh four.
 You give him one minute.
 Have you ever really listened to a minute?
 The door opens. He's coming out backward. He's got somebody by both hands. She's about ninety, and she's wearing one slipper, and she's taking the steps one at a time.
-"That's it, Gran," he's saying. "And another one. That's it."
+"That's it, Grandma," he's saying. "And another one. That's it."
 So that's why.
 Every morning, he gets her up. He makes her breakfast. He brings her down four floors, so that she can sit in the sun. And then he runs for the bus.
 He turns around, and there you are.
@@ -200,7 +200,7 @@ It wasn't the flash, and it wasn't the wave. It's the nicest weather you've ever
 So what do you do? You can't switch off the Sun.
 You can go to bed, though.
 The siren goes at dawn, and that's when everybody walks home. You pull the curtains, and you sleep. And when the Sun goes down, the whole town gets up.
-There's football at two in the morning. There's a market with lamps. The farmers are out with their headlights on, and the cows are out there, too, because you can't put sunglasses on a cow. For the first time ever, the slide in the playground isn't too hot.
+There's a ball game at two in the morning. There's a market with lamps. The farmers are out with their headlights on, and the cows are out there, too, because you can't put sunglasses on a cow. For the first time ever, the slide in the playground isn't too hot.
 And here's the funny part. Plain window glass stops nearly all of the light that burns you. On the first day, you'd have done anything to get people away from the windows. Now, the safest place in the world is behind one. You've finally put new glass in the bus.
 The kids know the stars. They used to know the names of cars. They walk to the bus stop with their heads tipped back, and they bump into things.
 You're there already, by the harbor, with the engine running and the lights on.
@@ -208,7 +208,7 @@ The bus leaves at seven forty.
 In the evening.
 ```
 
-### 14:03 · The ones we can see
+### 14:04 · The ones we can see
 
 **На экране:** ночной салон, носы прижаты к стеклу. Земля снаружи: рядом с её орбитой загораются сотни точек, девять из десяти — с тонкой линией пути, все линии проходят мимо. Два камня, маленький бежит вокруг большого; крошечный аппарат — вспышка, `−32 min`. Ночное небо 2029 года: светлая точка быстро идёт между звёздами, на крыше дома двое, головы запрокинуты.
 
@@ -224,7 +224,7 @@ And on Friday the thirteenth of April, 2029, a rock that's longer than three foo
 Maybe take somebody with you.
 ```
 
-### 15:33 · 7:41
+### 15:34 · 7:41
 
 **На экране:** рассвет над гаванью, сирены нет. В автобусе двадцать два ребёнка в шляпах и длинных рукавах, все щурятся. Пустое место у окна. На скамейке у последнего дома в первом солнце сидит старая женщина в двух тапках. Часы `7:40`. Дорога пуста. Минутная стрелка. `7:41`. Чёрный экран.
 

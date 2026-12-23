@@ -76,7 +76,7 @@ Day thirty. Three hundred and fifty-four thousand kilometers.
 It's been this close before, you know. The Moon's path isn't a perfect circle. A few times a year, she swings in to about this distance. The newspapers call it a supermoon, and people go outside and take terrible photos of it.
 It's the same tonight. The whole town's down on the beach with their arms up.
 You try the pea. It still works. There's just a thin bright line showing around the edge.
-The tides are a quarter bigger. So the sea goes out a bit farther, and you can show people places you've never been able to show anyone. It also comes back faster. You leave that off the poster.
+The tides are a quarter bigger. So the sea goes out a little farther, and you can show people places you've never been able to show anyone. It also comes back faster. You leave that off the poster.
 Honestly? It's the best month you've ever had.
 The next one's shorter.
 ```
@@ -112,7 +112,7 @@ You go past an anchor, taller than you are. Past a car, and you decide not to th
 Three hours in, an old man at the end of the line bends down. He's found a coin. He wants to show you whose head is on it.
 And behind him, right along the horizon, there's a thin white line.
 It wasn't there a minute ago.
-You don't shout. If you shout, people stop and turn around. You say, very calmly, we're going to walk a bit faster now. Then you say, we're going to run.
+You don't shout. If you shout, people stop and turn around. You say, very calmly, we're going to walk a little faster now. Then you say, we're going to run.
 There's fog. You can't see the island. But somebody over there is ringing the church bell. They've been watching you through a telescope all morning. So you run at the sound.
 You're the last one up the steps. The water goes past underneath your boots, brown and very fast, and it's full of your branches.
 ```
@@ -128,7 +128,7 @@ Day one hundred and ninety-two. Halfway. You could draw a line through the middl
 The pea's no use anymore. She's twice as wide as she was. You take a button off your coat, and that just about covers her.
 You can see colors at night now. That's a strange thing to notice. Moonlight was always gray. It was only because there wasn't enough of it.
 And the tide's eight times what it used to be.
-There aren't any seaside towns anymore. There's no nice way to say it. London, Mumbai, Shanghai, New York, twice a day, the ocean walks in, looks around, and walks out again. And every time, it takes something with it. So everybody's moved uphill, and then they've moved uphill again.
+There aren't any beach towns anymore. There's no nice way to say it. London, Mumbai, Shanghai, New York, twice a day, the ocean walks in, looks around, and walks out again. And every time, it takes something with it. So everybody's moved uphill, and then they've moved uphill again.
 You used to walk out to meet the sea. You had to go eleven kilometers. Now you sit on a hill, forty kilometers inland, with your boots off.
 And it comes to you.
 ```
@@ -245,7 +245,7 @@ Now give it time. A lot of time.
 The ground cools down. It rains, and it goes on raining for longer than there have been people. And one day, there's a sea again.
 Look at the ring. It's thinner. Most of it has come down. But some of the dust drifted outward, past the line where Earth can pull it apart. And out there, in the quiet, one grain touches another grain. And they stay together.
 It's worked before. That's how we got the first one. Something hit the young Earth, and there was a ring, and the ring became the Moon.
-This one's smaller. But she pulls on the sea, just a bit.
+This one's smaller. But she pulls on the sea, just a little.
 And the tide comes in. It's only about as high as your ankle. And then it goes out again, and it leaves the sand wet.
 And one night, somebody walks out there, to see how far you can go.
 They stop. They look up.

@@ -2,7 +2,7 @@
 
 **По-русски:** Ты улетаешь почти со скоростью света. Твоя сестра-близнец остаётся
 
-**Длинный 11** · **Длина:** 15:56 · **Слов по-английски:** 2069 · **Факты проверены:** 2026-12-23
+**Длинный 11** · **Длина:** 15:57 · **Слов по-английски:** 2070 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -67,20 +67,20 @@ She comes along to see you off. She cries. You cry. You don't tell her that you'
 Let's get the silly part over with. Nobody can do this. Take just you, without the ship, and without the coat. To get you up to that speed, you'd need all the energy that the whole world uses in eight months. And if you hit one speck of dust on the way, it'd go off like a ton of dynamite. So we'll just say that it's a very good ship.
 And why not go at a hundred percent? Because nothing that weighs anything can. All you can do is keep on adding nines. Two more, and you'd be home again in five weeks. But it wouldn't make any difference to Annie.
 But the next part's real.
-Picture a clock. It's two mirrors, with a bit of light bouncing up and down between them. Tick. Tock. Now it's on your ship, and Annie's watching it fly past her window. For you, the light goes straight up, and straight down. For her, it goes up and down and along, all at once. It's like a ball that somebody's bouncing on a train. It makes a zigzag. And a zigzag's longer.
+Picture a clock. It's two mirrors, with a little bit of light bouncing up and down between them. Tick. Tock. Now it's on your ship, and Annie's watching it fly past her window. For you, the light goes straight up, and straight down. For her, it goes up and down and along, all at once. It's like a ball that somebody's bouncing on a train. It makes a zigzag. And a zigzag's longer.
 You could hurry up a ball. You can't hurry light. Nobody ever has. So if the way's longer, then the tick takes longer.
 And it isn't only the clock. If one thing on that ship runs slow, everything does. Your heart. Your hair. The tea going cold in your cup. You won't feel it, because the part of you that would notice is slow, too.
 But you spend two minutes brushing your teeth. And at home, Annie's just watched a whole movie.
 ```
 
-### 2:58 · Mr. Clock
+### 2:59 · Mr. Clock
 
 **На экране:** 1971 год, стойка в аэропорту: двое мужчин со спины и приборный шкаф с циферблатами, на билете крупно `MR. CLOCK`. Салон: шкаф пристёгнут ремнём в кресле, стюардесса на секунду задумывается, ставить ли ему обед. Глобус, самолёт облетает его дважды. Лаборатория: двое часов рядом, цифры в самом хвосте не совпали.
 
 **Слышно:** ровный гул лайнера, салонный перезвон. Щелчок ремня. пауза 1 с
 
 ```text
-Somebody must have checked that, surely? Somebody did.
+Somebody must have checked that, right? Somebody did.
 In 1971, two scientists wanted to know if a clock that goes traveling really does fall behind. They had hardly any money. So they got hold of some atomic clocks, and they went to the airport, and they bought tickets. Two for themselves. Two for the clocks.
 The clocks had to have a name for the ticket. So they were called Mr. Clock.
 Mr. Clock was buckled into his own seat. He didn't want dinner. He flew all the way around the world to the east, and then he did it again to the west. And when he got home, they put him next to a clock that had never been anywhere.
@@ -119,14 +119,14 @@ The star's called Pollux. It's huge, and it's orange, and it's thirty-four light
 Yes, you did pick it for that.
 There's one pair of twins who've really tried this. Their names are Mark and Scott Kelly, and they're both astronauts. In 2015, Scott went up to the space station for almost a year. Mark stayed at home. The station goes at twenty-eight thousand kilometers an hour, and that's enough to slow you down. A little.
 Scott's the younger one. Before he left, his brother was six minutes older than he was. By the time he got back, Mark said, it was six minutes and five milliseconds.
-Five thousandths of a second. In all of history, that's about as far apart as two brothers have ever got.
-You have a last look at Pollux. And you turn the ship around.
+Five thousandths of a second. In all of history, that's about as far apart as two brothers have ever gotten.
+You take one last look at Pollux. And you turn the ship around.
 Now, somebody's going to say it, so let's say it first. From where you're sitting, the ship isn't moving at all. It's Annie who's flying away. So shouldn't she be the one who stays young?
 It's a good question. People argued about it for years. And the answer's in your cup.
 When the ship turns around, your tea goes up the wall. Back at home, Annie's tea doesn't do anything. One of you turned around, and one of you didn't. And it's the one who turned around who comes home young.
 ```
 
-### 7:56 · The way back
+### 7:57 · The way back
 
 **На экране:** лампа сообщений вспыхивает и больше не гаснет. Стена кабины покрывается фотографиями: свадьба, торт, младенец с твоим носом, грузовик. Счётчик `ANNIE` бежит: `31`, `32`, `34`, `35`. Ты ешь стоя, спишь сидя, душ — тридцать секунд. Чашка падает. Одна фотография: ряд чёрных зонтов со спины.
 
@@ -140,10 +140,10 @@ This one sounds like a mosquito. You slow it down.
 Two and a half days later, there's another one. "Happy birthday to us." She's thirty-two.
 Two and a half days after that, somebody's singing it with her. He's called Tom. He's awful at cards. By the end of the following week, they're married. She's kept you a piece of the cake. She says that it's in the freezer.
 You've still got crumbs on your shirt from the cake that the two of you had this morning. It feels like this morning, anyway.
-She's thirty-five, and it's a girl. The poor thing's got your nose. So they've given her your name, as well.
+She's thirty-five, and it's a girl. The poor thing's got your nose. So they've given her your name, too.
 You've been on the way home for thirteen days.
 You stop going to bed. If you sleep for eight hours, that's nearly seven weeks of her life. If you take a shower, it's a day. You eat standing up, next to the speaker.
-She's forty-one. "Mom isn't very well," she says.
+She's forty-one. "Mom isn't doing so well," she says.
 You drop your cup. You call her back, right away. You say, I'm coming, I'm coming as fast as I can. And then you do the math. You're flying right behind your own words. By the time she hears that, you'll be at the door.
 The next one's very short.
 "I'd have worn the yellow one," says Annie. "Mom always liked it."
@@ -162,13 +162,13 @@ There's a World Cup every ten days. There's a song that everybody's singing, and
 She's forty-four. She's forty-five. She doesn't ask you things anymore. She just tells you.
 And there's one where she doesn't say anything at all. She must have left it running on the kitchen table. It's raining. You can hear it on the window, and a kettle, and somebody laughing in another room.
 You slow that one all the way down. You lie on the floor, and you listen to the whole thing. It's four hours long. And while you're lying there, another three weeks of her go by.
-There's a lever next to your chair. You could slow down. You could hear all of it properly, the way it was. You've got your hand on it.
+There's a lever next to your chair. You could slow down. You could hear all of it, the way it really was. You've got your hand on it.
 But slower means later. And Annie doesn't have a lot of later.
 You take your hand off.
 And then you work something out, and you wish you hadn't. On the day that she asked you about the coat, you could've just said yes. She'd have heard it when she was thirty-two.
 ```
 
-### 12:03 · Faster than you
+### 12:04 · Faster than you
 
 **На экране:** счётчик `ANNIE`: `50`, `60`, `67`, `80`, `86`, `91`. Стена фотографий доходит до потолка. Женщина за рулём грузовика, свадьба племянницы, танец; на каждом снимке лицо Энни прикрыто: рукой, букетом, картами. Ты сидишь на полу под стеной. Динамик молчит. Ты проверяешь антенну раз, два. Из-под койки — сумка.
 
@@ -184,11 +184,11 @@ She's ninety-three. "Happy birthday to us," says Annie.
 And that's all there is.
 Two and a half days go by. That's a birthday. Nothing comes.
 Five days.
-You check the antenna. You check it again. Eight days. Eleven. By now you can do that sum in your sleep. Eleven days is more than four years.
+You check the antenna. You check it again. Eight days. Eleven. By now you can do that math in your sleep. Eleven days is more than four years.
 You pull your bag out from under the bed. You take out the coat. And you put it on.
 ```
 
-### 13:36 · Home
+### 13:37 · Home
 
 **На экране:** посадочное поле, трава по колено, всё чуть-чуть не то: формы машин, фонари. У ворот одна женщина за шестьдесят, волосы мокрые. Два профиля напротив — один и тот же нос. Машина, заднее сиденье: прозрачный пакет, в нём серый кусок торта с сахарной розочкой. Взгляд племянницы на жёлтый рукав. Ключ в замке.
 

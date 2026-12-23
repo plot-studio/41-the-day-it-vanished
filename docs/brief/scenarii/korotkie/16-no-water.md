@@ -11,7 +11,7 @@
 
 ```text
 What if the fresh water ran out tomorrow?
-Day one. Every tap coughs, and goes silent.
+Day one. Every faucet coughs, and goes silent.
 Day three. That's about as long as most people last without a drink.
 So you look at the ocean. It's right there! It's a trap. To wash out the salt, your body needs more water than you drank.
 Week one. Nothing to cook with. Nothing to put out a fire with.
@@ -20,7 +20,7 @@ Sounds impossible?
 In 2018, Cape Town circled a date. They called it Day Zero. Four million people, no water.
 Then the whole city did something strange. Two-minute showers. Buckets under the sink. Fifty liters a day, each.
 The date came.
-The taps were still running.
+The faucets were still running.
 ```
 
 ## По-русски
@@ -40,7 +40,7 @@ The taps were still running.
 | In 2018 | Плотина и потрескавшееся дно; рука красным обводит дату | на бетоне видны все прежние уровни воды | скрип маркера |
 | Then the whole | Быстрые кадры: песочные часы в душе, ведро под раковиной, сосед носит воду соседке | счётчик падает `200 → 50 L` | капли в ритм |
 | The date | Календарь: последний листок отрывается; весь город замер у раковин | тишина на лестнице | тиканье, тишина 0,5 с |
-| The taps | Рука в жёлтом рукаве поворачивает кран: идёт вода — и последняя капля висит на носике, стык | соседи кричат за стеной | шум воды, крики радости |
+| The faucets | Рука в жёлтом рукаве поворачивает кран: идёт вода — и последняя капля висит на носике, стык | соседи кричат за стеной | шум воды, крики радости |
 
 ## Факты
 

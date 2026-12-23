@@ -518,5 +518,53 @@
   "granej": 24320,
   "mb": 0.7,
   "put": "glbs/000-093/2b116c282f054383917cceeac221993e.glb"
+ },
+ "5c17c582ef9549798f694b660feea42a": {
+  "imya": "Kiri '86 - Low poly model",
+  "avtor": "DanielZhabotinsky",
+  "licenziya": "CC BY 4.0",
+  "granej": 20319,
+  "mb": 10.4,
+  "put": "glbs/000-084/5c17c582ef9549798f694b660feea42a.glb"
+ },
+ "8509a7f82665442592627940b7a1cfab": {
+  "imya": "Riverside '88 - Low poly model",
+  "avtor": "DanielZhabotinsky",
+  "licenziya": "CC BY 4.0",
+  "granej": 19332,
+  "mb": 7.7,
+  "put": "glbs/000-148/8509a7f82665442592627940b7a1cfab.glb"
+ },
+ "4db0bcbc183a452eb3ef692cce2fe36f": {
+  "imya": "SAAB 9-5 blue sedan of 1997-2001",
+  "avtor": "blendffnike",
+  "licenziya": "CC BY 4.0",
+  "granej": 346759,
+  "mb": 16.6,
+  "put": "glbs/000-127/4db0bcbc183a452eb3ef692cce2fe36f.glb"
+ },
+ "000b76f2b03e44e8ab44e1a1614be0f4": {
+  "imya": "1992 Smaland 150 Sedan",
+  "avtor": "aduong278",
+  "licenziya": "CC BY 4.0",
+  "granej": 27920,
+  "mb": 4.5,
+  "put": "glbs/000-000/000b76f2b03e44e8ab44e1a1614be0f4.glb"
+ },
+ "c51b8a7d88354d8db4501eb6cfb0485e": {
+  "imya": "Steering wheel",
+  "avtor": "pampi2703",
+  "licenziya": "CC BY 4.0",
+  "granej": 227118,
+  "mb": 7.5,
+  "put": "glbs/000-029/c51b8a7d88354d8db4501eb6cfb0485e.glb"
+ },
+ "0466ae057ccb4dc09a5d10f5687cc391": {
+  "imya": "Van with Interior (Free Raw Scan)",
+  "avtor": "kryik1023",
+  "licenziya": "CC BY 4.0",
+  "granej": 2490365,
+  "mb": 88.2,
+  "put": "glbs/000-123/0466ae057ccb4dc09a5d10f5687cc391.glb"
  }
 }

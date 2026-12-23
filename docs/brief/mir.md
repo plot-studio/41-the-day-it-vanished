@@ -2,7 +2,30 @@
 
 Порядок постройки любого места — `docs/brief/rezhissyor.md`, раздел 2. Здесь — что взять. Вход и оплата нигде не нужны. Адреса проверены 2026-12-23; сами файлы команда не скачивала: открой и проверь.
 
-Всё скачивает `src/kino/polka.py`: он кладёт файлы на место и сам пишет автора и лицензию в `docs/research/CREDITS.md`.
+Всё скачивай через `src/kino/polka.py`: команды `najti`, `vzyat`, `scena`, `chelovek`, `snimki`, `adres`. Он кладёт файлы на место, пишет автора и лицензию в `docs/research/CREDITS.md` и помнит, что взято: на другом устройстве ролик собирается заново командой `vsyo`. Скачал мимо него — не соберётся.
+
+## 0. Настоящие снимки мест
+
+С них начинается любое место, с ними сравнивает критик. Скачать: `python src/kino/polka.py snimki --mesto perehod` — отобрано командой, или `… snimki "Category:Elevated roads" --mesto estakada` — подборка Викисклада, лишнее выбрось сам. В ролик снимки не идут.
+
+| Место | `--mesto` | Что искать |
+|---|---|---|
+| проспект и переход: K1–K3, K15, K17 | `perehod` | отобрано; ещё `Category:Manhattanhenge` — солнце точно в конце проспекта; `Category:42nd Street (Manhattan)` |
+| эстакада: K4, K5 | `estakada` | `Category:Elevated roads`; слова `highway traffic aerial` |
+| кабина: K7 | `kabina` | `Category:Cockpits of Airbus A320` |
+| над облаками: K6, K8, K9 | `oblaka` | `Category:Clouds from above`, `Category:Views from aircraft` |
+| станция ночью: K10 | `stanciya` | слова `power plant at night`; форма градирен — `Category:Cooling towers` |
+| ночной город: K11 | `gorod` | `Category:Night in New York City`, `Category:Aerial photographs of Manhattan, New York City` |
+| орбита: K11, K12, K16 | `orbita` | `Category:Views of the International Space Station in 2011`, `Category:Airglow from space` |
+| насосная: K13 | `nasosnaya` | слова `pump room pipes`; панорамы `pump_station`, `boiler_room` из раздела 3 |
+| метро под водой: K14 | `metro` | `Category:Effects of Hurricane Sandy on the New York City Subway` |
+| заросший город: K18–K20 | `zarosshij` | `Category:Overgrown rail tracks`, `Category:Forests in fog` |
+| волки: K20 | `volki` | `Category:Canis lupus in Canada`, `Category:Canis lupus in Denali National Park` |
+| Чернобыль: K21 | `pripyat` | `Category:Buildings in Pripyat`; колесо — `Category:Ferris wheels in Ukraine` |
+| долина и обрыв: K22, K23 | `obryv` | `Category:Stratigraphy`, `Category:Cliffs` |
+| «Вояджер»: K25, K26 | `voyadzher` | `Category:Voyager Golden Record`, `Category:Voyager program` |
+
+Сайт отвечает не сразу и не любит спешки: скачивай место за местом, а не все разом. Своё место в следующих роликах — слова по-английски: место, время суток, погода.
 
 ## 1. Готовые сцены целиком
 
@@ -44,6 +67,8 @@
 
 **Панорама Poly Haven — это настоящее место, снятое кругом.** Она нужна трижды: образец того, как место выглядит; свет для сцены; дальний фон в 16k.
 
+**Облака (K6–K9).** Панорам над облаками там нет. Море облаков строй объёмом: дополнение Blender `easy_clouds` или своё. Небо — физическое, режим `polden`; к K9 — `zakat`.
+
 **Одежда и люди** — `docs/brief/lyudi.md`. Сканированные ткани: `denim_fabric_03` `poly_wool_herringbone` `polar_fleece` `ribbed_corduroy` `brown_leather` `knitted_fleece`.
 
 **Второй источник материалов** — ambientCG, CC0, скачивание без входа: `ambientcg.com`.
@@ -74,6 +99,9 @@ python src/kino/polka.py vzyat <код с листа>
 | белый фургон с кузовом | `052ebe6d108c4c43a24adab765e32c36` | скан, 250; надпись убери |
 | грузовик с кузовом | `663a0953c038434a918cb85725c88ffa` | 19; средний план |
 | машина под чехлом | `5818270ead0649498ab6120604b19f7f` | скан, 36 |
+| **седан с салоном**, главная машина K3 и K5 | `4db0bcbc183a452eb3ef692cce2fe36f` | 347; кресла видны сквозь стекло; марку убери |
+| ещё три седана с салоном | `000b76f2b03e44e8ab44e1a1614be0f4` `8509a7f82665442592627940b7a1cfab` `5c17c582ef9549798f694b660feea42a` | 28, 19 и 20 |
+| руль | `c51b8a7d88354d8db4501eb6cfb0485e` | 227 |
 | передние кресла | `b9ac688d07e94f41bdb3e0de4a434c48` | 36; для салона в K3 и K5 |
 | **Улица: люди и мелочи** | | |
 | куртка-ветровка с капюшоном | `5250de2f67ce47a89d7147c91e029623` | скан, 2 300; образец складок для жёлтой куртки |
@@ -121,6 +149,7 @@ python src/kino/polka.py vzyat <код с листа>
 | подъезд с козырьком | `09823ece112247408295241a6d0aa4b1` | скан, 75 |
 | битый кирпич и обломки | `042bc78e7d1d4275b3cd87e97f35d11c` `26a39af97df845f49b4a16e33a5fa06a` | сканы, 10 и 2 681 |
 | ржавый фургон | `37552782dca6402fabaac914e62e3783` | скан, 2 500; надпись убери |
+| брошенный фургон без крыши, салон внутри | `0466ae057ccb4dc09a5d10f5687cc391` | скан, 2 490; K15, K18–K20; марку убери |
 | ржавые машины | `14acd80b35004d8b932cb6ee94dca468` `222688561ba74a638c51a8af36ad0255` `c2fa7507e962478696e99f8d41cdddc4` | сканы, по 2 500; K18–K20; эмблемы убери |
 | корни поднимают плиты | `3af2e070b6804b6e95836311ffe723f1` | скан, 616; K19 |
 | корни дерева | `4ecef3b869e64d609b386cfe2d615c94` | скан, 696 |
@@ -143,14 +172,17 @@ python src/kino/polka.py vzyat <код с листа>
 |---|---|---|
 | Земля днём, май, 21 600 × 10 800 | `https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/may/world.topo.bathy.200405.3x21600x10800.jpg` | 28 МБ |
 | Земля ночью, огни | `https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg` | 8 МБ |
+| облака Земли, 8192 × 4096 | `https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg` | 12 МБ, CC BY 4.0, автор Solar System Scope |
 | звёздное небо | `https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/starmap_2020_8k.exr` | 130 МБ |
 | Луна: цвет и рельеф | страница `https://svs.gsfc.nasa.gov/4720` | по выбору |
+
+Скачать: `python src/kino/polka.py adres <адрес> --avtor NASA --licenziya "public domain"`. Земля без слоя облаков похожа на глобус: облака клади отдельной оболочкой чуть выше поверхности, с тенью под ними.
 
 Материалы NASA свободны; эмблемы и флаги убери. Станция, зонд, волк, люди — `docs/brief/lyudi.md`.
 
 ## 7. Чего не брать
 
-- Мультяшные наборы: Kenney, Quaternius, Synty и всё с пометкой low poly, stylized, cartoon. Один такой предмет рушит кадр.
+- Мультяшные наборы: Kenney, Quaternius, Synty и всё с пометкой low poly, stylized, cartoon. Один такой предмет рушит кадр. Исключение — модели из раздела 4: у нескольких low poly стоит в названии, держи их дальше десяти метров.
 - Модели из игр и фильмов, марки, логотипы, настоящие номера.
 - Нейросетевую дорисовку готового видео: она плывёт от кадра к кадру и выдаёт себя.
 - То, где нужны вход, оплата или Unreal Engine.

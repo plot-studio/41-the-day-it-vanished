@@ -1,17 +1,36 @@
 {
- "chto_eto": "Числа вида для всего канала. Все сцены всех роликов берут их отсюда. Меняешь число — меняется весь канал.",
+ "chto_eto": "Числа вида для всего канала. Их читают mir.py и plyonka.py; свой код бери числа тоже отсюда. Меняешь число — меняется весь канал.",
  "svet": {
-  "utro":    {"vysota": 11, "polrastvor": 900,  "aerozol": 2.2, "ekspoziciya": 0.0},
-  "den":     {"vysota": 38, "polrastvor": 1500, "aerozol": 1.0, "ekspoziciya": 0.1},
-  "polden":  {"vysota": 62, "polrastvor": 2500, "aerozol": 0.7, "ekspoziciya": 0.15},
-  "zakat":   {"vysota": 4,  "polrastvor": 350,  "aerozol": 2.6, "ekspoziciya": -0.1},
-  "tuman":   {"vysota": 14, "polrastvor": 45,   "aerozol": 4.0, "ekspoziciya": 0.2},
-  "sumerki": {"vysota": -3, "polrastvor": 600,  "aerozol": 1.5, "ekspoziciya": -0.9}
+  "utro":     {"vysota": 11, "polrastvor": 900,  "aerozol": 2.2, "ekspoziciya": 0.0},
+  "den":      {"vysota": 38, "polrastvor": 1500, "aerozol": 1.0, "ekspoziciya": 0.1},
+  "polden":   {"vysota": 62, "polrastvor": 2500, "aerozol": 0.7, "ekspoziciya": 0.15},
+  "zakat":    {"vysota": 4,  "polrastvor": 350,  "aerozol": 2.6, "ekspoziciya": -0.1},
+  "tuman":    {"vysota": 14, "polrastvor": 45,   "aerozol": 4.0, "ekspoziciya": 0.2},
+  "sumerki":  {"vysota": -3, "polrastvor": 600,  "aerozol": 1.5, "ekspoziciya": -0.9},
+  "noch":     {"nebo_cvet": [[0.0006, 0.0005, 0.00045], [0.00008, 0.0001, 0.0002]], "polrastvor": 3000, "zamer": "sveta", "ekspoziciya": 0.0, "lampa": 0.03, "gorit": 0.4},
+  "podzemka": {"nebo_cvet": [[0, 0, 0], [0, 0, 0]], "polrastvor": 0, "zamer": "sveta", "ekspoziciya": -0.2},
+  "orbita":   {"nebo_cvet": [[0, 0, 0], [0, 0, 0]], "polrastvor": 0, "solnce_vt": 1000, "vysota": 10, "zvyozdy": 0.02, "zamer": "net", "ekspoziciya": -8.3},
+  "kosmos":   {"nebo_cvet": [[0, 0, 0], [0, 0, 0]], "polrastvor": 0, "solnce_vt": 1000, "vysota": 20, "zvyozdy": 0.5, "zamer": "net", "ekspoziciya": -8.3}
  },
- "svet_poyasnenie": "vysota — солнце над горизонтом, градусы; polrastvor — на каком расстоянии предмет наполовину уходит в дымку, метры; ekspoziciya — поправка к замеру, ступени",
- "veter": {"skorost_m_s": [5.5, 8.0], "poryv_raz_v_sekund": [4, 7]},
+ "svet_poyasnenie": {
+  "vysota": "солнце над горизонтом, градусы",
+  "polrastvor": "на каком расстоянии предмет наполовину уходит в дымку, метры; 0 — дымки нет",
+  "zamer": "нет записи — по серединам кадра, день; sveta — по самым ярким местам, ночь и подземка; net — экспозиция задана числом: солнце 1000 Вт/м², серая карта на нём выходит серой",
+  "ekspoziciya": "поправка к замеру, ступени; при zamer = net — вся экспозиция",
+  "nebo_cvet": "горизонт и зенит. Ночью небо в 30–100 раз темнее освещённого асфальта: подгони под свои лампы",
+  "lampa": "яркость комнаты с лампой; gorit — доля горящих окон; zvyozdy — яркость карты звёзд на экране",
+  "pravilo": "Замер — один раз на место, пока всё горит. Гаснут огни — кадр темнеет, камера за ними не подстраивается. Переход из ночи в день — плавно за 8–12 кадров"
+ },
+ "veter": {"skorost_m_s": [5.5, 8.0], "mezhdu_poryvami_s": [4, 7]},
  "pyl": {"vidimyh_tochek_protiv_solnca": [20, 60], "sloi": ["у объектива не в фокусе", "в луче", "дальняя взвесь"]},
- "kamera": {"obektivy_mm": [24, 28, 35, 50, 85, 100], "diafragma": [2.0, 2.8], "vyderzhka_dolya_kadra": 0.5},
- "plyonka": {"krivaya": "AgX - Medium High Contrast", "sredne_seroe": 0.17, "zerno_px": [1.5, 2.5], "ugly_temnee_centra_procentov": [15, 25]},
+ "kamera": {"obektivy_mm": [24, 28, 35, 50, 85, 100], "diafragma": 2.4, "diafragma_predely": [2.0, 2.8], "vyderzhka_dolya_kadra": 0.5, "kadrov_v_sekundu": 30},
+ "plyonka": {
+  "krivaya": "AgX - Medium High Contrast", "sredne_seroe": 0.17, "sveta_nochyu": 0.6,
+  "chyornoe": [0.012, 0.014, 0.019],
+  "oreol": {"porog": 0.6, "radius_px": 16, "sila": 0.35, "cvet": [1.0, 0.8, 0.58]},
+  "zerno_px": 2.0, "zerno_sila": 0.017,
+  "ugly_temnee_centra": 0.3, "kajma_px": 1.2,
+  "steklo": {"pylinok": 90, "sila": 0.05}
+ },
  "otrazhenie_sveta": {"svezhij_asfalt": 0.04, "staryj_asfalt": 0.12, "pochva": 0.17, "trava": 0.25, "pesok": 0.40, "novyj_beton": 0.55, "svezhij_sneg": 0.80}
 }

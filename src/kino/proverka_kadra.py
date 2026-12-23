@@ -1,11 +1,11 @@
 """Мультик или съёмка: сравнить свой кадр с настоящими снимками того же места.
 
-    python src/kino/proverka_kadra.py KADR.png [ещё кадры] --snimki materials/_large/etalony/perehod
-    ... --paket materials/_large/kritik/perehod-03             ещё и собрать папку для критика (один кадр)
+    python src/kino/proverka_kadra.py DO.png [ещё кадры] --snimki materials/_large/etalony/perehod      кадр до плёнки: зерно обманывает замер
+    python src/kino/proverka_kadra.py GOTOVYJ.png --snimki materials/_large/etalony/perehod --paket materials/_large/kritik/perehod-03      готовый кадр с плёнкой: только собрать папку для критика
     python src/kino/proverka_kadra.py --zhizn A.png B.png      камера стоит, между кадрами полсекунды: что в мире движется само
-    python src/kino/proverka_kadra.py --odin-film *.png --list list.jpg      одна ли у кадров плёнка; первым можно дать золотой кадр
+    python src/kino/proverka_kadra.py --odin-film *.png --list list.jpg      одна ли у кадров плёнка; день, ночь с подземкой и космос — отдельными запусками
 
-Нужны numpy и Pillow. Проверяй кадр без подписей, счётчика и зерна.
+Нужны numpy и Pillow. Подписей и счётчика на кадре нет.
 Код выхода: 0 — прошёл, 1 — мультик, 2 — ошибка запуска. Прошёл — ещё не значит хорош: дальше смотрит критик.
 """
 import sys, os, glob, random
@@ -97,7 +97,7 @@ def odin_film(kadry, list_):
         n = min(9, len(kadry)); w, h = 216, 384; L = Image.new('RGB', (w * n, h * ((len(kadry) + n - 1) // n)), (20, 20, 20))
         for i, f in enumerate(kadry): im = Image.open(f).convert('RGB'); im.thumbnail((w, h), Image.LANCZOS); L.paste(im, (i % n * w, i // n * h))
         L.save(list_, quality=92); print('общий лист:', list_)
-    print('ночь и космос отличаются чёрным и перепадом законно; последнее слово — за глазом: открой общий лист'); return not chuzhie
+    print('последнее слово — за глазом: открой общий лист'); return not chuzhie
 
 
 def paket(kadr, snimki, kuda):
@@ -133,7 +133,9 @@ if __name__ == '__main__':
         i = a.index('--snimki') if '--snimki' in a else len(a); kadry = a[:i]; papka = a[i + 1] if i + 1 < len(a) else None
         if not kadry: print(__doc__); sys.exit(2)
         if papka and not os.path.isdir(papka): print('нет папки со снимками:', papka); sys.exit(2)
-        snimki = [f for f in sorted(glob.glob(os.path.join(papka, '*'))) if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))] if papka else []; por, otkuda = norma(snimki); print(otkuda); res = [sudit(k, por) for k in kadry]
-        if kuda: paket(kadry[0], snimki, kuda)
-        sys.exit(0 if all(res) else 1)
+        snimki = [f for f in sorted(glob.glob(os.path.join(papka, '*'))) if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))] if papka else []
+        if kuda:
+            if not snimki: print('без снимков критику не с чем сравнить: добавь --snimki ПАПКА'); sys.exit(2)
+            paket(kadry[0], snimki, kuda); sys.exit(0)
+        por, otkuda = norma(snimki); print(otkuda); res = [sudit(k, por) for k in kadry]; sys.exit(0 if all(res) else 1)
     except (OSError, ValueError) as e: print('ошибка:', e); sys.exit(2)

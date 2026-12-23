@@ -3,8 +3,9 @@
     import mir; mir.vsyo('utro', azimut=0, steklo=['steklo'], zemlya=['asfalt'])
 Все сцены всех роликов проходят через эти функции. Своих цветов, света и дымки в сценах не заводить: так держится один стиль.
 
-Это заготовка, а не образец. Запускалась на Blender 5.2.2 LTS, Cycles, на одной улице из простых форм; после этого код
-вычищен и повторно не запускался. EEVEE, модели с текстурами, анимация не проверены. Запусти, проверь, улучши.
+Это заготовка, а не образец. Дневная часть запускалась на Blender 5.2.2 LTS, Cycles, на одной улице из простых форм, потом код
+вычищен. Ночь, подземка, орбита, космос и лужи по точкам дописаны и не запускались. EEVEE, модели с текстурами, анимация
+не проверены. Запусти, проверь, улучши.
 """
 import bpy, json, math, os, sys, tempfile
 import numpy as np
@@ -13,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from uzly import Uzly
 
 VID = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vid.json'), encoding='utf-8'))
-SVET = VID['svet']                                                                                      # время суток: числа вида живут в vid.json
+SVET, KAM, PL = VID['svet'], VID['kamera'], VID['plyonka']                                              # числа вида живут в vid.json; зерно, ореол и стекло — в plyonka.py
 
 
 def _drevo(m):
@@ -29,9 +30,15 @@ def napravlenie(azimut, vysota):
 # ---------- свет ----------
 def nebo(svet='utro', azimut=0., vysota=None, sila=1., hdri=None, povorot=0.):
     """Настоящее небо и солнце по физике: отношение солнца к тени верное само, руками его не подбирать.
-    hdri — путь к карте неба Poly Haven: тогда солнце уже на ней, а povorot крутит её вокруг вертикали."""
-    P = SVET[svet]; sc = bpy.context.scene; w = bpy.data.worlds.new('kino_nebo'); sc.world = w; t = _drevo(w); t.nodes.clear(); u = Uzly(t); vysota = P['vysota'] if vysota is None else vysota
-    if hdri:
+    hdri — путь к карте неба Poly Haven: тогда солнце уже на ней, а povorot крутит её вокруг вертикали.
+    Ночь и подземка: вместо неба — тёмный цвет, светят твои лампы. Орбита и космос: чёрное небо, лампа-солнце, hdri — карта звёзд."""
+    P = SVET[svet]; sc = bpy.context.scene; w = bpy.data.worlds.new('kino_nebo'); sc.world = w; t = _drevo(w); t.nodes.clear(); u = Uzly(t); vysota = P.get('vysota', 0.) if vysota is None else vysota
+    for o in [o for o in sc.objects if o.name.startswith('kino_solnce')]: bpy.data.objects.remove(o)
+    if P.get('solnce_vt'):
+        l = bpy.data.lights.new('kino_solnce', 'SUN'); l.energy = P['solnce_vt']; l.angle = math.radians(.53); o = bpy.data.objects.new('kino_solnce', l); sc.collection.objects.link(o); o.rotation_euler = napravlenie(azimut, vysota).to_track_quat('Z', 'Y').to_euler()
+        if hdri: sila = P['zvyozdy'] * 2 ** -P['ekspoziciya']                                           # звёзды видны на экране, хотя рядом с солнцем их не снять: условность
+    if 'nebo_cvet' in P and not hdri: z = u.xyz(u.n('ShaderNodeTexCoord').outputs['Generated'])[2]; cv = u.smes(u.plavno(z, -.02, .35), P['nebo_cvet'][0], P['nebo_cvet'][1])
+    elif hdri:
         k = u.n('ShaderNodeTexCoord'); r = u.n('ShaderNodeMapping', {0: k.outputs['Generated']}); r.inputs['Rotation'].default_value = (0, 0, math.radians(povorot))
         e = u.n('ShaderNodeTexEnvironment', {0: r.outputs[0]}); e.image = bpy.data.images.load(hdri, check_existing=True); cv = e.outputs[0]
     else:
@@ -146,7 +153,8 @@ def iznos(sila=1., pyl=1., krome=()):
 # ---------- окна с комнатами ----------
 def okna(m, komnata=(3.2, 3.2, 4.5), gorit=.12, stekla=.6):
     """Плоское стекло превращается в комнаты: стены, пол, потолок, шторы, лампы. Геометрии внутри нет, глубина настоящая.
-    komnata — ширина, высота, глубина в метрах; gorit — доля окон с лампой; дом стоит вдоль своих осей X и Y."""
+    komnata — ширина, высота, глубина в метрах; gorit — доля окон с лампой; дом стоит вдоль своих осей X и Y.
+    Узел kino_tok в материале — ток в доме: 1 — лампы горят, 0 — погасли. Анимируй его, и квартал гаснет."""
     t = _drevo(m); t.nodes.clear(); u = Uzly(t); tc = u.n('ShaderNodeTexCoord'); geo = u.n('ShaderNodeNewGeometry'); w, h, gl = komnata; n = tc.outputs['Normal']
     vt = u.n('ShaderNodeVectorTransform', vector_type='VECTOR', convert_from='WORLD', convert_to='OBJECT'); u.put(vt.inputs[0], geo.outputs['Incoming']); D = u.v('SCALE', vt.outputs[0], skala=-1.)
     nx, ny, _ = u.xyz(n); po_x = u.m('GREATER_THAN', u.m('ABSOLUTE', nx), .5); rx = u.m('ADD', u.m('MULTIPLY', po_x, gl), u.m('MULTIPLY', u.m('SUBTRACT', 1., po_x), w)); ry = u.m('ADD', u.m('MULTIPLY', po_x, w), u.m('MULTIPLY', u.m('SUBTRACT', 1., po_x), gl)); R = u.vec(rx, ry, h)
@@ -168,18 +176,21 @@ def okna(m, komnata=(3.2, 3.2, 4.5), gorit=.12, stekla=.6):
     glub = u.m('MULTIPLY', tm, u.v('LENGTH', D)); dnem = u.m('ADD', .10, u.m('MULTIPLY', .55, u.m('EXPONENT', u.m('MULTIPLY', glub, -.55)))); lampa = u.m('LESS_THAN', r0, gorit)
     v0 = u.m('FRACT', vdol); z0 = u.m('FRACT', cz); shtora = u.m('LESS_THAN', u.m('MINIMUM', v0, u.m('SUBTRACT', 1., v0)), u.m('MULTIPLY', u.plavno(r2, .25, .95), .36)); zhal = u.m('GREATER_THAN', z0, u.m('SUBTRACT', 1.05, u.m('MULTIPLY', u.plavno(r3, .45, 1.), .75))); pered = u.m('MAXIMUM', shtora, zhal)
     skl = u.m('ADD', .72, u.m('MULTIPLY', .28, u.m('SINE', u.m('MULTIPLY', vdol, 95.)))); tkan = u.na(u.smes(r1, (.62, .58, .5), (.34, .36, .4)), skl)
-    nutro = u.smes(pered, u.na(cv, dnem), u.na(tkan, .62)); sc = bpy.context.scene; yark = float(sc.get('kino_yarkost_teni', 1.)); teplo = u.smes(r2, (1., .62, .3), (1., .82, .6))
-    svoy = u.na(u.smes(1., u.smes(pered, u.na(cv, 1.6), u.na(tkan, .9)), teplo, 'MULTIPLY'), u.m('MULTIPLY', lampa, 2.6)); em = u.v('ADD', u.na(nutro, yark * .55), u.na(svoy, yark))
+    nutro = u.smes(pered, u.na(cv, dnem), u.na(tkan, .62)); sc = bpy.context.scene; yark = float(sc.get('kino_yarkost_teni', 1.)); lamp = float(sc.get('kino_yarkost_lampy', yark)); tok = u.n('ShaderNodeValue'); tok.name = 'kino_tok'; tok.outputs[0].default_value = 1.; teplo = u.smes(r2, (1., .62, .3), (1., .82, .6))
+    svoy = u.na(u.smes(1., u.smes(pered, u.na(cv, 1.6), u.na(tkan, .9)), teplo, 'MULTIPLY'), u.m('MULTIPLY', u.m('MULTIPLY', lampa, 2.6), tok.outputs[0])); em = u.v('ADD', u.na(nutro, yark * .55), u.na(svoy, lamp))
     krivo = u.v('SUBTRACT', wn.outputs['Color'], (.5, .5, .5)); volna = u.n('ShaderNodeBump'); volna.inputs['Strength'].default_value = .12; volna.inputs['Distance'].default_value = .02; u.put(volna.inputs['Height'], u.shum(tc.outputs['Object'], .9, 2)); N = u.v('NORMALIZE', u.v('ADD', volna.outputs[0], u.na(krivo, .02)))   # каждое стекло стоит чуть криво: отражения живые
     b = u.n('ShaderNodeBsdfPrincipled'); b.inputs['Base Color'].default_value = (.004, .005, .006, 1); u.put(b.inputs['Roughness'], u.m('ADD', .015, u.m('MULTIPLY', u.shum(geo.outputs['Position'], 3., 5), .07))); b.inputs['IOR'].default_value = 1.52; b.inputs['Specular IOR Level'].default_value = stekla; u.put(b.inputs['Normal'], N)
     u.put(b.inputs['Emission Color'], em); b.inputs['Emission Strength'].default_value = 1.; u.L.new(b.outputs[0], u.n('ShaderNodeOutputMaterial').inputs[0]); m['kino_iznos'] = 1; m.cycles.emission_sampling = 'NONE'; return m
 
 
 # ---------- мокрая земля ----------
-def luzhi(m, dolya=.35, syrost=.6, krupnost=.28):
-    """Асфальт после дождя: лужи зеркалом, вокруг темнее. dolya — какая часть земли под водой."""
+def luzhi(m, dolya=.35, syrost=.6, krupnost=.28, tochki=()):
+    """Асфальт после дождя: лужи зеркалом, вокруг темнее. dolya — какая часть земли под водой.
+    tochki — где лужа обязана быть: [(x, y, радиус в метрах), …]. Лужу у жёлтой куртки ставь так, а не ищи среди случайных."""
     t = _drevo(m); b = next(n for n in t.nodes if n.type == 'BSDF_PRINCIPLED'); u = Uzly(t); P = u.n('ShaderNodeNewGeometry').outputs['Position']; x, y, _ = u.xyz(P); q = u.vec(x, y, 0.)
     sh = u.m('ADD', u.m('MULTIPLY', u.shum(q, krupnost, 5, grub=.5), .8), u.m('MULTIPLY', u.shum(q, 2.6, 5), .2)); por = .5 + (.5 - dolya) * .42; voda = u.plavno(sh, por, por + .035); vlaga = u.m('MULTIPLY', u.plavno(sh, por - .16, por + .02), syrost)
+    for px, py, rad in tochki:                                                                          # край неровный: его ломает тот же шум
+        ras = u.m('ADD', u.v('DISTANCE', q, (px, py, 0.)), u.m('MULTIPLY', u.m('SUBTRACT', sh, .5), rad * 1.4)); voda = u.m('MAXIMUM', voda, u.plavno(ras, rad, rad * .94)); vlaga = u.m('MAXIMUM', vlaga, u.m('MULTIPLY', u.plavno(ras, rad * 1.7, rad), syrost))
     c, r, nr = b.inputs['Base Color'], b.inputs['Roughness'], b.inputs['Normal']; c0 = c.links[0].from_socket if c.is_linked else tuple(c.default_value); r0 = r.links[0].from_socket if r.is_linked else r.default_value
     mokro = u.na(c0, .5) if hasattr(c0, 'is_output') else tuple(v * .5 for v in c0[:3]); u.put(c, u.smes(voda, u.smes(vlaga, c0, mokro), (.012, .013, .014)))
     ryab = u.n('ShaderNodeBump'); ryab.inputs['Strength'].default_value = .05; ryab.inputs['Distance'].default_value = .02; vr = u.n('ShaderNodeValue'); vr.name = 'kino_vremya'; d = vr.outputs[0].driver_add('default_value').driver; d.expression = 'frame/30*.9'; u.put(ryab.inputs['Height'], u.shum(q, 5., 3, w=vr.outputs[0]))
@@ -188,27 +199,37 @@ def luzhi(m, dolya=.35, syrost=.6, krupnost=.28):
 
 
 # ---------- объектив и плёнка внутри Blender ----------
-def kamera_i_plyonka(diafragma=2.4, vyderzhka=.5):
-    """Тональная кривая плёнки, смаз в полкадра, глубина резкости, кадр 9:16 как у повёрнутой камеры."""
-    sc = bpy.context.scene; v = sc.view_settings; v.view_transform = 'AgX'; v.look = VID['plyonka']['krivaya']; r = sc.render; r.use_motion_blur = True; r.motion_blur_shutter = vyderzhka; r.motion_blur_position = 'CENTER'; r.fps = 30
+def kamera_i_plyonka(diafragma=None, vyderzhka=None):
+    """Тональная кривая плёнки, смаз в полкадра, глубина резкости, кадр 9:16 как у повёрнутой камеры. Числа — из vid.json."""
+    diafragma, vyderzhka = diafragma or KAM['diafragma'], vyderzhka or KAM['vyderzhka_dolya_kadra']
+    sc = bpy.context.scene; v = sc.view_settings; v.view_transform = 'AgX'; v.look = PL['krivaya']; r = sc.render; r.use_motion_blur = True; r.motion_blur_shutter = vyderzhka; r.motion_blur_position = 'CENTER'; r.fps = KAM['kadrov_v_sekundu']
     r.film_transparent = False; r.filter_size = 1.6; c = sc.camera.data; c.sensor_fit = 'VERTICAL'; c.sensor_height, c.sensor_width = 36., 24.; c.dof.use_dof = True; c.dof.aperture_fstop = diafragma; c.dof.aperture_blades = 9; c.clip_start = .02; c.clip_end = 40000.
     if hasattr(sc, 'cycles'): sc.cycles.sample_clamp_indirect = 10.; sc.cycles.use_light_tree = True; sc.cycles.filter_width = 1.6
 
 
-def eksponometr(cel=VID['plyonka']['sredne_seroe'], sdvig=0.):
-    """Замерить кадр, как камера, и выставить экспозицию. Все сцены получают одну яркость: так держится общий вид.
-    Снимаем маленькую пробу, берём среднюю по серединам: яркое небо и чёрные щели почти не влияют."""
-    sc = bpy.context.scene; r = sc.render; st = (r.resolution_x, r.resolution_y, r.resolution_percentage, r.filepath, r.image_settings.file_format, r.use_motion_blur, r.engine, sc.cycles.samples, sc.cycles.use_denoising, sc.view_settings.exposure)
+def eksponometr(svet='utro'):
+    """Замерить кадр, как камера, и выставить экспозицию. Все дневные сцены получают одну яркость: так держится общий вид.
+    Снимаем маленькую пробу. День — средняя по серединам: яркое небо и чёрные щели почти не влияют. Ночь и подземка — по самым ярким
+    местам, темнота остаётся тёмной. Орбита и космос — без замера. Зови один раз на место, пока всё горит: погасли огни — кадр темнеет."""
+    P = SVET[svet]; zamer = P.get('zamer', 'seredina'); sc = bpy.context.scene; r = sc.render
+    if zamer == 'net': sc.view_settings.exposure = P['ekspoziciya']; return P['ekspoziciya']
+    st = (r.resolution_x, r.resolution_y, r.resolution_percentage, r.filepath, r.image_settings.file_format, r.use_motion_blur, r.engine, sc.cycles.samples, sc.cycles.use_denoising, sc.view_settings.exposure)
     f = os.path.join(tempfile.gettempdir(), f'kino_eksp_{os.getpid()}.exr'); k = 128 / max(r.resolution_x, r.resolution_y); r.resolution_x, r.resolution_y, r.resolution_percentage = max(8, int(r.resolution_x * k)), max(8, int(r.resolution_y * k)), 100
     r.engine = 'CYCLES'; sc.cycles.samples = 24; sc.cycles.use_denoising = False; r.use_motion_blur = False; r.image_settings.file_format = 'OPEN_EXR'; r.filepath = f; bpy.ops.render.render(write_still=True)
     im = bpy.data.images.load(f); im.colorspace_settings.name = 'Linear Rec.709'; a = np.array(im.pixels[:], np.float32).reshape(-1, im.channels)[:, :3]; bpy.data.images.remove(im); os.remove(f)
     r.resolution_x, r.resolution_y, r.resolution_percentage, r.filepath, r.image_settings.file_format, r.use_motion_blur, r.engine, sc.cycles.samples, sc.cycles.use_denoising, _ = st
-    y = np.sort(a @ np.array([.2126, .7152, .0722], np.float32)); y = y[int(len(y) * .1):int(len(y) * .85)]; sred = float(np.exp(np.log(np.maximum(y, 1e-6)).mean())); sc.view_settings.exposure = math.log2(cel / max(sred, 1e-6)) + sdvig; return sc.view_settings.exposure
+    y = np.sort(a @ np.array([.2126, .7152, .0722], np.float32))
+    if zamer == 'sveta': mera, cel = float(np.percentile(y, 97)), PL['sveta_nochyu']
+    else: y = y[int(len(y) * .1):int(len(y) * .85)]; mera, cel = float(np.exp(np.log(np.maximum(y, 1e-6)).mean())), PL['sredne_seroe']
+    sc.view_settings.exposure = math.log2(cel / max(mera, 1e-6)) + P['ekspoziciya']; return sc.view_settings.exposure
 
 
-def vsyo(svet='utro', azimut=0., vysota=None, sila_iznosa=1., steklo=(), zemlya=(), polrastvor=None, hdri=None, povorot=0., diafragma=2.4):
-    """Всё сразу. steklo — имена материалов оконного стекла, zemlya — имена материалов асфальта."""
-    nebo(svet, azimut, vysota, hdri=hdri, povorot=povorot); a = panorama(64); bpy.context.scene['kino_yarkost_teni'] = float(np.median(a[: a.shape[0] // 2].mean(-1)))
-    for n in steklo: okna(bpy.data.materials[n])
-    for n in zemlya: luzhi(bpy.data.materials[n])
-    iznos(sila_iznosa); vozduh(polrastvor); kamera_i_plyonka(diafragma); return eksponometr(sdvig=SVET[svet]['ekspoziciya'])
+def vsyo(svet='utro', azimut=0., vysota=None, sila_iznosa=1., steklo=(), zemlya=(), luzhi_v=(), polrastvor=None, hdri=None, povorot=0., diafragma=None):
+    """Всё сразу. svet — режим из vid.json: день, ночь, подземка, орбита, космос. steklo — имена материалов оконного стекла,
+    zemlya — имена материалов асфальта, luzhi_v — точки, где лужа обязана быть. Дымка — только там, где она есть в режиме."""
+    P = SVET[svet]; sc = bpy.context.scene; nebo(svet, azimut, vysota, hdri=hdri, povorot=povorot); a = panorama(64); ten = float(np.median(a[: a.shape[0] // 2].mean(-1))); sc['kino_yarkost_teni'] = ten; sc['kino_yarkost_lampy'] = P.get('lampa', ten)
+    for n in steklo: okna(bpy.data.materials[n], gorit=P.get('gorit', .12))
+    for n in zemlya: luzhi(bpy.data.materials[n], tochki=luzhi_v)
+    iznos(sila_iznosa)
+    if polrastvor or P['polrastvor']: vozduh(polrastvor)
+    kamera_i_plyonka(diafragma); return eksponometr(svet)

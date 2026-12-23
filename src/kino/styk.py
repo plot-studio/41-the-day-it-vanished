@@ -1,12 +1,12 @@
 """Проверка стыков в черновике и в готовом ролике. Правила — docs/brief/perehody.md.
 
-    python src/kino/styk.py rolik.mp4 --styki 2.80,3.80,6.00 --list styki.jpg
+    python src/kino/styk.py rolik.mp4 --styki 2.80,3.80,6.00 --listy materials/_large/kritik/styki      по полосе на стык, без подсказок: для критика
     python src/kino/styk.py rolik.mp4 --styki 2.80,3.80 --sklejki 29.1,33.3,36.6      задуманные склейки: шов в них разрешён
 
 Нужны ffmpeg, numpy, Pillow. Код 0 — чисто, 1 — есть что чинить, 2 — ошибка в запуске.
 Замер ловит явный шов, излом движения, скачок света, повтор кадра и опасные мигания. Красив ли переход и понятна ли мысль, решает критик.
 """
-import argparse, subprocess, sys
+import argparse, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw
 
@@ -49,12 +49,20 @@ def migania(g, fps):
     return [round(a / fps, 2) for a, b in zip(smeny, smeny[6:]) if b - a <= fps]
 
 
+def polosa(mp4, pervyj, fps, kuda):
+    """Двенадцать кадров подряд в размере телефона, шесть в ряд. На них только номер: где шов, критик ищет сам."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{max(0, (pervyj - .5) / fps):.4f}', '-i', mp4, '-vf', 'scale=270:480', '-frames:v', '12', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    K = np.frombuffer(raw, np.uint8).reshape(-1, 480, 270, 3); L = Image.new('RGB', (6 * 276, 2 * 500), (20, 20, 20)); D = ImageDraw.Draw(L)
+    for j, k in enumerate(K): L.paste(Image.fromarray(k), (j % 6 * 276, j // 6 * 500 + 18)); D.text((j % 6 * 276 + 4, j // 6 * 500 + 4), str(j + 1), fill=(230, 230, 230))
+    L.save(kuda, quality=92)
+
+
 def main():
-    A = argparse.ArgumentParser(); A.add_argument('mp4'); A.add_argument('--styki', default=''); A.add_argument('--sklejki', default=''); A.add_argument('--list'); A = A.parse_args()
+    A = argparse.ArgumentParser(); A.add_argument('mp4'); A.add_argument('--styki', default=''); A.add_argument('--sklejki', default=''); A.add_argument('--listy', help='папка для полос'); A = A.parse_args()
     F, fps = kadry(A.mp4); g = (F @ np.array([.2126, .7152, .0722], np.float32)) / 255; n = len(g); d = np.r_[0, np.abs(np.diff(g, axis=0)).mean((1, 2))]; svet = g.mean((1, 2)); teplo = (F[..., 0].astype(np.float32) - F[..., 2]).mean((1, 2)) / 255; ploho = 0
     chisla = lambda s: [float(x) for x in s.split(',') if x.strip()]; sklejki = chisla(A.sklejki); styki = sorted(chisla(A.styki) + sklejki); print(f'{n} кадров, {fps:g} к/с, {n / fps:.2f} с')
-    lenta = Image.new('RGB', (12 * 110, max(1, len(styki)) * 212), (20, 20, 20)); D = ImageDraw.Draw(lenta)
-    for i, T in enumerate(styki):
+    if A.listy: os.makedirs(A.listy, exist_ok=True)
+    for T in styki:
         c = int(round(T * fps)); a, b = max(1, c - 9), min(n - 1, c + 9); M = {k: dvizhenie(g[k - 1], g[k]) for k in range(a, b + 1)}; v = lambda ks: np.median([M[k][0] for k in ks if k in M] or [np.zeros(3)], 0); do, posle = v(range(c - 8, c - 2)), v(range(c + 3, c + 9)); s1, s2 = np.linalg.norm(do), np.linalg.norm(posle); beda, zadumano = [], any(abs(T - x) < .02 for x in sklejki)
         shvy = [k for k in range(a, b + 1) if d[k] > .045 and M[k][1] > .03 and d[k] > 2.4 * np.median(np.r_[d[max(1, k - 3):k], d[k + 1:k + 4]])]
         if shvy and not zadumano: beda.append('шов виден: ' + ', '.join(f'{k / fps:.2f} с' for k in shvy))
@@ -66,13 +74,10 @@ def main():
             sk = np.abs(np.diff(x[a - 1:b + 1])); k = int(sk.argmax())
             if sk[k] > porog and sk[k] > 2.4 * np.median(np.delete(sk[max(0, k - 3):k + 4], min(k, 3))) and not zadumano: beda.append(f'{imya} скакнул на {(a + k) / fps:.2f} с')
         ploho += bool(beda); print(f"{'✗' if beda else '✓'} {T:6.2f}{' склейка' if zadumano else ''}  " + ('; '.join(beda) or 'чисто'))
-        for j in range(12):
-            k = c - 6 + j
-            if 0 <= k < n: lenta.paste(Image.fromarray(F[k]).resize((108, 192), Image.BILINEAR), (j * 110, i * 212 + 18)); D.text((j * 110 + 3, i * 212 + 3), f'{k / fps:.2f}', fill=(255, 80, 80) if k in shvy else (230, 230, 230))
+        if A.listy: k0 = min(max(0, c - 6), max(0, n - 12)); f = os.path.join(A.listy, f'styk-{T:05.2f}.jpg'); polosa(A.mp4, k0, fps, f); print(f'          полоса: {f}, кадр 1 — это {k0 / fps:.2f} с')
     povtory = [k for k in range(2, n - 2) if d[k] < .0012 and np.median(np.r_[d[max(1, k - 4):k], d[k + 1:k + 5]]) > .004]; mig = migania(g, fps)
     for chto, x in (('повтор кадра', [round(k / fps, 2) for k in povtory]), ('больше трёх вспышек за секунду, начиная с', mig)):
         if x: ploho += 1; print(f'✗ {chto}: ' + ', '.join(map(str, x[:12])))
-    if A.list and styki: lenta.save(A.list, quality=90); print('полоса кадров:', A.list)
     sys.exit(1 if ploho else 0)
 
 

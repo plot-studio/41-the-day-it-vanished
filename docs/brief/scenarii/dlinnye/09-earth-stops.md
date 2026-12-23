@@ -2,7 +2,7 @@
 
 **По-русски:** Земля тормозит десять лет. Потом останавливается
 
-**Длинный 09** · **Длина:** 15:50 · **Слов по-английски:** 2075 · **Факты проверены:** 2026-12-23
+**Длинный 09** · **Длина:** 15:49 · **Слов по-английски:** 2074 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -101,7 +101,7 @@ You look at yours. And you leave it where it is.
 ```text
 One evening, there's a ship. It's a ferry, white, with lanes painted on it for cars. It's from the north. It came as far as there was water, and then everybody got off and walked.
 One of them has brought his skis.
-There are a couple of billion people on their way here. You've got the one thing that they haven't got anymore. You've got land. There's more of it every morning.
+There are a couple of billion people on their way here. You've got the one thing they don't have anymore. You've got land. There's more of it every morning.
 A woman sits down next to your boat, to get a stone out of her shoe. Her name's Astrid. She used to run a harbor.
 "Where is it, your harbor?" you ask her.
 "Under six hundred meters of water. Where's yours?"
@@ -129,7 +129,7 @@ So the village gives up on the Sun. You go to bed by the church clock. You have 
 And he starts again.
 ```
 
-### 7:06 · Year five
+### 7:05 · Year five
 
 **На экране:** чайник кипит, рука спокойно держится за пар (не касаясь); герой отдыхает на третьей ступеньке. Вид с порога: вместо океана — серая страна с долинами, корабли, которых нет ни на одной карте, рёбра кита как недостроенная лодка. Двое идут вниз, через равнину, вверх. На стене соседнего острова сидит старик и поднимает руку.
 
@@ -163,7 +163,7 @@ These days, when the Sun goes down, everybody comes out of their houses to watch
 They're all thinking the same thing. One of these is going to be the last one.
 ```
 
-### 9:56 · Year ten
+### 9:55 · Year ten
 
 **На экране:** огромное красное солнце касается края серой равнины — и замирает. Облако стоит. Тень от руки стоит. Вид из космоса: Земля неподвижна, половина белая, половина чёрная, между ними узкое оранжевое кольцо. Схема: Земля идёт вокруг Солнца, и кольцо медленно обходит шар. Астрид стучит костяшками по борту лодки.
 
@@ -177,7 +177,7 @@ There's no jolt. There's no sound. The Earth has stopped.
 And from now on, it matters a great deal where you're standing. Half the world's got the Sun up in the sky, and it's going to be there for months. The other half's got the night. And in between, all the way around, there's one thin strip where it's always evening.
 Did you say the last one? The day when there's no tomorrow? You were nearly right.
 You see, we're still going around the Sun. That takes a year. So once a year, the day and the night go around the world, too. There is a tomorrow. It's just a year long, and it doesn't come to you. You've got to go and get it.
-You do the sum on the wall. Forty thousand kilometers, in one year. That's four and a half kilometers an hour.
+You do the math on the wall. Forty thousand kilometers, in one year. That's four and a half kilometers an hour.
 That's a walk! The night's coming, and it's coming at walking speed.
 It just never sits down.
 So it isn't the heat that gets you out of your house, and it isn't the dark, and it isn't the sea. The place where people can live has started to move. If you want to stay in it, you have to leave.

@@ -144,7 +144,7 @@ She's thirty-five, and it's a girl. The poor thing's got your nose. So they've g
 You've been on the way home for thirteen days.
 You stop going to bed. If you sleep for eight hours, that's nearly seven weeks of her life. If you take a shower, it's a day. You eat standing up, next to the speaker.
 She's forty-one. "Mom isn't very well," she says.
-You drop your cup. You call her back, right away. You say, I'm coming, I'm coming as fast as I can. And then you do the sum. You're flying right behind your own words. By the time she hears that, you'll be at the door.
+You drop your cup. You call her back, right away. You say, I'm coming, I'm coming as fast as I can. And then you do the math. You're flying right behind your own words. By the time she hears that, you'll be at the door.
 The next one's very short.
 "I'd have worn the yellow one," says Annie. "Mom always liked it."
 ```
@@ -163,7 +163,7 @@ She's forty-four. She's forty-five. She doesn't ask you things anymore. She just
 And there's one where she doesn't say anything at all. She must have left it running on the kitchen table. It's raining. You can hear it on the window, and a kettle, and somebody laughing in another room.
 You slow that one all the way down. You lie on the floor, and you listen to the whole thing. It's four hours long. And while you're lying there, another three weeks of her go by.
 There's a lever next to your chair. You could slow down. You could hear all of it properly, the way it was. You've got your hand on it.
-But slower means later. And Annie hasn't got a lot of later.
+But slower means later. And Annie doesn't have a lot of later.
 You take your hand off.
 And then you work something out, and you wish you hadn't. On the day that she asked you about the coat, you could've just said yes. She'd have heard it when she was thirty-two.
 ```

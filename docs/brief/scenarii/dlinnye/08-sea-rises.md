@@ -74,10 +74,10 @@ For as long as you can remember, he's sat on the same bench by the sea, every ev
 So he puts the two chairs down, right at the edge of the water, and he sits on one of them. For half an hour, he looks at the sea. When he gets up, his shoes are wet. The next day, he takes the chairs, and he puts them down again, one meter higher.
 "What are you doing?" you say.
 "Negotiating."
-You haven't got time for this. You've got a van to pack. You've got lists.
+You don't have time for this. You've got a van to pack. You've got lists.
 "Who's the other one for?" you ask him. He doesn't hear you. Or he says that he doesn't. And then you think of your mother, and you don't ask again.
 Day three. Some places have gone already. There were whole countries, out in the middle of the ocean, that were never more than a few meters high. This morning, they're the tops of some palm trees.
-Everybody got off in time. They've got their flags, and their passports, and their football team. They just haven't got a country to put them in.
+Everybody got off in time. They've got their flags, and their passports, and their football team. They just don't have a country to put them in.
 ```
 
 ### 2:26 · Day five

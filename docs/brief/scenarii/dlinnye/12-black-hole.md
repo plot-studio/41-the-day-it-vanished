@@ -74,7 +74,7 @@ In the 1840s, there was something the matter with Uranus. It kept on turning up 
 They got it on the twenty-third of September, 1846. They looked that same night. And there it was. It was a whole new planet, and he'd missed it by less than two widths of the Moon.
 That was Neptune.
 And now it's Neptune that's late.
-They've done the sum again. It came out at ten Suns. They've pointed everything we've got at the place where it has to be.
+They've done the math again. It came out at ten Suns. They've pointed everything we've got at the place where it has to be.
 And there's nothing there.
 ```
 
@@ -188,10 +188,10 @@ Your daughter crosses off the last square. She looks up. She waits.
 
 ```text
 In the morning, there's a Sun. Everybody's at the window, to make sure.
-They've done the sum, and we're staying. It isn't going to be the same road as before. But we're staying. The black hole's already on its way out. It never even noticed.
+They've done the math, and we're staying. It isn't going to be the same road as before. But we're staying. The black hole's already on its way out. It never even noticed.
 There's only one thing. The Sun's a bit small.
 The man down the road's got a hole in his shutter. It makes a round spot of light on the kitchen wall, and that's the Sun. Every day, at noon, he draws around it with a pencil. And every day, the circle's smaller than the one before.
-By February, it's three-quarters as wide as it was. It's snowing in places that haven't got a word for it. Children have started to draw the Sun small. Everybody knows the sum. They can say it by heart. It's supposed to do this. It'll turn around. And every morning, they go to the window, and it's smaller.
+By February, it's three-quarters as wide as it was. It's snowing in places that don't have a word for it. Children have started to draw the Sun small. Everybody knows the math. They can say it by heart. It's supposed to do this. It'll turn around. And every morning, they go to the window, and it's smaller.
 You look at the calendar. It's May. It's got lambs on it. There's ice in the harbor.
 There are a hundred and thirty-five circles on that wall, one inside another, like a tree that's growing backward. It's as far away as Mars. It gives us less than half of what it used to.
 And on the fifteenth of May, he draws around it, and he stops, and he calls you over.

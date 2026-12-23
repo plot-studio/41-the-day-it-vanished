@@ -2,7 +2,7 @@
 
 **По-русски:** Луна каждый день на тысячу километров ближе
 
-**Длинный 04** · **Длина:** 16:14 · **Слов по-английски:** 2119 · **Факты проверены:** 2026-12-23
+**Длинный 04** · **Длина:** 16:18 · **Слов по-английски:** 2128 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -194,13 +194,13 @@ Then you get up, because the ground's going down, and you pick up your branches.
 ```text
 Day three hundred and twenty.
 This is where I have to be honest with you.
-Somewhere around now, as much heat is coming up out of the ground as comes down from the Sun. The oldest rock there is won't help you with that.
+Somewhere around now, all that bending makes as much heat as you get from the Sun. It comes up out of the sea, and out of the ground. The oldest rock there is won't help you with that.
 There's nowhere left to walk to. Not for you, and not for the nine thousand.
 So from here on, we watch from above. Bring the pea.
 And you still want to know, don't you? You've got a number in your head. You want to see it hit.
 ```
 
-### 12:15 · Day three hundred and forty-two
+### 12:19 · Day three hundred and forty-two
 
 **На экране:** Земля и Луна в одном кадре, рядом. Луна медленно догоняет поверхность — и замирает над одним местом: под ней гора воды стоит неподвижно. Затем Луна обгоняет Землю: восход на западе. Марс: рыжая пустыня, маленькая неровная луна быстро встаёт не с той стороны.
 
@@ -217,7 +217,7 @@ And it's getting closer. About two centimeters a year. In twenty million years, 
 This isn't only a story. It's already happening, next door.
 ```
 
-### 13:43 · Day three hundred and sixty-six
+### 13:46 · Day three hundred and sixty-six
 
 **На экране:** Луна закрывает полнеба, трещины светятся. Ближняя сторона начинает падать быстрее дальней: шар вытягивается в каплю; камни отрываются, как песок с ладони. Никакого взрыва. Поток огибает Землю, замыкается; за день нить становится дугой, дуга — кольцом. Счётчик останавливается на `18,400 km` и гаснет.
 
@@ -234,7 +234,7 @@ And that's the end of the Moon. She never got here in one piece.
 We have a ring.
 ```
 
-### 14:53 · Much later
+### 14:57 · Much later
 
 **На экране:** ускоренное время: красная Земля темнеет, покрывается облаками, долгие дожди, первый океан. Кольцо бледнеет; за его внешним краем пыль собирается в комок, комок — в маленький круглый шар. Берег. Крошечная волна доходит «по щиколотку». Мокрый песок, отлив, цепочка незнакомых следов. Кто-то стоит спиной к нам; силуэт не разобрать. Он закрывает один глаз и поднимает руку. В пальцах — что-то маленькое. Фокус уходит на новую луну. Чёрный экран.
 
@@ -261,7 +261,7 @@ And they hold up something small.
 | Размер, прилив и месяц по дням: 100-й — ×2,5 и 18 дней; 192-й — вдвое шире, ×8; 250-й — ×23 и 5,7 дня; 300-й — 27 мм на вытянутой руке, ×94 | наш расчёт: `src/analiz/raschyoty_whatif.py luna`; прилив обратен кубу расстояния |
 | Так близко Луна подходит и сама: в перигее около 356 500 км | NASA, supermoon |
 | Суша тоже поднимается дважды в день, примерно на 30–40 см; в 23 раза больше — 7–9 м | Википедия, Earth tide; наш расчёт |
-| Примерно с 320-го дня жар из недр сравним с солнечным | наш расчёт по приливному нагреву; порядок величины |
+| Около 320-го дня тепло от приливов сравнимо с солнечным: 130 Вт/м² против 160; у Ио, где сотни вулканов, — 2,5 | наш расчёт: приливы гасятся так же, как сейчас (3 ТВт); порядок величины |
 | День 342, 42 164 км — Луна висит неподвижно, дальше встаёт на западе | наш расчёт; Википедия, Geosynchronous orbit |
 | Фобос встаёт на западе, обращается за 7 ч 39 мин, приближается примерно на 2 см в год и через 20–40 млн лет станет кольцом | Black, Mittal, Nature Geoscience, 2015; Википедия, Phobos |
 | День 366, 18 400 км — предел Роша | наш расчёт; Википедия, Roche limit |

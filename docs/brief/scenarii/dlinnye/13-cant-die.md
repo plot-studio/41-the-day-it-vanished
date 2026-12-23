@@ -2,7 +2,7 @@
 
 **По-русски:** Ты не можешь умереть. От первого года до 110-триллионного
 
-**Длинный 13** · **Длина:** 16:14 · **Слов по-английски:** 2057 · **Факты проверены:** 2026-12-23
+**Длинный 13** · **Длина:** 16:14 · **Слов по-английски:** 2056 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -154,7 +154,7 @@ You don't write that one down. The notebooks have gone. You couldn't say when. S
 **Слышно:** вместо грохота водопада — журчание. Потом ветер. Голос героя, бормотание, осекается. пауза 6 с
 
 ```text
-You go to have a look at Niagara Falls. It isn't there. It's been eating its own edge the whole time, about thirty centimeters a year, and it's eaten its way right back to the lake. It's only a river now.
+You go to take a look at Niagara Falls. It isn't there. It's been eating its own edge the whole time, about thirty centimeters a year, and it's eaten its way right back to the lake. It's only a river now.
 So you look at the Big Dipper. You can always count on that. But the stars have all gone on walking, each one its own way, and now it's facing the wrong way.
 What about the footprints on the Moon? Everybody always said that they'd last for millions of years. There's no wind up there. But there's dust. It comes down out of space, like very slow snow. They went before the waterfall did.
 You lie down on your back in the grass, and you say your list. You get as far as the eclipse. "She held on to my hand," you say, "so hard that it left marks."
@@ -169,11 +169,11 @@ There's a hand. There's a sleeve. And where the face goes, there isn't anything.
 **Слышно:** ни одного человеческого звука, впервые. На «Hang on to it» — всё смолкает совсем. пауза 6 с
 
 ```text
-You've been away. You went for a walk, to have a look at the ice, and it got a bit out of hand. And when you come back, there isn't anybody in.
+You've been away. You went for a walk, to take a look at the ice, and it got a little out of hand. And when you come back, there's nobody home.
 It isn't a disaster. There's no mess. Most animals like us get about a million years, and we've had ours, that's all.
 So there's nobody left now who's ever heard of you. But you wouldn't say that you're lonely. You've got somebody to talk to. You've talked to her every single night, for a million years.
 It's only that tonight, you went to say her name. And it wasn't there.
-Now, you, on the sofa, you know what it was. It's only been ten minutes. But the you up there on the hill, in the dark, hasn't got a clue.
+Now, you, on the sofa, you know what it was. It's only been ten minutes. But the you up there on the hill, in the dark, doesn't have a clue.
 So hang on to it, would you?
 One of you should.
 ```
@@ -188,7 +188,7 @@ One of you should.
 Africa's been coming north this whole time, about as fast as your nails grow. And now it's here. The Mediterranean's shut. There used to be a sea, with umbrellas all along the edge of it. Now there's a row of mountains, with snow on top. There's still a bit of beach, halfway up.
 And you find us.
 You find us in a cliff. There's a thin, dark line going through the rock, about as thick as your finger. That's everything. That's every city, and every road, and every book that anybody ever wrote, and all the funnels. You put your hand flat on it, and it's cold.
-Something's looking at you from the top of the cliff. It's got very big ears. You don't know what it is. It hasn't got a name, because there's nobody around to give it one.
+Something's looking at you from the top of the cliff. It's got very big ears. You don't know what it is. It doesn't have a name, because there's nobody around to give it one.
 It doesn't know what you are, either. You sit there together for a while.
 ```
 
@@ -206,7 +206,7 @@ Your left hand hurts.
 You look down. You're holding on to it with your right one, so hard that it's going to leave marks.
 ```
 
-### 12:42 · Year 1 billion
+### 12:41 · Year 1 billion
 
 **На экране:** дно огромной сухой чаши, белая соль до горизонта. Последняя лужа размером с комнату, герой сидит рядом на складном стуле. Солнце злое, белое. В луже отражается и рябит его силуэт. Лужа меньше, меньше.
 

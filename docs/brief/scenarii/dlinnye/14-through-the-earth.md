@@ -2,7 +2,7 @@
 
 **По-русски:** Ты падаешь сквозь всю Землю. В реальном времени
 
-**Длинный 14** · **Длина:** 22:07 · **Слов по-английски:** 2381 · **Факты проверены:** 2026-12-23
+**Длинный 14** · **Длина:** 22:07 · **Слов по-английски:** 2380 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -84,7 +84,7 @@ So we'd better do the rules. There's no air in this hole, or you'd never have go
 All the rest of it's real.
 What does it feel like? The first second was horrible. You know that one. It's the step that isn't there. And then it went away. You aren't falling onto anything. You're only falling. It's what astronauts have got, all day long. People think that there's no gravity up there. There's plenty. They're falling, just like you are, and they keep on missing.
 Your coin's hanging there, right next to your hand. Give it a push. Off it goes. It isn't in any hurry.
-Now have a look at the wall.
+Now take a look at the wall.
 It's green.
 Nobody expects that. Everyone thinks that it's all red down here, and runny, because of volcanoes. It isn't runny. It's as hard as the street outside your house. It's only that most of it's a green stone called olivine. People wear it in rings. There's more of it than there is of anything else around here, and it goes on for hundreds of kilometers. If you could peel the Earth, it'd be green.
 There goes a diamond.
@@ -137,7 +137,7 @@ There's something in there. You can only see one side of it. It's about as big a
 They aren't quite like the rest of the rock. When an earthquake goes through them, it slows down. They've been there for longer than anyone can work out. And nobody knows what they are.
 There is one idea, though.
 You know the Moon had to come from somewhere? Well, about four and a half billion years ago, something the size of Mars ran into us. What splashed off turned into the Moon. And for years, people wondered what had happened to the rest of the thing that hit us. You can't lose a planet. They looked everywhere for it.
-Then, in 2023, some people sat down and did the sum. And they said that it could be right here. It never left. It sank, all the way down, and it's been lying on top of the core ever since, in two lumps.
+Then, in 2023, some people sat down and did the math. And they said that it could be right here. It never left. It sank, all the way down, and it's been lying on top of the core ever since, in two lumps.
 So that might be another planet. And we've been walking around on top of it the whole time, looking up at the sky for one.
 It's only an idea. Nobody's been down to ask.
 Well, you have. But you can't stop.
@@ -204,7 +204,7 @@ Iron. The other lump. Blue. Green. There's a diamond.
 **Слышно:** тиканье вернулось. Дыхание чаще. Скорость падает — музыка редеет до одной ноты. пауза 6 с
 
 ```text
-Here's the last minute. We'll have it at the proper speed.
+Here's the last minute. We'll do it at real speed.
 What sped you up is slowing you down again. You're doing two thousand. You're doing one. There's a little round light over your head. You aren't going to get shot off into space. You'll go up just as high as you fell from, and not a centimeter higher. It's like when you throw a ball, and there's a moment when it's finished going up, and it hasn't started to come down.
 So did you say that you'd stop? You do. It just isn't in the middle.
 You get one second. That's your chance, and you only get the one. If you don't catch hold of something, you'll go all the way back, and it'll be seventy-six minutes before you're here again.

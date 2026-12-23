@@ -89,7 +89,7 @@ You don't have to worry about the goats. They had more sense than anybody. They 
 
 ```text
 There's only one way to go, then. You go the same way as the air.
-You know those little white trains that they have at the seaside? They haven't got any rails. They've got a bell. They take you around the town, and show you the church. Well, there's one of those, and its driver's had the whole night to think about it.
+You know those little white trains that they have in beach towns? They don't run on rails. They've got a bell. They take you around the town, and show you the church. Well, there's one of those, and its driver's had the whole night to think about it.
 "Where to?" he says to your grandpa.
 "Where does it go?"
 The driver looks out at where the sea was.
@@ -198,7 +198,7 @@ Your grandpa carries it to the train by himself. He's never had a chair that was
 ```text
 You haven't seen a cloud all week.
 Nobody had said anything about it. But rain's only the sea, isn't it? It goes up, and it comes down again somewhere else. There isn't any sea. So whatever came down last week, that was the last of it.
-How long have the rivers got? They'll go on for a bit. There's snow behind them, and there's what's in the ground. But they're never going to fill this up. If they could all go on forever, and nobody took a drink, it'd take them thirty-six thousand years.
+How long do the rivers have? They'll go on for a while. There's snow behind them, and there's what's in the ground. But they're never going to fill this up. If they could all go on forever, and nobody took a drink, it'd take them thirty-six thousand years.
 So is that it, then?
 Not quite. There's one thing that the oceans didn't take with them, and that's the ice. There's enough of it, at the bottom of the world, to fill up the Mediterranean six times over. Some of it's going to melt. It'll run downhill, like everything else does. There'll be puddles. There'll be some big ones. And one day, somebody's going to be sitting next to one of those, and they'll look up, and there'll be a cloud.
 It won't be an ocean. But you could live next to it.
@@ -226,7 +226,7 @@ It's still looking.
 
 ```text
 And then one morning, it's flat.
-It's as flat as a table, whichever way you look. It's warm. You can breathe. It's just the way that it used to be, up there, at the seaside.
+It's as flat as a table, whichever way you look. It's warm. You can breathe. It's just the way that it used to be, up there, at the beach.
 This is it. This is the bottom of the sea. There's a man putting up a tent. Somebody's got a stove going. There's a dentist. By lunchtime, there's a line for bread.
 The goats turn up at about four.
 "Well," says your grandpa. "So where is it?"

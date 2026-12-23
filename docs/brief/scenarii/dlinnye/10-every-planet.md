@@ -89,7 +89,7 @@ In the sixties, NASA held a competition. The big firms sent in suits like armor.
 They got the job.
 It had twenty-one layers. It was sewn on ordinary sewing machines, and the stitches had to be right to half a millimeter. One of the women said later that she used to go home at night and cry, because somebody was going to be inside it.
 Twelve people have walked on the Moon in those. Nobody ever had a seam come open.
-The Moon hasn't got a button in here. It isn't a planet. But remember it. Three days. That's the longest anyone has ever stayed on the ground anywhere else.
+The Moon doesn't get a button in here. It isn't a planet. But remember it. Three days. That's the longest anyone has ever stayed on the ground anywhere else.
 ```
 
 ### 4:01 · Two. Venus
@@ -187,7 +187,7 @@ So that's the board. A lot of zeros and minutes. And one good number, on Mars.
 But I said that you could fly.
 There's a little door underneath the buttons. Open it. There's one more in there. This one isn't a planet. It's a moon that belongs to Saturn, and it's called Titan.
 The doors open. And nothing happens to you.
-There's air out there. It's proper, thick air, even a bit thicker than at home. You don't need a suit! You need a mask, because there isn't any oxygen in it. And you need a coat, because it's minus a hundred and eighty. I mean a really good coat.
+There's air out there. It's real, thick air, even a little thicker than at home. You don't need a suit! You need a mask, because there isn't any oxygen in it. And you need a coat, because it's minus a hundred and eighty. I mean a really good coat.
 The sky's orange. There's a lake, and it isn't water. It's the stuff that comes out of your stove, only it's so cold that it's turned into a liquid. And you weigh as much as a small dog.
 So put on some wings. Plywood will do. Flap them. Harder.
 There you go.

@@ -7,15 +7,16 @@
     python src/kino/polka.py vsyo                          собрать полку заново на другом устройстве
 
 Ключ --proba показывает адреса и размеры и ничего не скачивает.
+Модели из таблицы docs/brief/mir.md записаны в src/kino/podbor.json: автор, лицензия и путь известны, сайт Sketchfab для них не нужен.
 Скачанное лежит в materials/_large/assets/, список — в src/kino/polka.json, автор и лицензия сами попадают в docs/research/CREDITS.md.
 Слова для поиска — любые английские: "cooling tower", cockpit, "subway station". Не нашлось — смени слово, а не лепи.
 """
 import argparse, gzip, hashlib, io, json, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 
-for p in (sys.stdout, sys.stderr): p.reconfigure(encoding='utf-8')
+for p in (sys.stdout, sys.stderr): p.reconfigure(encoding='utf-8', line_buffering=True)
 KOREN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VESHCHI, KESH, LISTY = (os.path.join(KOREN, 'materials', '_large', x) for x in ('assets', 'cache', 'polka'))
-SPISOK, AVTORY = os.path.join(KOREN, 'src', 'kino', 'polka.json'), os.path.join(KOREN, 'docs', 'research', 'CREDITS.md')
+SPISOK, PODBOR, AVTORY = os.path.join(KOREN, 'src', 'kino', 'polka.json'), os.path.join(KOREN, 'src', 'kino', 'podbor.json'), os.path.join(KOREN, 'docs', 'research', 'CREDITS.md')
 OBJ, OCENKI = 'https://huggingface.co/datasets/allenai/objaverse/resolve/main/', 'https://huggingface.co/datasets/cindyxl/ObjaversePlusPlus/resolve/main/annotated_800k.json'
 SCENY = {'hidden_alley': '1,5 ГБ', 'pine_forest': '2,7 ГБ', 'verdant_trail': '1,9 ГБ', 'namaqualand': '1,1 ГБ', 'the_shed': '2,2 ГБ', 'moon': '3,4 ГБ'}
 
@@ -128,33 +129,42 @@ def najti(slovo, skolko, bez_ocenok, avtor, stranic):
 
 def svedeniya(kod):
     """Свежие сведения со страницы модели. Снята с публикации — не берём."""
-    try: d = spros('https://api.sketchfab.com/v3/models/' + kod)
-    except urllib.error.HTTPError: return None
+    try: d = spros('https://api.sketchfab.com/v3/models/' + kod); time.sleep(1)
+    except urllib.error.HTTPError as e:
+        if e.code == 429: raise OSError('Sketchfab просит паузу. Повтори эту модель через полчаса')
+        return None
     return zapis(d, {'by': 'CC BY 4.0', 'cc0': 'CC0'}.get((d.get('license') or {}).get('slug')))
 
 
 def vzyat_model(kod, proba):
-    m = svedeniya(kod)
-    if not m or not m['licenziya']: sys.exit(f'{kod}: модель снята или лицензия не подходит')
-    print(f"{kod}: {m['imya']}, {m['granej']} граней, {m['licenziya']}, автор {m['avtor']}")
+    m = json.load(open(PODBOR, encoding='utf-8')).get(kod) if os.path.exists(PODBOR) else None; m = m or svedeniya(kod)
+    if not m or not m['licenziya']: raise LookupError('модель снята или лицензия не подходит')
+    print(f"{kod}: {m['imya']}, {m['granej']} граней, {m['licenziya']}, автор {m['avtor']}" + (f", {m['mb']} МБ — {OBJ + m['put']}" if 'put' in m else ''))
     if proba: return
-    P = puti()
-    if kod not in P: sys.exit(f'{kod}: файла нет в Objaverse')
-    f = skachat(OBJ + P[kod], os.path.join(VESHCHI, 'objaverse', kod + '.glb')); zapisat(kod, m['imya'], m['avtor'], m['licenziya'], 'https://sketchfab.com/3d-models/' + kod, f); print('  готово:', f)
+    put = m.get('put') or puti().get(kod)
+    if not put: raise LookupError('файла нет в Objaverse, без входа не скачать')
+    f = skachat(OBJ + put, os.path.join(VESHCHI, 'objaverse', kod + '.glb')); zapisat(kod, m['imya'], m['avtor'], m['licenziya'], 'https://sketchfab.com/3d-models/' + kod, f); print('  готово:', f)
 
 
 def vzyat(chto, razmer, proba):
-    for x in chto: vzyat_model(x, proba) if re.fullmatch(r'[0-9a-f]{32}', x) else poly(x, razmer, proba)
+    """Одна неудача остальных не останавливает. Возвращает то, что взять не вышло."""
+    ploho = []
+    for x in chto:
+        try: vzyat_model(x, proba) if re.fullmatch(r'[0-9a-f]{32}', x) else poly(x, razmer, proba)
+        except (LookupError, ValueError, OSError) as e: ploho.append(x); print(f'  не вышло, {x}: {e}')
+    return ploho
 
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument('delo', choices=['najti', 'vzyat', 'scena', 'vsyo']); a.add_argument('chto', nargs='*')
     a.add_argument('--razmer', default='2k', help='1k 2k 4k 8k 16k: предметы вдали 1k, рядом 4k, небо 4k, панорама фоном 16k'); a.add_argument('--skolko', type=int, default=25); a.add_argument('--stranic', type=int, default=3); a.add_argument('--avtor', help='имя автора на Sketchfab: весь парк машин в одном стиле'); a.add_argument('--proba', action='store_true'); a.add_argument('--bez-ocenok', action='store_true'); A = a.parse_args()
     if A.delo != 'vsyo' and not A.chto: sys.exit('назови, что искать или брать')
+    ploho = []
     if A.delo == 'najti': najti(' '.join(A.chto), A.skolko, A.bez_ocenok, A.avtor, A.stranic)
-    elif A.delo == 'vzyat': vzyat(A.chto, A.razmer, A.proba)
+    elif A.delo == 'vzyat': ploho = vzyat(A.chto, A.razmer, A.proba)
     elif A.delo == 'scena': [scena(x, A.proba) for x in A.chto]
     else:
         for k, v in json.load(open(SPISOK, encoding='utf-8')).items():
             if k.startswith('scena:'): scena(k[6:], A.proba)
-            else: r = re.search(r'_(\d+k)\.', v['fayl']); vzyat([k], r.group(1) if r else A.razmer, A.proba)
+            else: r = re.search(r'_(\d+k)\.', v['fayl']); ploho += vzyat([k], r.group(1) if r else A.razmer, A.proba)
+    if ploho: sys.exit('не взято: ' + ' '.join(ploho))

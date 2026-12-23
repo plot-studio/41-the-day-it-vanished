@@ -17,7 +17,7 @@ MASSHTABY = np.exp(np.linspace(-.06, .06, 13))
 
 def kadry(mp4):
     p = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', mp4], capture_output=True, text=True)
-    if p.returncode or '/' not in p.stdout: sys.exit(2)
+    if p.returncode or '/' not in p.stdout: print('ролик не открылся:', mp4, p.stderr.strip()); sys.exit(2)
     a, b = p.stdout.strip().strip(',').split('/')[:2]; fps = float(a) / float(b)
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', f'scale={W}:{H}:flags=area', '-fps_mode', 'passthrough', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3), fps

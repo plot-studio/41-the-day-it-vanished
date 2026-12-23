@@ -1,8 +1,8 @@
-# All the Oceans Disappear. You Walk to the Bottom
+# All the Oceans Disappear. You Take a Train to the Bottom
 
-**По-русски:** Все океаны исчезли. Ты идёшь на дно
+**По-русски:** Все океаны исчезли. Ты едешь на дно на поезде
 
-**Длинный 15** · **Длина:** 16:24 · **Слов по-английски:** 2105 · **Факты проверены:** 2026-12-23
+**Длинный 15** · **Длина:** 16:44 · **Слов по-английски:** 2152 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -15,7 +15,7 @@
 | Вопрос до конца | что кончится первым — вода, еда или воздух; и увидит ли дед море |
 | Счётчик на экране | глубина вниз (`0 m` → `−2,600 m`) и воздух (`AIR 71%` → `AIR 97%`) |
 | Спрос | «What if all the oceans disappeared» — 367 тыс., «осушили океан» — 1,15 млн, замер 23.12.2026 |
-| Чем отличаемся | у других — вид из космоса; у нас — спуск пешком, и гонит вниз не любопытство, а воздух, который стёк туда первым |
+| Чем отличаемся | у других — вид из космоса; у нас — спуск на пляжном поезде с колокольчиком, и гонит вниз не любопытство, а воздух, который стёк туда первым |
 | Настоящие истории | браслет пропавшего лётчика в рыбацкой сети; буровое судно, которое в 1970-м нашло под морем пустыню |
 | Места для съёмки | пляж, белый прогулочный поезд (главное), склон, соляное поле, лайнер на равнине, плоское дно |
 
@@ -31,17 +31,17 @@
 
 **День третий.** Римский корабль с амфорами. Место, где рыбак нашёл в сети серебряный браслет лётчика, который писал книжки. Бабушка читала тебе ту самую, на разные голоса.
 
-**День четвёртый.** Ты перешагиваешь через интернет. Он толщиной с садовый шланг.
+**День четвёртый.** Поезд подпрыгивает на кочке. Это был интернет. Он толщиной с садовый шланг.
 
 **День пятый.** Чем ниже, тем теплее и легче дышать. Дед начинает разговаривать.
 
 **День шестой.** Соль под ногами. Море уже исчезало — шесть миллионов лет назад — и вернулось. «Значит, возвращается», — говорит дед.
 
-**День седьмой.** На дне стоит круизный лайнер, горят огни, суп в тарелках неделю как наклонён. Еда — это не рыба, это корабли: их пятьдесят тысяч, и все теперь здесь. Капитан собирается вот-вот отплыть и дарит деду шезлонг. «У него никогда не было стула, чтобы просто смотреть».
+**День седьмой.** На дне стоит круизный лайнер, кое-где горят огни, суп в тарелках неделю как наклонён. Еда — это не рыба, это корабли: их пятьдесят тысяч, и все теперь здесь. Капитан собирается вот-вот отплыть и дарит деду шезлонг. «У него никогда не было стула, чтобы просто смотреть».
 
-**День восьмой.** Ни облачка: дождь — это море, которое слетало наверх. Но остался лёд, и его хватит на шесть Средиземных.
+**День восьмой.** Ни облачка: дождь — это в основном море, которое слетало наверх. «Надолго хватит рек?» — спрашивает дед. Но остался лёд, и его хватит на шесть Средиземных.
 
-**День девятый.** Ночью гудит. Это река: ей никто не сказал. Она пришла к морю, моря нет, и она пошла искать.
+**День девятый.** Ночью гудит. Это река: ей никто не сказал. Она пришла к морю, моря нет, и она пошла искать. На дне она его и сделает.
 
 **Дно.** Плоско, тепло, дышится. Подходят козы. «Ну и где оно?» Ты просишь прощения: всё собирался его привезти. «Я тоже», — говорит дед.
 
@@ -58,13 +58,13 @@
 ```text
 All the oceans disappeared yesterday. You're a day late.
 You've got your grandpa with you, in the front seat, with his hat on. He's eighty-one. He's kept goats on top of a mountain for his whole life, and he's never seen the sea. You've been promising to bring him since you were seven.
-So here's the beach. There are the umbrellas. There's the diving board. And after that, it just goes down.
+So here's the beach, in the south of France. There are the umbrellas. There's the diving board. And after that, it just goes down.
 What's going to run out first? Is it the water, the food, or the air? Pick one.
 Your grandpa takes a good look at where it ought to be.
 "Well," he says. "Where'd it go?"
 ```
 
-### 0:50 · The air
+### 0:52 · The air
 
 **На экране:** пар изо рта над пляжными полотенцами. Разрез Земли: синее пропадает, и прозрачная голубоватая плёнка стекает с материков во впадины, как вода в ванну. Гора деда: дом на вершине остаётся над плёнкой. По дальней дороге вниз трусят козы.
 
@@ -75,13 +75,13 @@ It's gone, that's all. Don't ask where. Everything that lived in it is gone, too
 But it's the middle of July, and you can see your breath.
 If you said the air, you were right. There's a very big hole, where the oceans used to be. And air's lazy. It'll always go to the lowest place that it can find. So the minute that the water went, the air started to run downhill, off the land, and into the hole. You heard it go. It went on all night, like a train. You thought that it was a storm.
 There's as much of it as there ever was. It's just moved downstairs. And what's left up here is thin. You're standing on a beach, and it's like standing on top of a mountain, almost three kilometers up.
-And your grandpa's house? That was a mile high to start with. Now it's like living halfway up Everest. He couldn't get up his own stairs. It's the same in Denver, and in Mexico City, and Johannesburg. There are half a billion people who live as high up as he does, and they've all got to come down.
+And your grandpa's house? That was a mile high to start with. Now it's like living halfway up Everest. He couldn't get up his own stairs. It's the same in Denver, and in Mexico City, and Johannesburg. There are half a billion people who live as high up as he does, and a lot of them have got to come down.
 So he can't go home.
 "I left the goats," he says.
 You don't have to worry about the goats. They had more sense than anybody. They started down at breakfast.
 ```
 
-### 2:38 · Down
+### 2:41 · Down
 
 **На экране:** белый прогулочный поезд на резиновых колёсах: четыре вагончика, гирлянда, медный колокольчик. Рыбаки в сапогах идут впереди с шестами, щупают дно. Поезд съезжает с лодочного спуска. Сзади, до самого города, тянется цепочка людей с сумками.
 
@@ -97,7 +97,7 @@ The driver looks out at where the sea was.
 The fishermen walk out in front, because they know where it's hard, and where you'd sink. And the train goes off the end of the boat ramp, very slowly, and it rings its bell.
 ```
 
-### 3:35 · Day 1
+### 3:38 · Day 1
 
 **На экране:** дно у берега: ряды тёмных очков, кольца, телефоны экранами вверх, детское ведёрко, вставная челюсть. Табло `−40 m`. Рука старика в кармане пальто, на секунду — край белой ракушки. Воспоминание: пожилая женщина со спины прижимает ракушку к уху и поднимает палец: тише.
 
@@ -112,35 +112,35 @@ You know what it is. It's a shell. You brought it back for your grandmother, the
 There were always the goats.
 ```
 
-### 4:46 · Day 3
+### 4:49 · Day 3
 
-**На экране:** пляж кончается, дно наклоняется — огромный склон в дымке, поезд идёт зигзагом. `−300 m`. Деревянные рёбра корабля, ряды амфор. Рыбацкая палуба, 1998: сеть, рыба, серебряная цепочка на ладони, имя затёрто. Старик снимает шляпу — и надевает обратно.
+**На экране:** ровное дно, поезд идёт между камнями; впереди, за краем, видно, как всё обрывается вниз, в дымку. `−85 m`. Деревянные рёбра корабля, ряды амфор. Рыбацкая палуба, 1998: сеть, рыба, серебряная цепочка на ладони, имя затёрто. Старик снимает шляпу — и надевает обратно.
 
 **Слышно:** тормоза, далёкое эхо камешков. Мотор самолёта — высоко, еле слышно — и обрыв. пауза 5 с
 
 ```text
-And then the beach is finished, and it tips over. All of that was only the porch. These are the steps.
-There's a ship on its side. It's Roman. It's been here for two thousand years. All its jars are still standing in rows, and some of them still have their corks in.
+And then, up ahead, you can see where it all tips over. This was only the porch. The steps are next.
+There's what's left of a ship. It's Roman. It's been here for two thousand years. All its jars are still standing in rows, and some of them still have their corks in.
 And a little farther along, off Marseille, the driver slows down, without being asked.
-In 1944, a pilot took off from Corsica, on a clear morning. He never came back, and nobody could say where he'd gone. He wrote books, too. One of them was about a boy who lived on a planet the size of a house. People looked for him for fifty-four years. And then one day, a fisherman was cleaning out his net, just about here. There was a silver bracelet in it, with a name on it.
+One morning in July 1944, a pilot took off from Corsica. He never came back, and nobody could say where he'd gone. He wrote books, too. One of them was about a boy who lived on a planet the size of a house. People looked for that pilot for fifty-four years. And then one day, a fisherman was cleaning out his net, just about here. There was a silver bracelet in it, with a name on it.
 It was his.
 Your grandmother used to read you that book. She did all of the voices.
 Your grandpa takes off his hat. Then he puts it back on again, because it's cold.
 ```
 
-### 6:08 · Day 4
+### 6:11 · Day 4
 
-**На экране:** крупно: чёрный шланг через дорогу, герой перешагивает. Камера вдоль него: он уходит за горизонт, к нему сходятся другие; карта мира, оплетённая нитками по дну. В третьем вагоне кто-то смотрит сериал, лицо синее от экрана.
+**На экране:** поезд подпрыгивает, шляпы съезжают; крупно: чёрный шланг поперёк дороги. Камера вдоль него: он уходит за горизонт, к нему сходятся другие; карта мира, оплетённая нитками по дну. В третьем вагоне кто-то смотрит сериал, лицо синее от экрана.
 
-**Слышно:** «шлёп» через шланг. Внутри шланга, если прижать ухо, — миллион голосов сразу. Голоса сериала. пауза 3 с
+**Слышно:** «бум-бум» колёс через шланг. Внутри шланга, если прижать ухо, — миллион голосов сразу. Голоса сериала. пауза 3 с
 
 ```text
-You step over the internet.
-It's about as thick as a garden hose. It comes down off the beach at Marseille, and it goes off along the bottom, all the way to Asia. Everyone thinks that it's up there, in the satellites. It never was. Nearly all of it was down here in the mud, with the crabs walking over it. If you've ever talked to anybody on the other side of an ocean, this is the way that you went.
+The train goes over a bump. That was the internet.
+It's about as thick as a garden hose. It comes down off the beach at Marseille, and it goes off along the bottom, all the way to Asia. Everyone thinks that it's up there, in the satellites. It never was. Nearly all of it that had to cross an ocean came through the mud down here, with the crabs walking over it. If you've ever talked to anybody on the other side of an ocean, this is the way that you went.
 It still works, too. There's a woman in the third car who's watching a show.
 ```
 
-### 6:53 · Day 5
+### 7:00 · Day 5
 
 **На экране:** `−1,400 m`, `AIR 84%`. Пальто, свитер, шарф ложатся на спинку сиденья один за другим. Водитель в шортах и фуражке. Небо над головой густеет обратно до привычной голубизны. Дед говорит, руками показывает размер — рыбы? козы? — водитель хохочет.
 
@@ -154,7 +154,7 @@ Your grandpa stops puffing. And he starts to talk. He talks about the goats, and
 You've known him all your life, and that's the most that he's ever said.
 ```
 
-### 8:00 · Day 6
+### 8:07 · Day 6
 
 **На экране:** ночёвка на белом: соляной купол торчит из ила, костёр отражается в нём. Палец — соль — язык. 1970: буровое судно, керн на столе, учёные со спины чешут затылки. Огромная белая котловина с высоты, речной каньон. Затем в щель у Гибралтара врывается вода.
 
@@ -163,9 +163,9 @@ You've known him all your life, and that's the most that he's ever said.
 ```text
 That night, you stop on something white. Your grandpa puts a finger on it, and he tastes it.
 It's salt. It comes up through the mud here. Under your feet, it goes down for more than a kilometer.
-In 1970, there was a ship out here, drilling holes in the bottom, to see what was in it. They got mud, like you'd expect. And then they got this. They got salt, and the kind of rock that you only find where the sun's dried up a lake. It was at the bottom of the sea, and nobody could figure out how it got there. And there was only one way that it could've happened.
-This has all been dry before.
-It was about six million years ago. The way in from the Atlantic got shut, and the sun did the rest. The whole of the Mediterranean was a hole in the ground, with salt in the bottom of it. The Nile had to dig itself a canyon, two and a half kilometers deep, just to get down there.
+In 1970, there was a ship out here, drilling holes in the bottom, to see what was in it. They got mud, like you'd expect. And then they got this. They got salt, and the kind of rock that you only find where the sun's dried up a lake. It was at the bottom of the sea, and nobody could figure out how it got there. And they could only think of one way that it could've happened.
+The sea's gone away before.
+It was about six million years ago. The way in from the Atlantic got shut, and the sun did the rest. Most of the Mediterranean was a hole in the ground, with salt in the bottom of it. The Nile had to dig itself a canyon, two and a half kilometers deep, just to get down there.
 "And then what?" says your grandpa.
 Then the Atlantic found a gap, at Gibraltar. And it all came back. It might've taken less than two years. When it was going its fastest, it was coming up ten meters a day.
 He thinks about that for a while.
@@ -173,23 +173,23 @@ He thinks about that for a while.
 It did that time.
 ```
 
-### 9:47 · Day 7
+### 9:55 · Day 7
 
-**На экране:** `−2,100 m`. Посреди голой равнины — белый круизный лайнер, чуть накренился, все огни горят; на верхней палубе музыка и полосатые шезлонги. Дальше, до горизонта, стоят контейнеровозы, как дома в незаконченном городе. Капитан в белом кителе с биноклем смотрит туда, где должна быть вода. Дед несёт к поезду полосатый шезлонг.
+**На экране:** `−2,100 m`. Посреди голой равнины — белый круизный лайнер, чуть накренился, горит несколько огней; на верхней палубе музыка и полосатые шезлонги. Дальше, поодиночке до самого горизонта, стоят пять-шесть огромных судов, как первые дома в городе, который не достроили. Капитан в белом кителе с биноклем смотрит туда, где должна быть вода. Дед несёт к поезду полосатый шезлонг.
 
 **Слышно:** оркестр на палубе играет вальс, эхом по пустой равнине. Скрип наклонённой посуды. Гудок лайнера — ему никто не отвечает. пауза 5 с
 
 ```text
 In the middle of nothing at all, there's a cruise ship.
-It's got all its lights on. It was on its way to Barcelona. Three thousand people went to bed on the sea, and when they woke up, it'd stopped rocking. It's leaning over a little. So all of the soup's been leaning for a week.
-You did say the food, didn't you? Somebody did. And everybody thinks that it'd be the fish. It isn't so much the fish. It's the ships. There were more than fifty thousand big ones, carrying things around. Nearly everything that you've ever bought came on one of those, or some part of it did. Well, they're all down here now. They're parked. You can see them from here, going off into the distance, like a town that nobody's finished. That one's full of wheat. That one's bananas.
+It's still got a few lights on. It was on its way to Barcelona. Three thousand people went to bed on the sea, and when they woke up, it'd stopped rocking. It's leaning over a little. So all of the soup's been leaning for a week.
+You did say the food, didn't you? Somebody did. And everybody thinks that it'd be the fish. It isn't so much the fish. It's the ships. There were more than fifty thousand big ones, carrying things around. Nearly everything that you've ever bought came on one of those, or some part of it did. Well, they're all down here now. They're parked. You can see five or six of them from here, standing around like a town that nobody's finished. That one's full of wheat. That one's bananas.
 So it's the same as it was with the air. Everything that you need came down here before you did.
 The captain's up on the deck, in his white uniform, with his binoculars. Breakfast's at seven, he says, the same as always. He's expecting to get going again shortly.
 And he won't hear of anybody leaving with nothing. So he gives your grandpa a deckchair.
 Your grandpa carries it to the train by himself. He's never had a chair that was only for looking at things.
 ```
 
-### 11:31 · Day 8
+### 11:40 · Day 8
 
 **На экране:** небо без единого облака, резкое, тёмно-синее; все в поезде смотрят вверх. Схема: капля поднимается, дождит, течёт — и круг разрывается там, где было море. Белый материк внизу глобуса блестит, целый. Лужа. Над ней — первое облачко величиной с овцу.
 
@@ -197,14 +197,15 @@ Your grandpa carries it to the train by himself. He's never had a chair that was
 
 ```text
 You haven't seen a cloud all week.
-Nobody had said anything about it. But rain's only the sea, isn't it? It goes up, and it comes down again somewhere else. There isn't any sea. So whatever came down last week, that was the last of it.
-How long do the rivers have? They'll go on for a while. There's snow behind them, and there's what's in the ground. But they're never going to fill this up. If they could all go on forever, and nobody took a drink, it'd take them thirty-six thousand years.
-So is that it, then?
-Not quite. There's one thing that the oceans didn't take with them, and that's the ice. There's enough of it, at the bottom of the world, to fill up the Mediterranean six times over. Some of it's going to melt. It'll run downhill, like everything else does. There'll be puddles. There'll be some big ones. And one day, somebody's going to be sitting next to one of those, and they'll look up, and there'll be a cloud.
+Nobody had said anything about it. But rain's mostly the sea, isn't it? It goes up, and it comes down again somewhere else. There isn't any sea. So whatever came down last week, that was just about the last of it.
+"How long do the rivers have?" says your grandpa. He's thinking about the goats.
+They'll go on for a while. There's snow behind them, and there's what's in the ground. But they're never going to fill the oceans up again. If they could all go on forever, and nobody took a drink, it'd take them thirty-six thousand years.
+"So that's it, then," he says.
+Not quite. There's one thing that the oceans didn't take with them, and that's the ice. There's enough of it, down at the South Pole, to fill up the Mediterranean six times over. Some of it's going to melt. It'll run downhill, like everything else does. There'll be puddles. There'll be some big ones. And one day, somebody's going to be sitting next to one of those, and they'll look up, and there'll be a cloud.
 It won't be an ocean. But you could live next to it.
 ```
 
-### 12:57 · Day 9
+### 13:11 · Day 9
 
 **На экране:** ночь, поезд стоит, лампочки погашены; люди подняли головы. Склон в лунном свете, и по нему — серебряная нитка, рвущаяся на уступах, всё ниже. Ближе: бурая река в клочьях пены, она сворачивает то влево, то вправо, как собака по следу.
 
@@ -218,7 +219,7 @@ Nobody's told the Rhône. It's been coming down to the sea for longer than there
 It's still looking.
 ```
 
-### 13:41 · The bottom
+### 13:55 · The bottom
 
 **На экране:** `−2,600 m`, `AIR 97%`. Плоскость до горизонта, тёплый туман, утро. Палатки, печка, очередь за хлебом, зубной врач с креслом под зонтиком. В четыре часа из тумана одна за другой выходят козы. Дед стоит, руки в карманах, смотрит во все стороны.
 
@@ -231,20 +232,20 @@ This is it. This is the bottom of the sea. There's a man putting up a tent. Some
 The goats show up at about four.
 "Well," says your grandpa. "So where is it?"
 He's come all this way. And you've got to tell him that this was it. This is where it was. You're sorry. You should've brought him when you were eighteen. You should've brought him last summer. There was always something. But you were always going to.
-"So was I," he says.
+"So was I," he says. And his hand goes back in his pocket.
 ```
 
-### 14:48 · The sea
+### 15:05 · The sea
 
-**На экране:** вдали, под туманом, блестящая полоса от края до края. Полосатый шезлонг, сапоги рядом, в каждом по носку. Кромка воды, с соринками и пеной, огибает камешки, колышек палатки, козу. Ракушка на земле. Вода входит в неё — и вокруг босых старых ног. Впервые видим лицо деда. Чёрный экран.
+**На экране:** сразу за последней палаткой, под туманом, блестящая полоса от края до края. Полосатый шезлонг, сапоги рядом, в каждом по носку. Кромка воды, с соринками и пеной, огибает камешки, колышек палатки, козу. Ракушка на земле. Вода входит в неё — и вокруг босых старых ног. Впервые видим лицо деда. Чёрный экран.
 
 **Слышно:** тонкое шипение, почти ничего. Ракушка: пузырёк, шорох — тот самый, с кухни. Прибой, крошечный, настоящий. пауза 12 с
 
 ```text
 Then somebody shouts.
-There's a line on the ground, a long way off. It's shining.
+There's a line on the ground, out past the tent. It's shining.
 You start to help him up, and he shakes his head. So you get out the deckchair, and he sits down in it. He takes off his boots. He takes off his socks, and he puts one in each boot. And you wait there, the two of you.
-It isn't deep. It wouldn't come up to your knee. But it goes all the way from one side to the other, and you can't see the end of it. It's the newest sea in the world. And it's coming this way, about one step every two minutes. It goes around the stones. It goes around the tent. It goes around one of the goats.
+It isn't deep. It wouldn't come up to your knee. But it goes all the way from one side to the other, and you can't see the end of it. It's the river. It's done looking. It's the newest sea in the world. And it's coming this way, about one step every two minutes. It goes around the stones. It goes around the tent. It goes around one of the goats.
 He gets out the shell. He holds it up to his ear, just for a second. Then he leans over, and he puts it down on the ground, right in front of his toes.
 It takes about five minutes.
 It goes into the shell first. And then it's all around his feet.
@@ -259,10 +260,11 @@ He looks at it for a long time.
 | Без океанов воздух стёк бы во впадины: у прежнего берега 71 % давления (как на 2,8 км), на высоте 1,6 км — как на 4,4 км, на дне Средиземного (около 2,6 км) — почти обычное | наш расчёт: `src/analiz/raschyoty_whatif.py okeany` |
 | Выше 1 500 м живут около 500 млн человек | Tremblay, Ainslie, PNAS, 2021 |
 | Тяжёлый воздух внизу теплее: до 9,8 °C на километр | физика атмосферы, сухой градиент |
-| Браслет лётчика и писателя: сентябрь 1998 года, рыбак, к югу от Марселя; самолёт опознан в 2004-м; вылет с Корсики в 1944-м | Википедия, Antoine de Saint-Exupéry; Smithsonian Magazine |
+| Браслет лётчика и писателя: сентябрь 1998 года, рыбак, к югу от Марселя; самолёт опознан в 2004-м, лежал на глубине около 85 м; вылет с Корсики утром 31 июля 1944 года | Википедия, Antoine de Saint-Exupéry; Smithsonian Magazine; Минкультуры Франции |
 | По кабелям на дне идёт около 99 % межконтинентальных данных | Википедия, Submarine communications cable |
 | Под дном Средиземного слой соли 1–2 км; буровое судно, 1970 год | Ryan, 2009; обзор Springer, 2023 |
-| Море высыхало 5,96–5,33 млн лет назад; Нил прорезал каньон до −2 500 м у Каира | Википедия, Messinian salinity crisis |
+| Море пересыхало 5,96–5,33 млн лет назад, ушло до 70 % воды, спор о подробностях идёт до сих пор; Нил прорезал каньон до −2 500 м у Каира | CNRS, Nature Communications, 2024; Википедия, Messinian salinity crisis |
+| Около 40 % дождя над сушей приходит с самой суши, остальное — с моря | van der Ent и др., 2010 |
 | Обратно залилось, возможно, меньше чем за два года, до 10 м в день | Garcia-Castellanos и др., Nature, 2009 |
 | Судов крупнее 1 000 тонн — около 62 000 на начало 2026 года; морем идёт больше 80 % мировой торговли | UNCTAD, Review of Maritime Transport, 2024 и 2026 |
 | Реки наполняли бы океан около 36 000 лет | наш расчёт |

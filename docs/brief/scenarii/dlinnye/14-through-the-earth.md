@@ -1,29 +1,29 @@
-# You Fall Through the Entire Earth. In Real Time
+# You Fall Through the Entire Earth. Look at the Clock
 
-**По-русски:** Ты падаешь сквозь всю Землю. В реальном времени
+**По-русски:** Ты падаешь сквозь всю Землю. Смотри на часы
 
-**Длинный 14** · **Длина:** 22:07 · **Слов по-английски:** 2374 · **Факты проверены:** 2026-12-23
+**Длинный 14** · **Длина:** 22:08 · **Слов по-английски:** 2415 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
 | Что | Решение |
 |---|---|
-| Запасные названия | You Fall Through the Earth. Look at the Clock · A Hole Through the Earth, in Real Time |
+| Запасные названия | A Hole Through the Whole Earth · You Fall Through the Earth for 38 Minutes |
 | Обложка | вид сверху вниз в бездонную круглую шахту, стены кольцами: бурое, зелёное, синее, стальное, белая точка в центре; маленькая фигура в жёлтой куртке и шлеме, рядом с ней монета |
 | Слова на обложке | 38 MINUTES |
 | Крючок | посмотри на часы под этим видео — ровно столько ты падаешь |
 | Вопрос до конца | остановишься в середине, вылетишь в космос или вылезешь с другой стороны |
 | Счётчик на экране | время падения (совпадает с часами проигрывателя до 19:05), глубина и скорость |
 | Спрос | падение сквозь Землю — 3,44 млн и 266 тыс. за четыре дня у близких роликов, замер 23.12.2026 |
-| Чем отличаемся | ролик длится столько же, сколько падение; перемотать — значит пролететь мимо. Стены настоящих цветов: зелёная, потом синяя |
+| Чем отличаемся | первая половина падения идёт в настоящем времени, часы проигрывателя и есть часы падения; перемотать — значит пролететь мимо. Стены настоящих цветов: зелёная, потом синяя |
 | Настоящие истории | самая глубокая скважина; пылинка в невзрачном алмазе; женщина, которая нашла ядро ядра по карточкам в коробках от овсянки |
 | Места для съёмки | один колодец с меняющимися стенами (главное, дёшево) и одно поле на две страны |
 
 ## Суть по-русски
 
-**Главы начинаются ровно в указанную секунду ролика.** Часы проигрывателя и есть часы падения.
+**Главы начинаются ровно в указанную секунду ролика.** До середины Земли часы проигрывателя и есть часы падения; вторую половину перематываем.
 
-**0:00.** Поле в Испании, дыра насквозь. Ты бросил монету, чтобы услышать, как она стукнет о дно, — все бросают, — и слишком наклонился. Что будет в середине: остановишься, вылезешь с той стороны или улетишь в космос? Выбирай.
+**0:00.** Поле в Испании, дыра насквозь. Ты хотел бросить монету, чтобы услышать, как она стукнет о дно, — все бросают, — и слишком наклонился. Вы летите вместе. Что будет в середине: остановишься, вылезешь с той стороны или улетишь в космос? Выбирай.
 
 **0:50.** Дно самой глубокой скважины. Её бурили двадцать лет.
 
@@ -31,11 +31,11 @@
 
 **4:48.** Тёмная полоса — дно утонувшего океана, ты его обогнал. Камень синеет. В такой пылинке нашли воду: может быть, её в этих стенах столько же, сколько во всех морях.
 
-**6:05.** Дальше никто ничего не видел. Откуда знаем? Земля звенит. Каждое землетрясение — стук в дверь, и мы слушаем под ней больше ста лет.
+**6:05.** Дальше всё серое. Откуда мы знаем, что здесь, если никто не был? Земля звенит. Каждое землетрясение — стук в дверь, и мы слушаем под ней больше ста лет.
 
 **9:20.** Слева — глыба с континент. Возможно, это кусок другой планеты: той, что ударила нас и сделала Луну.
 
-**12:43.** Океан из железа. Течёт медленнее улитки — и поэтому у нас есть магнит, компасы и птицы, которые находят дом. А ты уже быстрее космической станции. И всего-то споткнулся.
+**12:43.** Океан из железа. Течёт медленнее улитки — и поэтому у нас есть магнит, компасы и птицы, которые находят дом. А ты уже быстрее космической станции. И всего-то наклонился.
 
 **17:01.** Железный шар внутри шара. Его нашла Инге Леманн из Дании — в саду, по карточкам из коробок от овсянки.
 
@@ -49,14 +49,14 @@
 
 ### 0:00 · The hole
 
-**На экране:** солнечное поле в Испании, круглая чёрная дыра без ограды. Монета летит вниз. Герой в жёлтой куртке и шлеме перевешивается — и камера ныряет за ним. Стены летят вверх. Внизу экрана часы, глубина, скорость. На словах про часы — стрелка вниз, на полосу проигрывателя.
+**На экране:** солнечное поле в Испании, круглая чёрная дыра без ограды. Герой в жёлтой куртке и шлеме держит над дырой монету, перевешивается — и летит вместе с ней; камера ныряет следом. Стены летят вверх. Внизу экрана часы, глубина, скорость. На словах про часы — стрелка вниз, на полосу проигрывателя.
 
 **Слышно:** цикады — и обрыв: ветра нет, только дыхание в шлеме. Мягкое тиканье, оно не смолкнет до конца. пауза 3 с
 
 ```text
 You're falling through the Earth.
-There's a hole in a field in Spain, and it goes all the way to the other side. You'd dropped a coin in, to hear it hit the bottom. Everybody does. And you leaned over too far.
-Now look at the clock at the bottom of this video. That's how long you've been falling. It's going to take as long as it really takes.
+There's a hole in a field in Spain, and it goes all the way to the other side. You were going to drop a coin in, to hear it hit the bottom. Everybody does. And you leaned over too far.
+Now look at the clock at the bottom of this video. That's how long you've been falling. It's real time, all the way to the middle.
 So what happens in the middle? Do you stop there? Do you come out on the other side? Or do you get shot off into space? Pick one.
 ```
 
@@ -67,29 +67,29 @@ So what happens in the middle? Do you stop there? Do you come out on the other s
 **Слышно:** далёкий скрежет бура — и он уже наверху. пауза 3 с
 
 ```text
-There. You've just gone past the bottom of the deepest hole that anybody's ever dug. It's in Russia. It's twelve kilometers down, and it's about as wide as a dinner plate. They were at it for twenty years. And in the end they had to stop, because it was a hundred and eighty degrees, and the rock was flowing back in behind the drill.
+There. You've just gone past the bottom of the deepest hole that anybody's ever dug. It's in Russia. It's twelve kilometers down, and it's about as wide as a dinner plate. They were at it for twenty years. In the end, they had to stop. It was as hot as an oven with a cake in it, and the rock was flowing back in behind the drill.
 Twenty years. It took you fifty seconds.
 ```
 
 ### 1:24 · Green
 
-**На экране:** граница: бурое резко кончается, дальше зелёное, прозрачное, с искрами, как бутылочное стекло на свету. Далеко вверху — светлая точка. Монета медленно поворачивается у руки, щелчок пальцем — уплывает и возвращается. На 2:54 в стене вспыхивает алмаз. Разрез яблока: кожура.
+**На экране:** граница: бурое резко кончается, дальше зелёное, прозрачное, с искрами, как бутылочное стекло на свету. Далеко вверху — светлая точка. Луч фонаря на шлеме скользит по стене. Монета медленно поворачивается у руки, щелчок пальцем — уплывает, герой ловит её и ставит рядом. На 2:54 в стене вспыхивает алмаз. Разрез яблока: кожура.
 
 **Слышно:** тиканье, дыхание. Лёгкий звон монеты о стекло шлема. Алмаз — одна высокая нота, падающая вверх. пауза 12 с
 
 ```text
 And that was the crust. That's all of it. That's every city, and every mountain, and the bottom of every sea, and every dinosaur that anybody's ever dug up. You went by the whole thing in under a minute and a half. If the Earth was an apple, that was the skin.
 From here on, it's somewhere that nobody's ever been.
-So we'd better do the rules. There's no air in this hole, or you'd never have picked up any speed. That's why you've got a helmet on. The walls are glass, and we're keeping it nice and cool. And we've had to stop the Earth from turning, because if we hadn't, you'd be scraping down one side of the hole the whole way. What that does to everybody upstairs is another video.
+So we'd better do the rules. There's no air in this hole, or you'd never have picked up any speed. That's why you've got a helmet on. There's a light on it, because it's pitch-black down here. The walls are glass, and we're keeping it nice and cool. And we've had to stop the Earth from turning, because if we hadn't, you'd be scraping down one side of the hole the whole way. What that does to everybody upstairs is another video.
 All the rest of it's real.
 What does it feel like? The first second was horrible. You know that one. It's the step that isn't there. And then it went away. You aren't falling onto anything. You're only falling. It's what astronauts have got, all day long. People think that there's no gravity up there. There's plenty. They're falling, just like you are, and they keep on missing.
-Your coin's hanging there, right next to your hand. Give it a push. Off it goes. It isn't in any hurry.
+Your coin's hanging there, right next to your hand. Give it a push. Off it goes. It isn't in any hurry. Catch it again, though. You'll want the company.
 Now take a look at the wall.
 It's green.
 Nobody expects that. Everyone thinks that it's all red down here, and runny, because of volcanoes. It isn't runny. It's as hard as the street outside your house. It's only that most of it's a green stone called olivine. People wear it in rings. There's more of it than there is of anything else around here, and it goes on for hundreds of kilometers. If you could peel the Earth, it'd be green.
 There goes a diamond.
 This is where they come from. They've been sitting down here for a billion years, or two, or three. And once in a very long while, there's a certain kind of volcano that picks some up, and doesn't stop until it gets to the top. Nearly every diamond that anyone's ever been given came up the way that you've just gone down.
-You're doing eight thousand kilometers an hour, by the way. That's about ten times as fast as a plane. And there's no wind in your ears. It's nice and quiet. You could take a nap.
+You're doing more than nine thousand kilometers an hour, by the way. That's about ten times as fast as a plane. And there's no wind in your ears. It's nice and quiet. You could take a nap.
 ```
 
 ### 4:48 · Blue
@@ -102,7 +102,7 @@ You're doing eight thousand kilometers an hour, by the way. That's about ten tim
 The green's going. You're four hundred and ten kilometers down.
 Do you see that dark stripe? That's the floor of an ocean. There used to be one between Europe and Africa. Things as long as a bus went swimming in it. Then it sank, and it's still sinking, a few centimeters every year. You've just overtaken it.
 And now it's blue.
-It's the same stone as before. It's been squeezed so hard that it's had to pack itself up smaller, and that's the color it goes. In 2014, somebody found one speck of it, stuck inside a scruffy little diamond from Brazil. And there was water in the speck. It isn't wet. It's locked up in the stone. But if all of this is like that one speck, you've got every sea in the world in these walls all over again.
+It's the same stone as before. It's been squeezed so hard that it's had to pack itself up smaller, and that's the color it goes. In 2009, somebody found one speck of it, stuck inside a scruffy little diamond from Brazil. And there was water in the speck. It isn't wet. It's locked up in the stone. But if all of this is like that one speck, you've got every sea in the world in these walls all over again.
 ```
 
 ### 6:05 · Knocking
@@ -112,13 +112,13 @@ It's the same stone as before. It's been squeezed so hard that it's had to pack 
 **Слышно:** стук в дверь: тук-тук — эхо уходит вглубь и возвращается через десять секунд. Пение в шлеме. пауза 14 с
 
 ```text
-And that's the end of the blue. The deepest earthquakes in the world are just about here, at the bottom of it. Under this, there aren't any. It's quiet.
-There won't be a lot to look at now for the next two thousand kilometers. It's all one kind of rock. There's more of this than there is of anything else in the whole Earth, and nobody's heard of it. It didn't even get a name until 2014. They couldn't give it one before that, because they'd never had a real piece of it to look at. And when they did get one, it hadn't come up from down here. It had fallen out of the sky, onto Australia, inside a meteorite.
+And that's the end of the blue. From here on, it's gray, and it's going to stay gray for two thousand kilometers.
 So how does anybody know what's down here, if nobody's ever been?
 It's because the Earth rings.
 You know how you knock on a wall, to find out where it's hollow? It's that. Only you can't knock on the Earth. It's too big. So you have to wait for an earthquake. When there's a big one, the whole planet shakes. The shaking goes right down through all of this, and it comes up again on the other side. It speeds up in the hard parts. It bends. And there's one kind that can't get through anything that's liquid, so if it doesn't come out, you know that there's something runny in the way.
 And on the other side of the world, there's somebody sitting there with a clock.
-That's all that we've got. That's how anybody knows any of this. We've been listening at a door for more than a hundred years, and nobody's ever opened it.
+That's nearly all that we've got. That's how anybody knows most of this. We've been listening at a door for more than a hundred years, and nobody's ever opened it.
+It's quiet now. The deepest earthquakes in the world were back there, where the blue stopped. Under that, there aren't any. It's all one kind of rock. There's more of it than there is of anything else in the whole Earth, and nobody's heard of it. It didn't even get a name until 2014. They couldn't give it one before that, because they'd never had a real piece of it to look at. And when they did get one, it hadn't come up from down here. It had fallen out of the sky, onto Australia, inside a meteorite.
 You've been falling for eight minutes. It's funny, what you think about. You think about whether you locked the car. You sing a little. It's very loud in the helmet.
 You've started talking to the coin.
 ```
@@ -131,7 +131,7 @@ You've started talking to the coin.
 
 ```text
 You're doing twenty thousand kilometers an hour now. You could be in America for lunch, and lunch is in fifteen minutes. And you still don't weigh anything.
-There's something funny about that. You've got nearly two thousand kilometers of rock over your head. That's all pulling you back up. So you'd think that you'd be slowing down by now. But what's underneath you is so heavy, and you're getting so close to it, that it comes out even. It's still pulling on you every bit as hard as it did in the field.
+Here's something funny, though. You've got more than sixteen hundred kilometers of rock over your head, and none of that's pulling you down anymore. So you'd think that the pull would be letting up by now. But what's underneath you is so heavy, and you're getting so close to it, that it makes up for the rest. It's still pulling you down every bit as hard as it did back in Spain.
 Now look over to your left.
 There's something in there. You can only see one side of it. It's about as big as South America. It's hundreds of kilometers high, and it's sitting right on top of the core. Most of it's under Africa. And there's another one, just as big, on the other side of the world, under the Pacific.
 They aren't quite like the rest of the rock. When an earthquake goes through them, it slows down. They've been there for longer than anyone can figure out. And nobody knows what they are.
@@ -155,13 +155,13 @@ Shut your eyes a second.
 All right. You can look.
 That's the core. The rock just stops, and after that, it's metal. It's nearly all iron, and it's liquid. It's four thousand degrees, and it's as runny as water. It's an ocean of iron, it's more than two thousand kilometers deep, and nobody's ever going to go sailing on it.
 It's moving. Do you see it? It goes around in great big curls. It's slower than a snail.
-And that's why you've got a sky.
-When you get that much metal going around, it turns into a magnet. And the magnet reaches up through all of that rock, and out through the air, and a long way off into space. The Sun throws things at us all day long, and most of them just slide off around it. Every compass that ever pointed north was pointing because of this. So was every goose that ever found its way home. You think of all those old sailors, with nothing but a needle, in the middle of the night. They were being told the way by a river of iron, three thousand kilometers under the boat.
+And that might be part of why you've got a sky.
+When you get that much metal going around, it turns into a magnet. And the magnet reaches up through all of that rock, and out through the air, and a long way off into space. The Sun throws things at us all day long, and most of them just slide off around it. Every compass that ever pointed north was pointing because of this. And it helps the geese to find their way home. You think of all those old sailors, with nothing but a needle, in the middle of the night. They were being told the way by a river of iron, three thousand kilometers under the boat.
 And if you've ever been up north, on a cold night, and seen those green curtains hanging in the sky, that was this, too. That's what it looks like when it's working.
-Mars used to have one. It was smaller than ours, so it went cold, and it stopped. And after that, there was nothing to hold the Sun off, and it lost its air, a little bit at a time, and then its seas. You've seen the pictures. That's what it looks like when it isn't.
-It isn't all that steady, either. Every few hundred thousand years, it gets mixed up. And when it settles down again, north is south. It's done that about a hundred and eighty times since the dinosaurs were around. The last one was seven hundred and eighty thousand years ago. There were people around, sort of. Nobody complained. Nobody had a compass.
-Here's a nice one. You see your speed? You've just overtaken the Space Station. They needed a rocket for that. You tripped.
-And something's changed. You can't feel it, but it has. All the way down, you've been pulled just as hard as you were in the field. Now it's letting go. There's less and less of the Earth underneath you, and more and more of it on top. If you could stop here, and stand on a scale, you'd weigh half of what you did this morning.
+Mars used to have one. It was smaller than ours, so it cooled down faster, and it stopped. And after that, there was nothing to hold the Sun off, and it lost its air, a little bit at a time, and then its seas. You've seen the pictures. That's what it looks like when it isn't.
+Ours isn't all that steady, either. Every few hundred thousand years, it gets mixed up. And when it settles down again, north is south. It's done that about a hundred and eighty times since the dinosaurs were around. The last one was seven hundred and eighty thousand years ago. There were people around, sort of. Nobody complained. Nobody had a compass.
+Here's a nice one. You see your speed? You're going faster than the Space Station now. They needed a rocket for that. You leaned over too far.
+And something's changed. You can't feel it, but it has. All the way down, you've been pulled just as hard as you were back in Spain. Now it's letting go. There's less and less of the Earth underneath you, and more and more of it on top. If you could stop here, and stand on a scale, you'd weigh half of what you did this morning.
 You're still getting faster. You're just not getting faster as fast.
 The coin's turned itself around. It's got a king on one side. You'd never noticed.
 ```
@@ -176,7 +176,7 @@ The coin's turned itself around. It's got a king on one side. You'd never notice
 It's gone solid.
 That's a ball, inside the ball. It's as hot as the face of the Sun, and it ought to be liquid. It can't be. The whole weight of the world's leaning on it, from every side at once, and there's no room for it to melt.
 And until 1936, nobody had any idea that it was here.
-There'd been an earthquake in New Zealand, in 1929, not very far from where you're going to come out. The shaking went through the middle, along the same road as you, only the other way. And it came up in places where it had no business being. It was as if it'd bounced off something.
+There'd been an earthquake in New Zealand, in 1929, not very far from the other end of this hole. The shaking went through the middle, along the same road as you, only the other way. And it came up in places where it had no business being. It was as if it'd bounced off something.
 There was a woman in Denmark called Inge Lehmann, who wrote all the times down on little cards. She kept them in old oatmeal boxes. In the summer, she'd carry the boxes out into the garden. She'd spread the whole lot out on a table on the grass, and look at them.
 And she figured out what it had bounced off.
 It's this. She found it from her garden.
@@ -191,27 +191,31 @@ Now be quiet for a minute. We're nearly there.
 
 ```text
 Now.
-That's the middle of the Earth. Whichever way you point, it's up. There's as much of the world over your head as there is under your feet, and it's all pulling on you, and it all cancels out. This is the only place there is where nothing's got hold of you.
+That's the middle of the Earth. Whichever way you point, it's up. There's as much of the world over your head as there is under your feet, and it's all pulling on you, and it all cancels out. This is the only place in the whole Earth where nothing's got hold of you.
 And you're going through it at thirty-five thousand seven hundred kilometers an hour. So, no. You don't stop.
 From here on, you're going up. It's the same again, only backward, and it takes exactly as long. That's another nineteen minutes and five seconds. You've seen it. We'll do that part fast.
 Iron. The other lump. Blue. Green. There's a diamond.
 ```
 
-### 20:20 · The last minute (на часах падения 37:10)
+### 20:20 · The last minute
 
-**На экране:** перемотка обрывается, часы снова идут как настоящие: `37:10`. Стена бурая, видны царапины — всё медленнее. Наверху маленький круглый огонёк. Рука в перчатке раскрывается. Рядом послушно поднимается монета.
+**Часы падения в кадре:** 37:10
+
+**На экране:** перемотка обрывается, часы снова идут как настоящие: `37:10`. Стена бурая, видны царапины — всё медленнее. Наверху маленький жёлтый огонёк. Рука в перчатке раскрывается. Рядом послушно поднимается монета.
 
 **Слышно:** тиканье вернулось. Дыхание чаще. Скорость падает — музыка редеет до одной ноты. пауза 6 с
 
 ```text
 Here's the last minute. We'll do it at real speed.
-What sped you up is slowing you down again. You're doing two thousand. You're doing one. There's a little round light over your head. You aren't going to get shot off into space. You'll go up just as high as you fell from, and not a centimeter higher. It's like when you throw a ball, and there's a moment when it's finished going up, and it hasn't started to come down.
+What sped you up is slowing you down again. You're doing eighteen hundred. Now it's seventeen hundred. There's a little yellow light over your head. You won't get shot off into space. You'll go up just as high as you fell from, and not an inch higher. It's like when you throw a ball, and there's a moment when it's finished going up, and it hasn't started to come down.
 So did you say that you'd stop? You do. It just isn't in the middle.
-You get one second. That's your chance, and you only get the one. If you don't catch hold of something, you'll go all the way back, and it'll be seventy-six minutes before you're here again.
+It's on the other side, for one second. That's your only chance. If you don't catch hold of something, you'll go all the way back, and it'll be seventy-six minutes before you're here again.
 Have your hand ready.
 ```
 
-### 21:20 · One second (на часах падения 38:10)
+### 21:20 · One second
+
+**Часы падения в кадре:** 38:10
 
 **На экране:** ночь, трава у глаз, спящие овцы, незнакомые звёзды. На краю дыры мальчик с фонарём, босые ноги свешены вниз — видим его от подбородка до пяток. Рука героя тянется. Рука мальчика — тоже, и аккуратно, двумя пальцами, снимает монету с воздуха. Рядом стеклянная банка, доверху. Герой начинает опускаться. Чёрный экран.
 
@@ -236,14 +240,15 @@ He's got a jar next to him. It's nearly full.
 | Верхняя мантия в основном из зелёного оливина; ювелирный оливин — перидот | Википедия, Olivine |
 | Алмазы рождаются на глубине 150–250 км, им 1–3,5 млрд лет | Википедия, Diamond |
 | Плита дна древнего океана Тетис под поясом от Испании до Ирана, 250–600 км | Spakman, 1986 |
-| Рингвудит синий; в алмазе из Бразилии — 1,5 % воды; может быть, целый океан в породе | Pearson и др., Nature, 2014; Scientific American |
+| Рингвудит синий; в алмазе из Бразилии — 1,5 % воды; может быть, целый океан в породе; пылинку заметили в 2009-м, статья вышла в 2014-м | Pearson и др., Nature, 2014; Университет Альберты; Scientific American |
 | Глубже примерно 700 км землетрясений нет | USGS |
 | Бриджманит — самый распространённый минерал Земли; имя с 2014 года, образец из метеорита Tenham (Австралия) | Tschauner и др., Science, 2014 |
 | Две глыбы у ядра, каждая около 19 млн км² — с Южную Америку; гипотеза: остатки планеты, породившей Луну | Yuan и др., Nature, 2023; Википедия, Large low-shear-velocity provinces |
 | Жидкое ядро: текучесть как у воды, течение около полумиллиметра в секунду, создаёт магнитное поле | Википедия, Earth's outer core |
 | Перемен полюсов не меньше 183 за 83 млн лет, последняя 780 000 лет назад | Википедия, Geomagnetic reversal |
 | Быстрее космической станции (27 600 км/ч) — с 13-й минуты | расчёт; NASA |
-| Марс потерял магнитное поле, затем большую часть воздуха и воды | NASA, MAVEN |
+| Марс потерял магнитное поле, затем большую часть воздуха и воды; одного поля для защиты воздуха мало, поэтому говорим «might be part of why» | NASA, MAVEN; Gunell и др., 2018 |
+| Скорость по часам: 4:25 — 9 400 км/ч, 12:48 — быстрее станции, 37:20 — 1 800 км/ч | расчёт по модели PREM |
 | Внутреннее ядро: 1 221 км, около 5 400 °C, как поверхность Солнца | Википедия, Earth's inner core |
 | Инге Леманн, 1936: по новозеландскому землетрясению 1929 года; карточки в коробках от овсянки, стол в саду | Википедия, Inge Lehmann; APS News, 2023 |
 | Напротив середины Испании — Новая Зеландия (Алаэхос — Веллингтон) | geodatos.net |

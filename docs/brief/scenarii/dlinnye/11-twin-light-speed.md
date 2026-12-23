@@ -2,7 +2,7 @@
 
 **По-русски:** Ты улетаешь почти со скоростью света. Твоя сестра-близнец остаётся
 
-**Длинный 11** · **Длина:** 15:57 · **Слов по-английски:** 2070 · **Факты проверены:** 2026-12-23
+**Длинный 11** · **Длина:** 16:18 · **Слов по-английски:** 2113 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -23,13 +23,15 @@
 
 Ты улетаешь почти со скоростью света, сестра-близнец Энни остаётся. Вам по тридцать, она старше на шесть минут и всю жизнь напоминает об этом. До звезды и обратно — одиннадцать с половиной месяцев по твоим часам. Сколько лет будет ей? Выбери число. И ещё: у тебя в сумке её жёлтое пальто. Ты не спросила.
 
+**Туда.** Первое сообщение от Энни — низкий стон на пять минут, как у кита. Ускоряешь — и слышишь: «Ты взяла моё пальто?»
+
 **Почему так.** Часы из света: на летящем корабле луч идёт зигзагом, путь длиннее, а свет никогда не торопится. Значит, медленнее всё: сердце, волосы, остывающий чай.
+
+**Один длинный вторник.** В телескопе дома месяцами всё тот же вторник. За полгода полёта доходит один день её жизни и шесть часов.
 
 **Мистер Часы.** В 1971-м двое учёных купили часам билет на самолёт под этим именем и провезли вокруг света. Часы разошлись с домашними ровно так, как предсказывал Эйнштейн.
 
-**Туда.** Первое сообщение от Энни — низкий стон на пять минут, как у кита. Ускоряешь — и слышишь: «Ты взяла моё пальто?» За полгода полёта доходит один день её жизни и шесть часов.
-
-**Поллукс.** Звезда в созвездии Близнецов. Настоящие близнецы, которые это пробовали, — братья Келли: разница была шесть минут, стала шесть минут и пять тысячных секунды.
+**Поллукс.** Звезда в созвездии Близнецов. Настоящие близнецы, которые это пробовали, — братья Келли: разница была шесть минут, стала шесть минут и восемь тысячных секунды.
 
 **Обратно.** Теперь ты летишь навстречу её словам. Каждые два с половиной дня — «С днём рождения нас». Свадьба с Томом, который ужасно играет в карты. Дочка, у которой твоё имя. Лечь спать — значит пропустить семь недель её жизни. Ей сорок один: «Мама нездорова». Следующее совсем короткое: «Я бы надела жёлтое. Маме оно нравилось».
 
@@ -57,7 +59,22 @@ Pick a number, and keep it.
 She comes along to see you off. She cries. You cry. You don't tell her that you've got her coat in your bag. The yellow one. You didn't ask her. But it's cold up there, and you'll be back before she's noticed.
 ```
 
-### 0:58 · A clock made of light
+### 0:58 · The way out
+
+**На экране:** кабина, окно: звёзды сползают вперёд и сбиваются в одно яркое пятно, позади чернота. На столике приборчик, его стрелка медленно качается: идёт звук. Ты прикладываешь ухо. Ускоряешь ручкой — и лицо меняется. Сумка с пальто задвигается ногой под койку.
+
+**Слышно:** низкий стон, как у кита, на четыре с лишним секунды каждый слог. Потом — весёлый живой голос. пауза 3 с
+
+```text
+The first thing that goes is the view. The stars slide around to the front, all of them, as if somebody had tipped the sky. Behind you, it's black. In front of you, there's one bright patch, and half the stars in the sky are squeezed into it.
+On the sixth day, there's a message from Annie.
+It sounds like a whale. It's one long groan, so low that you feel it more than you hear it, and it goes on for nearly five minutes. You think that something must be broken.
+Nothing's broken. You're running away from her voice, almost as fast as it can follow. It only catches up a crumb at a time. So you record all of it, and then you play it back a hundred and forty-one times faster.
+"Did you take my coat?" says Annie.
+You decide not to answer that one yet.
+```
+
+### 2:06 · A clock made of light
 
 **На экране:** прозрачные часы: два зеркала, между ними скачет золотая точка света. Корабль проносится мимо окна Энни, точка рисует зигзаг; рядом мяч, который кто-то бьёт об пол в поезде. Ты чистишь зубы две минуты — в параллельном окне Энни смотрит целый фильм.
 
@@ -68,78 +85,72 @@ Let's get the silly part over with. Nobody can do this. Take just you, without t
 And why not go at a hundred percent? Because nothing that weighs anything can. All you can do is keep on adding nines. Two more, and you'd be home again in five weeks. But it wouldn't make any difference to Annie.
 But the next part's real.
 Picture a clock. It's two mirrors, with a little bit of light bouncing up and down between them. Tick. Tock. Now it's on your ship, and Annie's watching it fly past her window. For you, the light goes straight up, and straight down. For her, it goes up and down and along, all at once. It's like a ball that somebody's bouncing on a train. It makes a zigzag. And a zigzag's longer.
-You could hurry up a ball. You can't hurry light. Nobody ever has. So if the way's longer, then the tick takes longer.
+You could hurry up a ball. You can't hurry light. Nobody ever has. So if the path's longer, then the tick takes longer.
 And it isn't only the clock. If one thing on that ship runs slow, everything does. Your heart. Your hair. The tea going cold in your cup. You won't feel it, because the part of you that would notice is slow, too.
 But you spend two minutes brushing your teeth. And at home, Annie's just watched a whole movie.
 ```
 
-### 2:59 · Mr. Clock
+### 4:06 · One long Tuesday
+
+**На экране:** кабина день за днём: книга, беговая дорожка, сковородка. Телескоп: на голубом шарике стоит одно и то же утро. Календарь: зачёркнуты месяцы; рядом листок «дома» — на нём один-единственный день.
+
+**Слышно:** гул корабля, шаги по дорожке, шипит сковородка; приборчик молчит. пауза 4 с
+
+```text
+You settle in. You read. You run on the machine. You learn to cook three things. You point the telescope back at home. It was a Tuesday when you left. It goes on being Tuesday for months.
+You wait for the next message, and you count, and it's worse than you thought.
+You've been traveling for nearly six months. And in the whole of that time, everything you've heard from home adds up to one day. One day, and six hours.
+As far as you can tell, your sister's still looking for the coat.
+```
+
+### 4:52 · Mr. Clock
 
 **На экране:** 1971 год, стойка в аэропорту: двое мужчин со спины и приборный шкаф с циферблатами, на билете крупно `MR. CLOCK`. Салон: шкаф пристёгнут ремнём в кресле, стюардесса на секунду задумывается, ставить ли ему обед. Глобус, самолёт облетает его дважды. Лаборатория: двое часов рядом, цифры в самом хвосте не совпали.
 
 **Слышно:** ровный гул лайнера, салонный перезвон. Щелчок ремня. пауза 1 с
 
 ```text
-Somebody must have checked that, right? Somebody did.
-In 1971, two scientists wanted to know if a clock that goes traveling really does fall behind. They had hardly any money. So they got hold of some atomic clocks, and they went to the airport, and they bought tickets. Two for themselves. Two for the clocks.
+With all that time on your hands, you start to wonder. Has anybody ever checked this? Somebody did.
+In 1971, two scientists wanted to know if a clock that goes traveling really does come home telling a different time. They had hardly any money. So they got hold of some atomic clocks, and they went to the airport, and they bought tickets. Two for themselves. Two for the clocks.
 The clocks had to have a name for the ticket. So they were called Mr. Clock.
 Mr. Clock was buckled into his own seat. He didn't want dinner. He flew all the way around the world to the east, and then he did it again to the west. And when he got home, they put him next to a clock that had never been anywhere.
 They didn't agree.
-It wasn't a lot. It was fifty-nine billionths of a second going one way, and two hundred and seventy-three going the other. And it was just what Einstein had said it would be, before there were any airlines.
-So you've done this yourself, a little, every time you've been on a plane. You've just never been late enough to notice.
+It wasn't a lot. Going east, he'd lost fifty-nine billionths of a second. Going west, against the turn of the Earth, he'd gained two hundred and seventy-three. And it was just what Einstein had said it would be, before there were any airlines.
+So you've done this yourself, a little, every time you've been on a plane. You've just never been off by enough to notice.
 ```
 
-### 4:19 · The way out
+### 6:21 · The other twins
 
-**На экране:** кабина, окно: звёзды сползают вперёд и сбиваются в одно яркое пятно, позади чернота. На столике приборчик, его стрелка медленно качается: идёт звук. Ты прикладываешь ухо. Ускоряешь ручкой — и лицо меняется. Сумка с пальто задвигается ногой под койку. Календарь: зачёркнуты месяцы; рядом листок «дома» — на нём один-единственный день.
-
-**Слышно:** низкий стон, как у кита, на четыре с лишним секунды каждый слог. Потом — весёлый живой голос. Дальше тишина корабля. пауза 5 с
-
-```text
-The first thing that goes is the view. The stars slide around to the front, all of them, as if somebody had tipped the sky. Behind you, it's black. In front of you, there's one bright patch, and half the stars there are have been squeezed into it.
-On the sixth day, there's a message from Annie.
-It sounds like a whale. It's one long, low groan, and it goes on for nearly five minutes. You think that something must be broken.
-Nothing's broken. You're running away from her voice, almost as fast as it can follow. It only catches up a crumb at a time. So you record all of it, and then you play it back a hundred and forty-one times faster.
-"Have you got my coat?" says Annie.
-You decide not to answer that one yet.
-You settle in. You read. You run on the machine. You learn to cook three things. You point the telescope back at home. It was a Tuesday when you left. It goes on being Tuesday for nearly five months.
-You wait for the next message, and you count, and it's worse than you thought.
-You've been traveling for nearly six months. And in the whole of that time, everything you've heard from home adds up to one day. One day, and six hours.
-As far as you can tell, your sister's still looking for the coat.
-```
-
-### 6:06 · The other twins
-
-**На экране:** большая оранжевая звезда заполняет окно. Рисунок созвездия: два брата, на голове одного горит эта точка. Вставка: станция над Землёй, силуэт в иллюминаторе; на Земле такой же силуэт; между ними счётчик `6:00.000` → `6:00.005`. Корабль разворачивается, звёзды переливаются на другую сторону.
+**На экране:** большая оранжевая звезда заполняет окно. Рисунок созвездия: два брата, на голове одного горит эта точка. Вставка: станция над Землёй, силуэт в иллюминаторе; на Земле такой же силуэт; между ними счётчик `6:00.000` → `6:00.008`. Корабль разворачивается, звёзды переливаются на другую сторону.
 
 **Слышно:** гул звезды, низкий и тёплый. Щелчок тумблера «домой». пауза 2 с
 
 ```text
-The star's called Pollux. It's huge, and it's orange, and it's thirty-four light years from your front door. If you've ever looked for Gemini, it's the brightest star in it. Gemini means twins.
+The star's called Pollux. It's huge, and it's orange, and it's just under thirty-four light years from your front door. If you've ever looked for Gemini, it's the brightest star in it. Gemini means twins.
 Yes, you did pick it for that.
-There's one pair of twins who've really tried this. Their names are Mark and Scott Kelly, and they're both astronauts. In 2015, Scott went up to the space station for almost a year. Mark stayed at home. The station goes at twenty-eight thousand kilometers an hour, and that's enough to slow you down. A little.
+There's one pair of twins who've really tried this. Their names are Mark and Scott Kelly, and they're both astronauts. In 2015, Scott went up to the space station for almost a year. Mark stayed at home. The station goes twenty-eight thousand kilometers an hour, and that's enough to slow your clock down. A little.
 Scott's the younger one. Before he left, his brother was six minutes older than he was. By the time he got back, Mark said, it was six minutes and five milliseconds.
-Five thousandths of a second. In all of history, that's about as far apart as two brothers have ever gotten.
+It was really more like eight. Eight thousandths of a second. That's about as far out of step as any pair of twins has ever gotten.
 You take one last look at Pollux. And you turn the ship around.
 Now, somebody's going to say it, so let's say it first. From where you're sitting, the ship isn't moving at all. It's Annie who's flying away. So shouldn't she be the one who stays young?
 It's a good question. People argued about it for years. And the answer's in your cup.
 When the ship turns around, your tea goes up the wall. Back at home, Annie's tea doesn't do anything. One of you turned around, and one of you didn't. And it's the one who turned around who comes home young.
 ```
 
-### 7:57 · The way back
+### 8:15 · The way back
 
 **На экране:** лампа сообщений вспыхивает и больше не гаснет. Стена кабины покрывается фотографиями: свадьба, торт, младенец с твоим носом, грузовик. Счётчик `ANNIE` бежит: `31`, `32`, `34`, `35`. Ты ешь стоя, спишь сидя, душ — тридцать секунд. Чашка падает. Одна фотография: ряд чёрных зонтов со спины.
 
-**Слышно:** теперь её голос — комариный писк; ты замедляешь, и он становится живым. С каждым годом чуть ниже и глуше. После «liked it» — только вентилятор. пауза 5 с
+**Слышно:** сначала не слышно ничего, только дрожит стрелка приборчика; ты замедляешь — и из писка рождается живой голос. С каждым годом чуть ниже и глуше. После «liked it» — только вентилятор. пауза 5 с
 
 ```text
-And the light goes on. And it doesn't go off again.
+And the message light comes on. And it doesn't go off again.
 Well, of course it doesn't. For six months, you've been running away from everything she said. Now you're flying right into it. There are sixty-seven years of it between you and home. And you're going to meet all of them.
-This one sounds like a mosquito. You slow it down.
+This one's so high that only a dog could hear it. You slow it down.
 "Happy birthday to us," says Annie. "I know you've got it. I've looked everywhere." She's thirty-one.
 Two and a half days later, there's another one. "Happy birthday to us." She's thirty-two.
-Two and a half days after that, somebody's singing it with her. He's called Tom. He's awful at cards. By the end of the following week, they're married. She's kept you a piece of the cake. She says that it's in the freezer.
-You've still got crumbs on your shirt from the cake that the two of you had this morning. It feels like this morning, anyway.
+Two and a half days after that, somebody's singing it with her. His name's Tom. He's awful at cards. Three days later, they're married. She's kept you a piece of the cake. She says that it's in the freezer.
+The last cake that the two of you shared was on the day you left. For you, that was six months ago. For her, it was four years.
 She's thirty-five, and it's a girl. The poor thing's got your nose. So they've given her your name, too.
 You've been on the way home for thirteen days.
 You stop going to bed. If you sleep for eight hours, that's nearly seven weeks of her life. If you take a shower, it's a day. You eat standing up, next to the speaker.
@@ -149,7 +160,7 @@ The next one's very short.
 "I'd have worn the yellow one," says Annie. "Mom always liked it."
 ```
 
-### 10:11 · Fifteen-hour summers
+### 10:32 · Fifteen-hour summers
 
 **На экране:** телескоп: голубой шарик крутится, как монета на столе, снежная шапка сползает до Чикаго и уползает обратно, снова и снова. Кухонный стол, чайник, дождь по стеклу — ты лежишь на полу кабины и слушаешь. Рука на рычаге скорости. Рука отпускает. Из-под койки торчит жёлтый рукав.
 
@@ -168,7 +179,7 @@ You take your hand off.
 And then you work something out, and you wish you hadn't. On the day that she asked you about the coat, you could've just said yes. She'd have heard it when she was thirty-two.
 ```
 
-### 12:04 · Faster than you
+### 12:25 · Faster than you
 
 **На экране:** счётчик `ANNIE`: `50`, `60`, `67`, `80`, `86`, `91`. Стена фотографий доходит до потолка. Женщина за рулём грузовика, свадьба племянницы, танец; на каждом снимке лицо Энни прикрыто: рукой, букетом, картами. Ты сидишь на полу под стеной. Динамик молчит. Ты проверяешь антенну раз, два. Из-под койки — сумка.
 
@@ -188,7 +199,7 @@ You check the antenna. You check it again. Eight days. Eleven. By now you can do
 You pull your bag out from under the bed. You take out the coat. And you put it on.
 ```
 
-### 13:37 · Home
+### 13:58 · Home
 
 **На экране:** посадочное поле, трава по колено, всё чуть-чуть не то: формы машин, фонари. У ворот одна женщина за шестьдесят, волосы мокрые. Два профиля напротив — один и тот же нос. Машина, заднее сиденье: прозрачный пакет, в нём серый кусок торта с сахарной розочкой. Взгляд племянницы на жёлтый рукав. Ключ в замке.
 
@@ -207,7 +218,7 @@ She doesn't say anything. She starts the car.
 There's a freezer bag on the back seat. There's something in it that used to be cake.
 ```
 
-### 14:58 · Annie
+### 15:20 · Annie
 
 **На экране:** маленький дом, комната, кресло у окна спинкой к двери, свет в седых волосах. Два счётчика: `YOU 30`, `ANNIE 97`. Профиль старой женщины — впервые видим лицо. Глаза открываются. Долгий взгляд. Рука, тонкая, как бумага, тянется к щеке — и берётся за жёлтый воротник, трёт его между пальцами. Обрыв на полуулыбке.
 
@@ -220,7 +231,7 @@ She's ninety-seven and a half. You're thirty. You were born six minutes apart.
 You think that she's asleep. Then she opens her eyes.
 She looks at your face for a long time. It used to be hers.
 She puts out her hand. There's hardly anything of it. You think that she's going to touch your cheek.
-And she takes hold of your collar. She rubs it, slowly, between her finger and her thumb.
+And she takes hold of the yellow collar. She rubs it, slowly, between her finger and her thumb.
 "You could've asked," says Annie.
 ```
 
@@ -232,11 +243,12 @@ And she takes hold of your collar. She rubs it, slowly, between her finger and h
 | Поллукс, 33,8 светового года: туда и обратно 67,6 года дома и 349 дней на борту; Энни 97,6 | наш расчёт; Википедия, Pollux (star) |
 | Энергия на одного человека 70 кг — около 4,4·10²⁰ Дж, примерно восемь месяцев мирового потребления | расчёт; Energy Institute, 2024: около 620 ЭДж в год |
 | Пылинка в одну миллионную грамма — около 1,5 тонны взрывчатки | расчёт |
-| 1971 год: четыре атомных часа, билеты на «Mr. Clock», −59 и +273 миллиардных секунды | Hafele, Keating, Science, 1972; Википедия, Hafele–Keating experiment |
+| 1971 год: четыре атомных часа, билеты на «Mr. Clock»; на восток часы отстали на 59 миллиардных секунды, на запад ушли вперёд на 273 | Hafele, Keating, Science, 1972; Военно-морская обсерватория США; Википедия, Hafele–Keating experiment |
 | Звёзды собираются впереди, половина неба — в круге шириной около 1,6° | расчёт: аберрация света |
+| Женский голос около 200 Гц: туда он ниже слышимого, почти один гул; обратно, ускоренный в 141 раз, — 28 кГц, это слышат собаки, а люди нет | расчёт; LSU, Hearing range |
 | Туда сообщения растянуты в 141 раз: фраза в две секунды идёт почти пять минут, за полгода доходит 1 день 6 часов | расчёт: релятивистский эффект Доплера |
 | Обратно — сжаты в 141 раз: год её жизни за 2,6 дня, восемь часов сна — почти семь недель | расчёт |
-| Братья Келли: разница 6 минут стала «6 минут и 5 миллисекунд» | слова Марка Келли, Space.com, 2016 |
+| Братья Келли: Марк сказал «6 минут и 5 миллисекунд», по расчёту за 340 дней набегает около 8,4 | слова Марка Келли, Space.com, 2016; наш расчёт |
 | Весть о развороте обгоняет корабль на 1,2 дня | расчёт |
 | Вопрос про пальто задан через час после отлёта: догоняет корабль на шестой день, ответ «да» Энни услышала бы в 32 | расчёт |
 | Обратно Земля в телескопе делает оборот за 10 минут, лето длится 15–16 часов, чемпионат мира — раз в 10 дней; туда одни сутки тянутся 141 день | расчёт: эффект Доплера, ×141 |

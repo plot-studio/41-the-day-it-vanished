@@ -2,7 +2,7 @@
 
 **По-русски:** Ты не можешь умереть. От первого года до 110-триллионного
 
-**Длинный 13** · **Длина:** 16:13 · **Слов по-английски:** 2053 · **Факты проверены:** 2026-12-23
+**Длинный 13** · **Длина:** 16:23 · **Слов по-английски:** 2078 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -73,7 +73,7 @@ And you promise.
 **Слышно:** щелчки фотоаппарата. Птицы смолкают разом. Чей-то вдох на всё поле. Потом — страница. пауза 5 с
 
 ```text
-It's a lot of fun at first. You get stopped for buying wine, and you're seventy-four. You have to move every fifteen years, because the neighbors start to look at you.
+It's a lot of fun at first. You get carded for a bottle of wine, and you're eighty-three. You have to move every fifteen years, because the neighbors start to look at you.
 And one summer, you and Nora go to see an eclipse.
 You stand in a field with a thousand other people. It gets cold. The birds stop. And then it's dark, in the middle of the day, and there's a hole in the sky with white fire all the way around it. Nora gets hold of your hand. She holds on to it so hard that it leaves marks.
 "It only fits by luck, you know," she says to you afterward. "The Moon's four hundred times smaller than the Sun, and it's four hundred times nearer. And it's moving away from us. One day, it isn't going to fit."
@@ -83,7 +83,7 @@ Nora got to eighty-nine. She wouldn't want me to go on about that part, so I won
 You buy a notebook. On the front of it, you write "Things to Tell Nora."
 ```
 
-### 2:30 · Year 90
+### 2:31 · Year 90
 
 **На экране:** музейная витрина: стеклянная воронка, под ней натянутая чёрная капля. Складной стул. Термос, бутерброды. Времена года в окне за спиной сменяются шесть раз. Чужая рука трогает за плечо; герой смотрит на запястье; за его спиной капля уже лежит в стакане.
 
@@ -96,18 +96,18 @@ There's a glass funnel there, in a case, with some black tar in it. A professor 
 You've got what he didn't have. You bring a chair, and some sandwiches, and you sit down in front of it.
 You sit there for six years.
 Then somebody comes up behind you, and asks if you've got the time. And you look at your watch.
-And when you look up, it's in the glass.
+And when you look up, the drop's already fallen.
 You laugh so much that they have to ask you to leave. It's the best thing that you've ever put in the notebook.
 ```
 
-### 4:07 · Year 300
+### 4:08 · Year 300
 
 **На экране:** голова как дом: комнаты, герой открывает дверь за дверью; за каждой не то, что искал. В одной играет реклама зубной пасты. Ресторан, все оборачиваются на смех — смеётся женщина спиной к нам, звука нет.
 
 **Слышно:** щелчок пульта, обрывки телепередач. Потом сцена в ресторане — совсем беззвучная. пауза 5 с
 
 ```text
-Somebody once tried to figure out how much there's room for in a head. It came to about three hundred years of television. That's if you leave it on all day, and all night. And after that? Nobody knows. Nobody's ever got there.
+Somebody once tried to figure out how much fits inside a head. It came to about three hundred years of television. That's if you leave it on all day, and all night. And after that? Nobody knows. Nobody's ever gotten there.
 You get there.
 It isn't like a closet that's full. Nothing falls out. It's just that you go to get something, and there's something else in its place. You go to get the street that you grew up on, and you get a song about toothpaste.
 You try to make some room. You throw out all of the algebra. You throw out most of the 1990s.
@@ -127,8 +127,8 @@ There are forty notebooks by now. You keep on having to copy them out, because p
 One day, you're in a library, and there's a boy at the next table, and you show him a page. You're pretty proud of it. It's the one about the funnel.
 He turns it upside down. He says that it's beautiful. He asks you what language it is.
 It's English.
-You ask him what he thinks that he's speaking, and he says that it's English.
-Well, that's what a thousand years does. Go back a thousand years from the day you started, and there's a poem about a man who fights a monster. It's the most famous thing that they ever wrote. You can't read one line of it. That was English, too.
+You ask him what he thinks he's speaking, and he says that it's English.
+Well, that's what a thousand years does. Go back a thousand years from the day you started, and there's a poem about a man who fights a monster. It's the most famous thing that they ever wrote. You can hardly read a word of it. That was English, too.
 So now there's only one person left who can read the list. It's a good thing that you're not going anywhere.
 ```
 
@@ -142,27 +142,27 @@ So now there's only one person left who can read the list. It's a good thing tha
 There's a clock inside a mountain in Texas. They were still building it when you were young. It was made to go for ten thousand years. Nobody had ever tried to make a thing like that before, and as far as you know, nobody ever did again.
 It's got ten bells. It plays them once a day, at noon, and every day it's in a different order. For ten thousand years, it's never once played you the same thing twice.
 Somebody has to come and wind it. There used to be a line of people, all the way down the stairs. Now there's you.
-And you're there for the last one. You put your hand on the rail. It goes through them slowly, one at a time, as if it were looking for its keys.
-And then it doesn't know any more.
+And you're there for the last tune. You put your hand on the rail. It goes through the bells slowly, one at a time, as if it were looking for its keys.
+And then it's out of tunes.
 You don't write that one down. The notebooks are gone. You couldn't say when. So you say the whole list out loud now, every night, in the dark, so as not to lose it. It used to take you until morning. Now it takes about an hour.
 ```
 
 ### 7:58 · Year 50,000
 
-**На экране:** ровная река там, где был водопад. Ночное небо: семь звёзд ковша сползают со своих мест, ковш выворачивается. Луна крупно: отпечаток ботинка, медленная пыль, его больше нет. Воспоминание: поле, рукав в горошек, рука — выше рукава пустой свет.
+**На экране:** ровная река там, где был водопад. Ночное небо: семь звёзд ковша сползают со своих мест, ковш выворачивается. Луна крупно: отпечаток ботинка, редкие удары пылинок, края осыпаются — и его больше нет. Воспоминание: поле, рукав в горошек, рука — выше рукава пустой свет.
 
 **Слышно:** вместо грохота водопада — журчание. Потом ветер. Голос героя, бормотание, осекается. пауза 6 с
 
 ```text
-You go to take a look at Niagara Falls. It isn't there. It's been eating its own edge the whole time, about thirty centimeters a year, and it's eaten its way right back to the lake. It's only a river now.
-So you look at the Big Dipper. You can always count on that. But the stars have all gone on walking, each one its own way, and now it's facing the wrong way.
-What about the footprints on the Moon? Everybody always said that they'd last for millions of years. There's no wind up there. But there's dust. It comes down out of space, like very slow snow. They went before the waterfall did.
+You go to take a look at Niagara Falls. It isn't there. It's been eating its own edge the whole time, a foot or two a year, and it's eaten its way right back to the lake. It's only a river now.
+So you look at the Big Dipper. You can always count on that. But the stars have all gone on walking, five of them one way and two of them the other, and now it's facing backward.
+What about the footprints on the Moon? Everybody always said that they'd last for millions of years. There's no wind up there. But there's dust. It comes in from space, faster than a bullet, and it stirs everything up. The footprints were gone before the waterfall was.
 You lie down on your back in the grass, and you say your list. You get as far as the eclipse. "She held on to my hand," you say, "so hard that it left marks."
 And you stop there. You were just going to look at her face.
 There's a hand. There's a sleeve. And where the face goes, there isn't anything.
 ```
 
-### 9:21 · Year 1,000,000
+### 9:26 · Year 1,000,000
 
 **На экране:** пустой город, целый, чистый, трава по пояс; ни одного силуэта. Холм над ним, герой на складном стуле. Счётчик замирает. Камера медленно разворачивается прямо на зрителя.
 
@@ -178,21 +178,21 @@ So hang on to it, would you?
 One of you should.
 ```
 
-### 10:30 · Year 50 million
+### 10:34 · Year 50 million
 
 **На экране:** горный хребет со снегом, на склоне — полоска белого песка и ракушки. Обрыв: в светлом камне тёмная линия с палец толщиной, на неё ложится ладонь. Наверху силуэт зверя, которого ещё не было: длинная шея, большие уши. Наклоняет голову.
 
 **Слышно:** ветер в горах, камешки. Незнакомый зверь: вопросительное «м-м?» пауза 5 с
 
 ```text
-Africa's been coming north this whole time, about as fast as your nails grow. And now it's here. The Mediterranean's shut. There used to be a sea, with umbrellas all along the edge of it. Now there's a row of mountains, with snow on top. There's still a little beach, halfway up.
+Africa's been coming north this whole time, a lot slower than your nails grow. And now it's here. The Mediterranean's shut. There used to be a sea, with umbrellas all along the edge of it. Now there's a row of mountains, with snow on top. There's still a little beach, halfway up.
 And you find us.
 You find us in a cliff. There's a thin, dark line going through the rock, about as thick as your finger. That's everything. That's every city, and every road, and every book that anybody ever wrote, and all the funnels. You put your hand flat on it, and it's cold.
 Something's looking at you from the top of the cliff. It's got very big ears. You don't know what it is. It doesn't have a name, because there's nobody around to give it one.
 It doesn't know what you are, either. You sit there together for a while.
 ```
 
-### 11:42 · Year 600 million
+### 11:46 · Year 600 million
 
 **На экране:** та же земля, другой берег, ни травинки знакомой. Луна заметно меньше. Она находит на Солнце — подходит идеально, белый огонь вспыхивает по самому краю. Рука в жёлтом рукаве; кто-то держит её мёртвой хваткой. Камера отъезжает: это вторая рука самого героя.
 
@@ -200,13 +200,13 @@ It doesn't know what you are, either. You sit there together for a while.
 
 ```text
 Somebody told you once that it only fits by luck.
-The Moon's been going away the whole time, about four centimeters a year. And today's the last day that it's going to fit.
+The Moon's been going away the whole time, about an inch and a half a year. And today's the last day that it's going to fit.
 You've found yourself a good rock to sit on. It gets cold. Everything goes quiet. And then it's dark, in the middle of the day, and there's a ring of white fire around a hole in the sky. It's the last one that there's ever going to be. It lasts about as long as a breath.
 Your left hand hurts.
 You look down. You're holding on to it with your right one, so hard that it's going to leave marks.
 ```
 
-### 12:41 · Year 1 billion
+### 12:46 · Year 1 billion
 
 **На экране:** дно огромной сухой чаши, белая соль до горизонта. Последняя лужа размером с комнату, герой сидит рядом на складном стуле. Солнце злое, белое. В луже отражается и рябит его силуэт. Лужа меньше, меньше.
 
@@ -217,37 +217,37 @@ The Sun's gotten brighter. It's only by about ten percent. But that's enough for
 It doesn't boil. It just goes, a little more every year. And in the end, there's a pond. You sit next to it, because somebody ought to. You've known it since it was the Pacific.
 You say your list. It's gotten very short.
 There was a funnel, and you missed it.
-There were ten bells, and you were there for the last one.
+There were ten bells, and you were there for the last tune.
 There was a line in a cliff.
 It went dark in the middle of the day, and somebody held on to your hand.
 And you promised.
 ```
 
-### 13:33 · Year 7.6 billion
+### 13:38 · Year 7.6 billion
 
 **На экране:** пол-неба — красное Солнце, гора плавится, как свеча. Ступня отпускает камень. Вместо Земли — ничего; вокруг расходится светящийся пух, в середине белая точка. Герой висит на складном стуле. Циферблат-сутки: стрелка едва сдвинулась, `6 SECONDS`.
 
 **Слышно:** гул, ниже которого не бывает. Обрыв. Космос: только собственный пульс. пауза 6 с
 
 ```text
-It must hurt, you're thinking. Let's say that it doesn't. Whatever's the matter with you, let's say that it's good for this, too.
-The Sun's gotten old. It's swollen, and it's red, and it takes up half the sky. It's had Mercury. It's had Venus. And now it's here.
+This next part's going to hurt, you're thinking. Let's say that it doesn't. Whatever's the matter with you, let's say that it's good for this, too.
+The Sun's gotten old. It's swollen, and it's red, and it takes up half the sky. It's eaten Mercury. It's eaten Venus. And now it's here.
 What do you do when the ground goes? You let go of it.
 And when you open your eyes, there isn't any Earth. The Sun blows away, like a dandelion. What's left of it is a small white star, about the size that the Earth was, and it's going out.
 And that was the quick part. If you put the whole of this story into one day, from midnight to midnight, the Sun was gone in the first six seconds.
 All the rest of the day's like this.
 ```
 
-### 14:39 · Year 110 trillion
+### 14:46 · Year 110 trillion
 
-**На экране:** чёрное поле, редкие красные огоньки гаснут по одному — монтажная рифма: окна в ночном городе. Последний огонёк отражается в глазу. Гаснет. Полная темнота. Из неё — на миг — рукав в горошек, рука, рыжая чёлка, лицо, впервые целиком, смеётся. Чёрный экран.
+**На экране:** чёрное поле, редкие красные огоньки гаснут по одному — монтажная рифма: окна в ночном городе. Последний огонёк, уже побелевший, отражается в глазу. Гаснет. Полная темнота. Из неё — на миг — рукав в горошек, рука, рыжая чёлка, лицо, впервые целиком, смеётся. Чёрный экран.
 
 **Слышно:** гаснущие огоньки — далёкие щелчки выключателей. После последнего — четыре секунды полной тишины. На имени — тот самый смех из ресторана, впервые со звуком. пауза 9 с
 
 ```text
 The big stars go first. They always do. The little red ones are careful, and they make it last. But they go, too, one here, and one there. It's like walking home late at night, when people are turning out their lights.
 And then there's one.
-It's small, and it's red. You can look straight at it.
+It's small. It used to be red, but it's gone white with age. You can look straight at it.
 So what did you pick, at the beginning? What did you say that you'd see last?
 It's this. It isn't doing anything special.
 And then it isn't there.
@@ -267,15 +267,15 @@ And there it is. It was there the whole time, right at the bottom, under everyth
 | «Триста лет телевизора» — оценка объёма памяти | Reber, Scientific American, 2010 |
 | Английский тысячелетней давности без подготовки не прочесть: «Беовульф» | Википедия, Old English |
 | Часы на 10 000 лет в горе в Техасе: 10 колоколов, больше 3,5 млн мелодий без повторов, заводят посетители | Long Now Foundation |
-| Ниагара отступает на 30 см в год и исчезнет через 50 000 лет | Википедия, Niagara Falls |
-| Ковш Большой Медведицы за 50 000 лет распадётся и сложится заново, ручкой в другую сторону | Википедия, Big Dipper |
-| Следы на Луне сотрёт пыль за десятки тысяч лет, а не за миллионы | NASA, наблюдения LRO, 2016 |
+| Ниагара отступает: сейчас около 30 см в год, раньше больше метра; до озера 32 км, водопада не станет примерно через 50 000 лет | Википедия, Niagara Falls |
+| Ковш Большой Медведицы за 50 000 лет распадётся и сложится заново, ручкой в другую сторону: пять звёзд идут вместе, две крайние — им навстречу | Википедия, Big Dipper; Astronomy, Ursa Major Moving Group |
+| Следы на Луне сотрут удары метеоритной пыли за десятки тысяч лет, а не за миллионы | NASA, наблюдения LRO, 2016 |
 | Вид млекопитающих живёт в среднем около миллиона лет | Lawton, May, 1995; Википедия, Background extinction rate |
-| Через 50 млн лет Африка закроет Средиземное море, вырастут горы | Scotese; Википедия, Timeline of the far future |
+| Африка подходит к Европе примерно на 5 мм в год; через 50 млн лет Средиземное море закроется, вырастут горы | Billi и др., 2023; Scotese; Википедия, Timeline of the far future |
 | От городов останется тонкий слой в породе | Zalasiewicz, The Earth After Us, 2008 |
 | Через миллиард лет Солнце ярче примерно на 10 %, океанов нет | Википедия, Future of Earth |
 | 7,59 млрд лет: Солнце-гигант захватывает Землю | Schröder, Smith, 2008; Википедия, Sun |
-| Последние звёзды — через 110–120 трлн лет | Adams, Laughlin, 1997; Википедия, Timeline of the far future |
+| Последние звёзды — через 110–120 трлн лет; самые маленькие красные звёзды к концу белеют | Adams, Laughlin, 1997; Laughlin, Bodenheimer, Adams, 1997; Википедия, Timeline of the far future |
 | «Шесть секунд из суток»: 7,59 млрд от 110 трлн лет | расчёт |
 
 ## Осторожно

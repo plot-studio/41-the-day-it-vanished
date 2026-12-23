@@ -2,7 +2,7 @@
 
 **По-русски:** Каждую ночь исчезает половина людей. Сколько ночей до того, как ты останешься один?
 
-**Длинный 18** · **Длина:** 16:50 · **Слов по-английски:** 2129 · **Факты проверены:** 2026-12-23
+**Длинный 18** · **Длина:** 16:46 · **Слов по-английски:** 2119 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -58,7 +58,7 @@ At midnight, four billion people disappeared. You were on the air.
 Nobody was hurt. The planes landed. The stoves were off. Half of everybody just wasn't there anymore.
 And tomorrow at midnight, it's going to be half of whoever's left. And the night after that, half again.
 So how many nights is that, until there's only you? Write it down. A hundred? A year? You can see eight billion people on that counter. Don't touch your calculator.
-You do the late show, on a small radio station that you can only get if you're driving through. It's midnight until four. Truckers, nurses, and people who can't sleep. That's who you've got.
+You do the late show, on a small radio station that you can only get if you're driving through. It's eleven until four. Truckers, nurses, and people who can't sleep. That's who you've got.
 You look up. Half the lights on your phone board have gone out. The other half are all blinking at once.
 You look at Marcy, behind the glass. She does your calls. She's got her hand over her mouth. She points at you. You're on.
 "Well," you say. "Who wants to go first?"
@@ -126,21 +126,22 @@ You go around the glass, and you get her headphones. You'll have to do your own 
 ```text
 Night ten. Eight million. That's about as many of us as there were at the end of the Ice Age.
 There's food for a hundred years. Dams will run for weeks with nobody watching them. Everybody's got a house, and a spare house, and a boat. So what's the problem?
-The problem's that your toaster breaks.
-In 2009, a student in London decided to make a toaster. He bought the cheapest one he could find, and he took it to pieces. There were around four hundred of them. And he thought, all right, how hard can it be?
-So he started from the beginning. He went down to an old mine, and he came home with a load of rocks. He tried to get the iron out of it in his mother's backyard. He went and got the copper. He melted down old plastic. It took him nine months, and it cost him about three hundred times as much as the one from the store.
+"My toaster broke," says a caller.
+You laugh. He doesn't.
+So you look it up for him. In 2009, a student in London decided to make a toaster himself. He took a cheap one to pieces first, to see how hard it could be. There were around four hundred pieces.
+So he went down to an old mine, and he came home with a load of rocks. He tried to melt the iron out of them in his mother's backyard. It took him nine months, and it cost him about three hundred times as much as the one from the store.
 It's in a museum now. It looks like something that's been left on the dashboard of a car. When he plugged it in, there were sparks, and it got very hot. It lasted for about five seconds.
-There isn't one person alive who knows how to make a toaster. There never was. There were just an awful lot of people who each knew one little bit of it. And you're losing half of them a night.
+There isn't one person alive who knows how to make a toaster. There never was. There were just an awful lot of people who each knew one little piece of it. And you're losing half of them a night.
 ```
 
-### 6:39 · Night twelve
+### 6:33 · Night twelve
 
-**На экране:** пульт почти тёмный, на стене скрученные провода — самодельная рация подключена к кнопке `LINE 1`. Карта мира, приглушённые огоньки. Долина с деревней: чиновник с тетрадью идёт от дома к дому, у каждой двери ставит палочку; вода поднимается, люди ушли на гору. Рядом та же долина на экране компьютера: из десяти домов на карте светятся четыре.
+**На экране:** пульт почти тёмный, на стене скрученные провода — самодельная рация подключена к пульту, к каждой кнопке свой провод. Карта мира, приглушённые огоньки. Долина с деревней: чиновник с тетрадью идёт от дома к дому, у каждой двери ставит палочку; вода поднимается, люди ушли на гору. Рядом та же долина на экране компьютера: из десяти домов на карте светятся четыре.
 
 **Слышно:** телефонный гудок обрывается посреди гудка, вместо него шипение эфира. Карандаш по бумаге: палочка, палочка, палочка. пауза 2 с
 
 ```text
-Night twelve. Two million. The phones went last night. Dale came by in his truck, and he hooked up an old two-way radio to your board, and now it all comes in on line one. He stayed for a sandwich. You've known him for six years. You'd never seen his face.
+Night twelve. Two million. The phones went last night. Dale came by in his truck, and he hooked up an old two-way radio to your board, with one channel for every light. He stayed for a sandwich. You've known him for six years. You'd never seen his face.
 There's a new voice on tonight, and he's angry.
 "You read out that number every night," he says. "How do you know?"
 That's a good question. You look it up. You've got time.
@@ -151,7 +152,7 @@ It's the ones at the end of the road. It's the places where the lights don't sho
 "Huh," says the angry man. And then he says, "Good."
 ```
 
-### 8:23 · Night fourteen
+### 8:16 · Night fourteen
 
 **На экране:** ночное шоссе, одинокая машина едет навстречу другой — на карте два огонька медленно сходятся через полстраны. Придорожное кафе с горящей вывеской, музыкальный автомат. За окном кафе два силуэта за одним столиком, руки на столе. В студии на стене — бумажки с адресами, их всё больше.
 
@@ -171,7 +172,7 @@ You can hear the jukebox. It gets all the way to the end of the song.
 That was one chance in four. Your whole audience is yelling. You put on something loud, and you don't think about tomorrow.
 ```
 
-### 9:59 · Night sixteen
+### 9:52 · Night sixteen
 
 **На экране:** огромный стадион днём, пустое поле; трибуны заполнены точками света вместо людей — и всё равно остаются места. Титр: `EVERYONE`. Облёт — вокруг стадиона тёмная планета. Твоя рука ведёт список на бумаге: города, позывные.
 
@@ -182,11 +183,11 @@ Night sixteen. A hundred and twenty-six thousand.
 There's a stadium in India that everyone on Earth would fit into. You'd still get a seat on the aisle.
 You've stopped saying what year it is. There isn't one. We don't know when there were this few of us.
 Dale didn't call. You left the line open for a minute, in case he was driving.
-You play a lot of music now. And here's something odd. The signal goes farther than it used to. There's nobody else on. There are no other stations, and no motors, and no machines. It used to be like whispering at a party, and everyone's gone home. You've got a caller in Chile. You've got one in Iceland, and one on a ship.
+You play a lot of music now. And here's something odd. The signal goes farther than it used to. There's nobody else on. There are no other stations, and no motors, and no machines. It used to be like whispering at a party, and everyone's gone home. You've got a caller in Chile. You've got one on a ship, and one in Iceland, where your midnight comes at breakfast time.
 You were never this popular.
 ```
 
-### 11:00 · Night twenty-three
+### 10:56 · Night twenty-three
 
 **На экране:** счётчик `989`. Саванна 930 тысяч лет назад: сухая земля, маленькая группа фигур против заката, ещё одна далеко. От этой точки вверх по экрану расходятся линии — становятся толпами, городами, твоей студией. Линии гаснут, остаётся одна группа.
 
@@ -203,7 +204,7 @@ You count it down. Three. Two. One.
 It doesn't stop.
 ```
 
-### 12:08 · Night twenty-six
+### 12:04 · Night twenty-six
 
 **На экране:** монета подбрасывается и падает орлом, снова, снова — ряд одинаковых монет уходит за край стола. На карте сто с небольшим огоньков, возле каждого короткая причина: `garlic`, `slept in the car`, `prayed`, `never prayed`, `socks`. Ты смотришь на свои наушники, на кресло.
 
@@ -220,7 +221,7 @@ You didn't do anything. You were just there.
 You don't say it on the air. You ask the woman what color the socks are.
 ```
 
-### 13:29 · Night twenty-eight
+### 13:25 · Night twenty-eight
 
 **На экране:** карта: тридцать огоньков, у каждого имя. Пульт: кнопка `LINE 1` тёмная. Подводный мир: в синей толще вертикально висят спящие кашалоты; звук уходит от одного кита кругами через весь океан, и на другом его краю кит поворачивается. Поверхность пуста: ни одного следа от винта.
 
@@ -231,14 +232,14 @@ Night twenty-eight. There are thirty of you.
 You know everyone. There's a girl in Norway who does the weather for a country with nobody in it. There are two old men in Ghana who've been arguing about chess since Tuesday. There's Anders, who looks after a lighthouse, and doesn't say much.
 Line one doesn't blink.
 You wait until ten after. You wait until half past. He never told you his name.
-So you do it for him. You find one in a book.
+So tonight, you do the whale. You find one in a book.
 "Here's your whale," you say. "They sing, and it carries. It used to go right across an ocean. Then we came along with engines, and for a hundred years, they've hardly been able to hear each other. Well, there aren't any ships now. It's the first time in a century that it's been this quiet. So tonight, there's one off Ireland, and he can hear one off Bermuda."
 Nobody says anything.
 "He'd have liked that," says Anders.
 Fifteen. Eight. Four.
 ```
 
-### 14:50 · Night thirty-three
+### 14:46 · Night thirty-three
 
 **На экране:** студия, одна лампа, та же, что в начале. На листке столбик чисел, последнее — `2`. Окно: ни одного огня, зато над чёрным городом Млечный Путь до самых крыш. Часы: `11:59:57`. Рука у выключателя микрофона. Табличка `ON AIR`. На пульте в темноте начинает мигать красная кнопка `LINE 1`. Палец нажимает. Обрыв.
 

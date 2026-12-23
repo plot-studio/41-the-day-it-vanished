@@ -2,7 +2,7 @@
 
 **По-русски:** 13 дверей в прошлое. Каждая уводит в десять раз дальше
 
-**Длинный 16** · **Длина:** 17:12 · **Слов по-английски:** 2224 · **Факты проверены:** 2026-12-23
+**Длинный 16** · **Длина:** 17:17 · **Слов по-английски:** 2234 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -43,7 +43,7 @@
 
 **Дверь 14** нарисована на стене: Вселенной всего пять триллионов дней.
 
-**Конец.** Серый камень у входа, на который ты ещё в начале накапал. На табличке: следы дождя, 2,7 миллиарда лет. Они настоящие. А посередине — ровный сухой круг. «Всё ещё льёт?» — спрашивает сторож. «Кончился, — говоришь ты. — Давненько».
+**Конец.** Серый камень у входа, на который ты ещё в начале накапал. На табличке: следы дождя, 2,7 миллиарда лет. Они настоящие. А посередине — ровный сухой круг и два следа от ботинок. «Всё ещё льёт?» — спрашивает сторож. «Кончился, — говоришь ты. — Давненько».
 
 ## Сценарий
 
@@ -59,11 +59,11 @@ It's a small museum. The guard's asleep behind his newspaper. And at the back, t
 Behind the first one, it's yesterday. Behind the second, it's ten days ago. Then a hundred. Then a thousand. Every door goes back ten times further than the last.
 So how far can you go, and still come home? Behind one of these doors, there's nothing you can breathe. Pick a number, and don't change it.
 There's a sign on the wall. Please don't touch anything. Please don't leave anything behind.
-That's fair enough. All you've got on you is half a cheese sandwich, and an umbrella that's been dripping on the exhibits.
+Fair enough. You've got half a cheese sandwich, and an umbrella that's been dripping on a gray stone by the entrance.
 You open the first door.
 ```
 
-### 0:59 · Yesterday
+### 0:58 · Yesterday
 
 **На экране:** через дверной проём — та же улица, тот же дождь. На остановке человек в твоём пальто, со спины, без зонта, насквозь мокрый. Дверь закрывается, открывается следующая: осень, жара, вентилятор в окне. Ещё одна: телевизор в витрине, счёт матча. Каждая дверь — один взмах, без склеек.
 
@@ -131,7 +131,7 @@ You can't buy anything. It isn't that you've got the wrong money. There isn't an
 But somebody gives you a cup of wine, and some bread, and moves over. You'd be all right here. You'd last for years. You'd just never get another joke.
 ```
 
-### 5:52 · Ten million days
+### 5:51 · Ten million days
 
 **На экране:** снег летит горизонтально; вдали стена льда до самых облаков, перед ней идут мамонты. Жилище, внутри светло и тесно: костяная игла, бусины на детском капюшоне. Половина бутерброда идёт по кругу; кто-то морщится. Глубина пещеры, плошка с огнём: твоя ладонь на камне, рядом чужие руки; выдох — облачко красной краски. Ладонь уходит, на стене остаётся белый отпечаток. Рядом их десятки.
 
@@ -174,8 +174,8 @@ You could last a winter here. It'd be up to him.
 ```text
 Door ten. A billion days. Nearly three million years.
 They only come up to your chest. One of them's hitting a rock with another rock, and she's really concentrating.
-This is about as far back as you can go, and still say "we". In Ethiopia, somebody found a piece of a jaw that's almost exactly this old. It's got a few teeth in it. That's the very oldest piece of us that there is. You could keep it in your pocket, next to the sandwich.
-And there are cats here, with teeth like bread knives.
+This is about as far back as you can go, and still say "we". In Ethiopia, somebody found a piece of a jaw that's almost exactly this old. It's got a few teeth in it. That's the very oldest piece of us that there is. You could keep it in your pocket, where the sandwich was.
+And there's a cat watching you, with teeth like bread knives.
 So how long have you got? You're slow. You're loud. You smell like cheese. You've got until it gets dark.
 ```
 
@@ -218,23 +218,23 @@ Either you frightened it, or it's in love. You don't wait to find out.
 
 ### 12:54 · A trillion days
 
-**На экране:** ручка двери 13. Твой глубокий вдох. На экране загорается `60` и идёт вниз секунда в секунду. Дверь: зелёное море, оранжевая дымка, огромная Луна, чёрный берег без единого следа. Под ногами мягкий серый пепел, похожий на мокрый цемент. На мелководье бугристые корки, с них срывается один пузырёк. На `25` падает первая капля и оставляет круглую ямку с ободком. Ещё одна. Зонт раскрывается. Вид сверху: весь берег рябой, под зонтом сухо. `5`, `4` — рывок к двери.
+**На экране:** ручка двери 13. Твой глубокий вдох. На экране загорается `60` и идёт вниз секунда в секунду. Дверь: зелёное море, оранжевая дымка, огромная Луна, чёрный берег без единого следа. Под ногами мягкий серый пепел, похожий на мокрый цемент: ботинки проваливаются. На мелководье бугристые корки, с них срывается один пузырёк. На `25` падает первая капля и оставляет круглую ямку с ободком. Ещё одна. Зонт раскрывается. Вид сверху: весь берег рябой, под зонтом сухой круг и в нём два твоих следа рядом. `5`, `4` — рывок к двери.
 
 **Слышно:** с этой секунды нет ни вдоха, только сердце. Прибой другой, вязкий. Капли по пеплу — тот же звук, что в первой сцене. На нуле — жадный вдох и щелчок. пауза 14 с
 
 ```text
 One door left. It's a trillion days. Which one did you pick?
 It's this one.
-There's wind here. There's rain. There just isn't any oxygen in it. Take one breath, or two, and you'd be asleep before you hit the ground. So whatever you want to see, you've got to see it on the breath that you bring with you.
+There's wind here. There are clouds. There just isn't any oxygen. Take one breath, or two, and you'd be asleep before you hit the ground. So whatever you want to see, you've got to see it on the breath that you bring with you.
 Take a big one. Hold it with me. You've got a minute.
 Go.
 The sea's green. People have argued about that. You can tell them.
 The Moon's closer. The days are only about seventeen hours long. And nothing's moving. There isn't a leaf. There isn't a worm.
 See that crust, down there in the shallow water? That's alive. It's the only thing that is. And it's making bubbles, very slowly. In another three hundred million years, that's going to be the air.
 Thirty seconds. Everything you've ever breathed in started there.
-There's been a volcano. The ground's covered in ash, and it's soft and gray, like wet cement. And now, of course, it starts to rain.
+There's been a volcano. The ground's covered in ash, and it's soft and gray, like wet cement. Your shoes sink in. And now, of course, it starts to rain.
 You put up the umbrella.
-Every drop leaves a little round hole, with an edge. There are hundreds of them. There are thousands. And nobody's ever going to know.
+Every drop leaves a little round hole, with an edge. There are thousands of them. And nobody's ever going to know.
 Ten.
 Now go.
 ```
@@ -251,12 +251,12 @@ And there's one more door, at the very end. You hadn't noticed it before. Ten tr
 You try the handle. It's painted on the wall.
 Of course it is. The whole universe is only five trillion days old. There isn't anything back there to open it onto.
 So that's what you'd get. Thirteen doors, and only one of them where you can't breathe. But look at how wide that last step was. Now pick a day at random, out of the whole history of this planet. There's about one chance in eight that you'd get a second breath.
-And the place where you'd have lasted the longest wasn't the one with the most food in it. It was where somebody moved over.
+And the doors where you'd have done best weren't the ones with the most food. They were the ones where somebody moved over.
 ```
 
 ### 15:49 · Still raining?
 
-**На экране:** передний зал, сторож проснулся и складывает газету. Ты опираешься на первое, что попалось, — на серую плиту у входа. Пальцы попадают в ямки. Камера медленно отъезжает вверх, как в сцене с пеплом: вся плита рябая, и ровно посередине — гладкий круг. На ней ещё не высохла лужица от твоего зонта. Сторож смотрит на круг, на зонт, на лужицу. Обрыв.
+**На экране:** передний зал, сторож проснулся и складывает газету. Ты опираешься на первое, что попалось, — на серую плиту у входа. Пальцы попадают в ямки. Камера медленно отъезжает вверх, как в сцене с пеплом: вся плита рябая, и ровно посередине — сухой круг, а в нём рядом два длинных следа от подошв. Сторож смотрит на круг, на зонт, на твои ботинки: они в сером пепле. Обрыв.
 
 **Слышно:** дождь за стеклом стих, капает только с карниза. Та же капля о камень, что в начале. пауза 6 с
 
@@ -267,9 +267,9 @@ It's full of little holes.
 There's a card. It says: volcanic ash, South Africa. Raindrops. Two point seven billion years old.
 Those are real. Farmers used to walk their sheep over them. It rained for a few minutes, one afternoon, before there was anyone to get wet. And it's still there. You can put the tip of your finger where a drop landed.
 The whole stone's covered with them.
-All except for one place, in the middle. There aren't any drops there. It's smooth, and it's perfectly round, and it's about this wide.
+All except for one place, in the middle. There aren't any drops there. It's perfectly round, and it's about this wide. And in the middle of it, side by side, there are two long dents.
 "Nobody's ever figured out what that is," says the guard.
-He looks at the umbrella. He looks at the puddle.
+He looks at the umbrella. He looks at your shoes.
 "Is it still raining out there?"
 "It stopped," you say. "A while ago."
 ```
@@ -297,7 +297,7 @@ He looks at the umbrella. He looks at the puddle.
 
 ## Осторожно
 
-- Круглое сухое пятно на камне выдумано, сами следы дождя настоящие: так и написать в описании.
+- Сухой круг и два следа ботинок на камне выдуманы, сами следы дождя настоящие: так и написать в описании.
 - Зелёное море и оранжевая дымка — гипотезы учёных, не доказанный факт; голос об этом шутит («people have argued»), не менять на «точно известно».
 - Счётчик `60` в сцене 13 идёт секунда в секунду. Не советовать задерживать дыхание дольше и не показывать никого без сознания.
 - Бегуны только силуэтами в пыли, по пояс. Лица древних людей крупно не показывать.

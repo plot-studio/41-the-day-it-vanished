@@ -2,7 +2,7 @@
 
 **По-русски:** Капля воды удваивается каждую минуту. Сейчас девять утра
 
-**Длинный 19** · **Длина:** 16:05 · **Слов по-английски:** 2053 · **Факты проверены:** 2026-12-23
+**Длинный 19** · **Длина:** 16:06 · **Слов по-английски:** 2054 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -160,23 +160,23 @@ Nine forty-five. You could fill up the Empire State Building.
 ```text
 Nine fifty-one. The whole city's waist-deep.
 The hills are fine. Everyone's on the hills. They got out in time, because this time, they could see it. You've never been so glad to be in a traffic jam.
-Ten oh four. That's sixty-four minutes, and the old lady says that there's a story about that number.
-A man invents chess. And the king's so happy with it that he says, ask me for anything. So the man asks for some wheat. He'd like one grain for the first square on the board. Then two for the second. Four for the next.
-The king thinks he's an idiot. He sends somebody down to the kitchen.
-The first row comes to a spoonful. By the end of the second row, it's a small sack. In the third row, they need a cart. And for the last square on the board, there isn't enough. There isn't enough on Earth. It's more wheat than we could grow in a thousand years.
+Ten oh four. That's sixty-four minutes, and the old lady says that there's a story about that number. She used to tell it every September, on the first day of school.
+You know the one. A man invents chess, and the king tells him to ask for anything, and he asks for wheat. One grain on the first square of the board. Two on the second. Four on the next.
+The king thinks it's a bargain.
+The first row comes to a spoonful. By the end of the second row, it's a small sack. In the third row, they need a cart. And for the whole board, there isn't enough. There isn't enough on Earth. It's more wheat than we could grow in a thousand years.
 There are sixty-four squares on a chessboard, and you're standing on the last one. The king never saw it coming, and he was a king. You're only a plumber.
 ```
 
-### 8:20 · Ten twenty-five
+### 8:18 · Ten twenty-five
 
 **На экране:** карта: пятно выходит за край города, за край штата; `10:08` — озеро. Космос, Земля: синее становится синее, коричневое тает. `10:25`. Гималаи: цепочка белых вершин посреди синего, по одной гаснет, `10:27`. Планета — гладкий голубой шар без единого пятнышка. Рядом с тобой в темноте висит гаечный ключ, старушка в кресле и кот в стеклянном шлеме.
 
 **Слышно:** последний удар, и дальше звука нет: воздух кончился. Только радио в шлеме и чашка о блюдце. пауза 5 с
 
 ```text
-Ten oh eight. Lake Superior. There's one Lake Superior in the world, and it took an ice age to make it. Now there are two.
-Ten oh nine, and there are three.
-You start to see how it is. It isn't that the water's fast. It's that every single minute brings more of it than all of the other minutes put together. So whatever you're standing on, it's got one more minute than you think. And then it doesn't.
+Ten oh eight. Lake Superior. There's one Lake Superior in the world, and it took an ice age to make it. The leak just made another one.
+Ten oh nine. It's made two. Ten ten. Four.
+You start to see how it is. It isn't that the water's fast. It's that every single minute brings more of it than all of the other minutes put together. So whatever you're standing on, it looks fine for one more minute. And then it's gone.
 Ten twenty-five. As of now, there's more water in the leak than there is in every ocean on Earth.
 You'd better watch this from up here. I've given everybody a helmet. The cat isn't happy about it.
 There go the Alps. There go the Andes. The last things left are the very tops of the Himalayas. It's a handful of small white triangles, all in a row, in the middle of the blue.
@@ -193,7 +193,7 @@ Then it doubles.
 **Слышно:** низкий скрип, как лёд на озере, только очень глубоко. Лупа о стекло. пауза 2 с
 
 ```text
-Ten thirty-five. There's more leak than there is Earth. The Earth's just the thing in the middle, like the pit in a cherry.
+Ten thirty-five. The leak's bigger than the Earth is. The Earth's just the thing in the middle now, like the pit in a cherry.
 And if you could dive down there, you'd come to a place where the water stops. It isn't rock. It's ice.
 It's hot ice. There's so much weight on top of it that it can't be a liquid, whatever the temperature is. It's as hot as an oven, and it's solid, and it sinks.
 For a long time, that was only something that people made in a laboratory. Then in 2018, some scientists were looking at diamonds, from deep inside the Earth. And in a few of them, there was a tiny speck of it. It was water that got trapped down there when the diamond was growing, and it had never been able to relax.
@@ -201,7 +201,7 @@ So that's real. There could be a piece of the bottom of this leak in somebody's 
 Not hers. She's looked.
 ```
 
-### 11:04 · It starts to shrink
+### 11:05 · It starts to shrink
 
 **На экране:** шар рядом с Нептуном, `10:41`; рядом с Юпитером, `10:45`. Следующие удары: счётчик удваивается, а шар почти не растёт, потом на глазах сжимается. Ещё удар — ещё меньше и ярче. Старушка наклоняет голову. В глубине шара загорается тёмно-красный свет.
 
@@ -218,7 +218,7 @@ Ten forty-nine. Ten fifty. It's getting smaller, and it's getting hotter. It's b
 Oh, no.
 ```
 
-### 12:13 · Water catches fire
+### 12:14 · Water catches fire
 
 **На экране:** шар вспыхивает: по поверхности бегут первые светлые реки, и он становится маленьким красным, потом жёлтым солнцем. `10:55`: рядом настоящее Солнце — близнецы. Удар: ярче, голубее. Удар. `11:03`: звезда вздрагивает, оседает внутрь себя — и гаснет, остаётся чёрный круг, вокруг которого изгибаются звёзды. Чашка медленно плывёт к нему.
 
@@ -237,7 +237,7 @@ It's a black hole. It's made entirely of water.
 Would you believe that it's still dripping?
 ```
 
-### 13:49 · Eleven past twelve
+### 13:50 · Eleven past twelve
 
 **На экране:** чёрный круг растёт, звёзды одна за другой сползают за край. `11:35` — Млечный Путь целиком. `12:11` — темнота; в ней маленький островок света: кухонный стул, старушка, кот, часы на стене, которая уже ни на чём не держится. Палец показывает назад. Часы раскручиваются в обратную сторону: звёзды, шар, океан, город, кухня, ванна, стакан.
 
@@ -253,7 +253,7 @@ So let's go back to your number. When would you have left? It doesn't matter. Th
 There was one good time. It was right at the beginning, and it would've looked silly.
 ```
 
-### 14:59 · Nine o'clock, again
+### 15:00 · Nine o'clock, again
 
 **На экране:** кухня, утренний свет, часы `9:00`. Под раковиной человек с фонариком. На кране набухает капля; она держится, дрожит, в ней вверх ногами вся кухня. Снизу входит большой палец и прижимает её. Ключ, полоборота. Палец отпускает: сухо. Кот смотрит на кран, потом на тебя. Рука вытирается тряпкой, пишет в квитанции `$80`. Обрыв.
 

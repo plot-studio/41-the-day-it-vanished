@@ -2,7 +2,7 @@
 
 **По-русски:** Каждый день ты вдвое ниже. День 1 — день 34
 
-**Длинный 20** · **Длина:** 17:44 · **Слов по-английски:** 2265 · **Факты проверены:** 2026-12-23
+**Длинный 20** · **Длина:** 17:49 · **Слов по-английски:** 2276 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -53,7 +53,7 @@
 
 ```text
 Last night, you were five foot seven. This morning, you're two foot nine.
-Tomorrow, you'll be half of that. And the day after, you'll be half of that. Every night, while you're asleep, half of you goes away.
+Tomorrow, you'll be half of that. And the day after, you'll be half of that. Half as tall, and an eighth as heavy. Every night, while you're asleep.
 How long can you keep it up?
 Here's something to look out for. On one of these days, you're going to stop being able to see. There'll be nothing wrong with your eyes. It's the light that won't work. Which day? Pick a number, from one to thirty-four.
 "Good morning," you say. It comes out like a child's voice.
@@ -62,7 +62,7 @@ You've been married for nine years. You used to be able to put your chin on the 
 "Well," she says. She gets down on her knees, so that she can see your face. "Do you want your eggs?"
 ```
 
-### 1:12 · Down off the counter
+### 1:13 · Down off the counter
 
 **На экране:** день 2: ты сидишь на стопке книг; собака обнюхивает тебя, как игрушку. День 3: ростом с банан, спишь в шерстяном носке на батарее. День 4: столешница, как край обрыва; ты оступаешься и летишь мимо ящиков — и мягко шлёпаешься на половицы, встаёшь, отряхиваешься. Разрез: шахта глубиной в километр, мышь на дне отряхивается и уходит.
 
@@ -79,7 +79,7 @@ That's one good thing about being small. You hardly weigh anything, and there's 
 "Don't ever do that again," she says.
 ```
 
-### 2:33 · The smallest there is
+### 2:34 · The smallest there is
 
 **На экране:** день 5: спичечный коробок под настольной лампой, внутри сложенный носовой платок. Ты держишь двумя руками хлебную крошку, как каравай. Рядом для сравнения землеройка — ровно такая же, маленькое сердце мелькает, лапки не останавливаются. За столом она режет сыр на кубики размером с булавочную головку. Взгляд её падает на щель между половицами — и отворачивается.
 
@@ -92,11 +92,11 @@ There's a shrew in Italy that's exactly this size. It's the smallest warm-bloode
 So by rights, this is as far as you go.
 But she's put a lamp over you. And she's sitting there, cutting up a piece of cheese with a razor blade, into pieces that are the size of a pinhead. She's called in sick.
 There's a crack in the floor, next to her foot. It's between two of the boards. She doesn't look at it. She's got a way of not looking at it. She's been doing that for nine years.
-You were married for one week. She was drying the dishes, and it slipped off, and it rolled. You both heard it go down.
+You'd been married for one week. She was drying the dishes, and it slipped off, and it rolled. You both heard it go down.
 She said that it didn't matter. She said it was only a ring.
 ```
 
-### 4:12 · Day six
+### 4:14 · Day six
 
 **На экране:** щель между досками крупно — ущелье; ты боком протискиваешься вниз, в пыль. Под полом: балки, как опоры моста, комья пыли по пояс, медная труба с горячей водой светится красным от фонарика — это крошечный светодиод на батарейке. Находки: карандаш, стеклянный шарик выше тебя, шпилька, монета, пуговица. Паук замер. Вдалеке в луче — золотая дуга, стоящая ребром.
 
@@ -117,7 +117,7 @@ You roll it back like a hoop. You get it under the crack. And it's too high. You
 "Did you say something?" she says.
 ```
 
-### 5:58 · Day seven
+### 6:00 · Day seven
 
 **На экране:** день 7: кольцо теперь выше тебя, как арка. Ты кричишь вверх, сложив ладони; полоса света, её тень проходит, не останавливаясь. Собачье ухо поднимается. Нос закрывает всю щель, как луна; лапа скребёт. Луч фонарика, глаз. Согнутая скрепка на нитке спускается, раскачиваясь; ты заводишь кольцо на крючок и обхватываешь его руками. Рывок вверх, к свету.
 
@@ -137,14 +137,14 @@ You've only got one thing to do in the world today. You get the ring up onto tha
 And you hold on.
 ```
 
-### 7:28 · Day eight
+### 7:30 · Day eight
 
 **На экране:** день 8: кухонный стол, утро. Кольцо на её пальце; она поворачивает руку к свету, как в день свадьбы. На золотом ободе — чёрточка ростом с муравья машет двумя руками. Её лицо приближается, заслоняет окно. На нижнем веке набухает слеза, огромная, как стеклянный дом, срывается — рука отдёргивается, слеза бьёт в стол рядом, как бомба; ободок воды подрагивает.
 
 **Слышно:** лицо приближается — низкий тёплый гул, как у большого корабля. Слеза отрывается без звука, и удар по столу. пауза 5 с
 
 ```text
-She doesn't know. She thinks that you're still down there. She's got the ring on, and she's holding it up to the window, and turning it. And there's a speck on it. She goes to blow it off.
+She doesn't know. The ring came up, and you didn't. She's been at that crack all night, with the flashlight. She's put the ring on, so that she can't lose it again. She holds it up to the window, and there's a speck on it. She goes to blow it off.
 The speck's waving at her, with both arms.
 She doesn't breathe for a long time.
 You're a quarter of an inch tall. You're standing on your wife's wedding ring. And she's starting to cry.
@@ -156,7 +156,7 @@ She wipes her face with a dish towel. She takes a big, careful breath, and she l
 "Okay," she says. You can't hear it. You can see it.
 ```
 
-### 8:59 · One arm or two
+### 9:06 · One arm or two
 
 **На экране:** лупа над кольцом, за ней глаз. Она пишет фломастером на листе букву, подносит, ждёт; крупно — ты поднимаешь одну руку. Листы складываются на полу: `C`, `O`, `L`, `D`, `?`. С каждым днём буквы больше, а края мягче: день 9 — резко, день 10 — как через мокрое стекло, день 12 — тёплое пятно света там, где лицо. Собака лежит спиной.
 
@@ -179,7 +179,7 @@ She nods. She takes a clean sheet.
 Day twelve. You can't see the paper. You can see that there's something warm and bright, and you know where it's looking.
 ```
 
-### 10:34 · Day thirteen
+### 10:41 · Day thirteen
 
 **На экране:** день 13: изображение зрачка — чёрный круг, на него накатывают мягкие цветные волны; круг сжимается, волны перестают проходить и огибают его. Темнота. Потом из темноты проявляется рисунок другим, «ночным» светом: оса размером с точку, и рядом самец без глаз. Дальше весь мир виден так: серебристый, как под электронным микроскопом, и цвет есть только у золота.
 
@@ -194,22 +194,22 @@ You're standing in a desert. It's gold. It isn't smooth. It looked smooth. It's 
 As far as I can see. Sorry.
 ```
 
-### 11:59 · Somebody lives here
+### 12:06 · Somebody lives here
 
 **На экране:** день 17: дно каньона-царапины; серые плиты — чешуйки её кожи, каждая с тебя ростом. День 20: между ними гладкие палочки и шарики, полупрозрачные, дрожат. Один толкает тебя в бок. 1670-е: руки торговца сукном подносят к окну медную пластинку с крошечной линзой; за линзой точки ожили. Всё в кадре непрерывно мелко трясётся.
 
 **Слышно:** дрожь — как рояль, по которому бегают мыши. Мягкие толчки. Стекляшка о медь. пауза 2 с
 
 ```text
-Day seventeen. You're as big as one of her cells. There are a few of them lying around, like paving stones. She leaves them on everything. Everybody does.
+Day seventeen. You're as big as one of her cells. There are a few of them lying around, like paving stones. She leaves them on everything. Everybody does. And every so often, the whole desert tilts. That's her. She's still looking for you.
 Day twenty. And there's somebody down here.
 They're about your height. They don't have a face. They don't have a front. They bump into you, and they think it over, and they go around. They're bacteria. There can be a million of them on one hand.
-For most of history, nobody had any idea. Then in the sixteen seventies, there was a man in Holland who sold cloth. He made himself a tiny lens, to check the threads. And one day, he turned it on some rainwater. It was full of animals. He looked at what he'd scraped off his own teeth. That was full of them, too. He wrote to the best scientists in London. It was a year before they believed him.
+For most of history, nobody had any idea. Then a man who sold cloth in Holland made himself a tiny lens, and he turned it on some rainwater. It was full of animals. It was a year before anybody believed him. Later on, he tried what he'd scraped off his own teeth. That was full of them, too.
 You can't stand still down here. Nothing does. The water's shaking. The air's shaking. It's all just made of little things that can't stop.
 You lean on one of the bacteria for a while. It doesn't mind.
 ```
 
-### 13:26 · The empty slide
+### 13:31 · The empty slide
 
 **На экране:** школьный микроскоп на кухонном столе, кольцо под объективом; она смотрит в окуляр, не шевелясь, окно за ней темнеет, светлеет, темнеет. Волна света катится по золотой равнине и проходит сквозь тебя, как океан сквозь колышек. 1985 год: острие иглы как площадь; на ней один крошечный серый квадратик текста, а луч ищет его совсем в другом углу.
 
@@ -217,7 +217,7 @@ You lean on one of the bacteria for a while. It doesn't mind.
 
 ```text
 Day twenty-two. She's borrowed a microscope from the school where she works. She's got the ring under it, and she's looking for you.
-She isn't going to find you. It isn't a bad microscope. There'll never be a better one. You're smaller than the light now. It rolls right over you, the way that the ocean rolls over a stick. It doesn't come back with any news.
+She isn't going to find you. It isn't a bad microscope. But it works with light, and you're smaller than the light now. It rolls right over you, the way that the ocean rolls over a stick. It doesn't come back with any news.
 She looks anyway. She's there for most of the night.
 In 1985, there was a student in California who did something wonderful. He took the first page of a novel by Charles Dickens, and he wrote it on a speck of plastic. It was so small that you could've put a whole encyclopedia on the head of a pin. There was a prize for it. And writing it wasn't the problem. The problem was that afterward, he couldn't find it. The speck was so big, and the page was so small. He had to go up and down, and up and down, over miles of nothing.
 He found it, though.
@@ -225,7 +225,7 @@ Day twenty-six. You're a virus.
 She's still up.
 ```
 
-### 14:54 · Rows and rows
+### 14:59 · Rows and rows
 
 **На экране:** день 30: рядом поднимается витая лестница — нить ДНК, шириной с тебя. День 33: золото перестало быть поверхностью: ровные ряды мягко светящихся шаров до горизонта, все дрожат на своих местах. 1989 год: игла катит один шарик, ставит в строчку. Две тёмные звезды сходятся, вспышка, облако золотой пыли. С края ряда срываются и уносятся шары — один, тысяча, лавина. Ты вцепился в свой.
 
@@ -242,7 +242,7 @@ You're standing on one of them.
 Hold on.
 ```
 
-### 16:30 · Day thirty-four
+### 16:35 · Day thirty-four
 
 **На экране:** кухня вечером, та же лампа. Собака спит на той самой половице. На столе блюдце, в нём её серёжки и часы. Рука без украшений, кроме одного. Лист бумаги и фломастер лежат рядом, лист чистый. Она смотрит не в микроскоп — он убран в коробку, — а просто на кольцо. Большой палец поворачивает его, медленно. В одной точке на золоте блик. Обрыв.
 

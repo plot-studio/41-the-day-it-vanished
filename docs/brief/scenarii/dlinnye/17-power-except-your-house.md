@@ -2,7 +2,7 @@
 
 **По-русски:** Свет погас во всём мире. Кроме твоего дома
 
-**Длинный 17** · **Длина:** 16:33 · **Слов по-английски:** 2148 · **Факты проверены:** 2026-12-23
+**Длинный 17** · **Длина:** 16:42 · **Слов по-английски:** 2170 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -135,18 +135,18 @@ Was yours on the no list? Most people say heat. Nearly everybody would've used t
 
 ### 6:29 · Day six
 
-**На экране:** суббота, сумерки. На дорожке у гаража стоят кресла, раскладушки, перевёрнутые вёдра; вся улица со спины. Луч проектора режет темноту, в нём кружат мотыльки; на белых гаражных воротах — чёрно-белая собака бежит через поле. Рядом костёр, над ним прыгает кастрюля с попкорном. Счётчик `640 / 24,000`.
+**На экране:** сумерки. На дорожке у гаража стоят кресла, раскладушки, перевёрнутые вёдра; вся улица со спины. Луч проектора режет темноту, в нём кружат мотыльки; на белых гаражных воротах — чёрно-белая собака бежит через поле. Рядом костёр, над ним прыгает кастрюля с попкорном. Счётчик `640 / 24,000`.
 
 **Слышно:** стрёкот проектора, чужой смех в одном и том же месте, попкорн. пауза 3 с
 
 ```text
-Day six. It's a Saturday, and somebody's found a projector. It only takes about as much as three old light bulbs. Walt says that's fine.
+Day six. It's a Monday, not that it matters anymore, and somebody's found a projector. It only takes about as much as three old light bulbs. Walt says that's fine.
 So on that night, there's exactly one movie showing on Earth, and it's on your garage door.
 Four hundred people come. They bring their own chairs. The popcorn's done over a fire, because of the list. It isn't a good movie. There's a dog in it, and he gets lost, and he comes home, and that's all that happens. When he comes up the path, there's a grown man in the third row who has to go and stand behind a tree.
 You've lived here for six years. Tonight, you know eleven names.
 ```
 
-### 7:24 · Day nine
+### 7:26 · Day nine
 
 **На экране:** кран: хрип, капля, ничего. Очередь у реки с вёдрами. Уолт на перевёрнутом ящике рисует палочкой на земле: дом, столб, башня на холме. Крупно серый бак на столбе у твоего дома. Уолт на столбе, медленно, с аппаратом за спиной и длинным-длинным оранжевым шнуром. Рубильник вниз и вверх. Схема: ток, который сто лет бежал в дом, разворачивается и бежит обратно. Башня. В чужой кухне кран кашляет, плюётся ржавчиной — и льёт.
 
@@ -166,7 +166,7 @@ On the other side of town, in the kitchen of somebody you'll never meet, a fauce
 And that night, for the first time since Tuesday, your house is as dark as everybody else's.
 ```
 
-### 9:24 · Day sixteen
+### 9:26 · Day sixteen
 
 **На экране:** крыльцо в сумерках: женщина в рабочей куртке, ботинки в пыли, рюкзак. Она разворачивает карту. Плотина в тумане: вода стоит до самого верха, машинный зал чёрный, огромные колёса неподвижны. Разрез: маленькая заслонка, рядом с ней крошечный моторчик, вилка от него ни во что не воткнута. Цепочка электростанций по всей карте, как домино, — все лежат.
 
@@ -178,7 +178,7 @@ And tonight there's a woman on the porch. She's been walking for two days. Every
 "I don't need much," she says.
 "Everybody says that," you tell her. "What's it for?"
 "I want to open a door."
-She works at a dam, forty kilometers up the river. There's nothing wrong with it. The lake's full, right up to the top. It could light up this whole valley.
+She works at a dam, twenty-five miles up the river. There's nothing wrong with it. The lake's full, right up to the top. It could light up this whole valley.
 But the gate's shut. There's a little motor that opens it. And it needs to be plugged in.
 That's the dirty secret of every power plant there is. It takes electricity to make electricity. They all need a push to get going. And it was never a problem, because there was always another one next door to give it to them.
 Engineers have a name for what you do if they all go down at once. They call it a black start. You find the smallest one that you can push. You start it. That one pushes a bigger one. In 2021, in a snowstorm, Texas came within four minutes and thirty-seven seconds of having to try it.
@@ -186,11 +186,11 @@ Now there isn't one plant left on Earth to go first.
 "How much would you need?" you say.
 She's done the math. She's had two days.
 "About twenty thousand watts. It's Thanksgiving dinner. For one hour."
-It might not work. And it's the water. It's a hundred thousand people's water.
+It might not work. And if it burns out your breaker box, that's the end of it. It's a hundred thousand people's water. It's Danny's bag. It's Walt.
 This is the question. It always was. It wasn't what you'd plug in. It's whether you'd unplug everything.
 ```
 
-### 11:40 · Lights out
+### 11:48 · Lights out
 
 **На экране:** по долине идут люди с фонарями, от столба к столбу, цепочкой в сорок километров. Кухня за кухней: руки щёлкают выключателями, которые и так не работают, выдёргивают вилки. Уолт в кресле на крыльце смотрит на карту и вычёркивает последний столб. Подвал: твоя рука на рычажке. Плотина: в темноте вздрагивает стрелка, мотор крякает, заслонка поднимается на ширину ладони. Белая струя. Колесо сдвигается.
 
@@ -203,7 +203,7 @@ It's day twenty-one, and it's seven o'clock at night. You're in the basement. Wa
 "Whenever you like," he says.
 Click.
 Your lamp goes brown. The house is groaning. You've never pulled this hard on it. You watch the needle, and it goes all the way over, and it stays there, and it shakes.
-Forty kilometers away, a steel gate that weighs as much as your house opens, by about the width of your hand.
+Twenty-five miles away, there's a steel gate that weighs as much as your house. It opens, by about the width of your hand.
 And the river does the rest.
 You can hear it change. The groaning stops. The lamp comes up, yellow, and then white. And you've got your hand on the switch, and Walt says, "Go on."
 You turn it off.
@@ -211,7 +211,7 @@ The light stays on.
 It isn't you anymore.
 ```
 
-### 13:29 · The map
+### 13:38 · The map
 
 **На экране:** ночная карта: одна точка; тонкая нить вверх по реке; вторая точка; потом долина, город, соседний город. Огни расходятся от твоего дома, как трещины по льду, только наоборот. Даты летят. Крыльцо: один за другим кладут смотанные оранжевые удлинители, на каждом бирка — имя и «thank you». Полка в холодильнике пустеет, остаётся светлое прямоугольное пятно от пакета.
 
@@ -219,7 +219,7 @@ It isn't you anymore.
 
 ```text
 One dam starts the coal plant down the valley. That starts two more. It goes out from your house like ripples, a town, and then a city, and then the city after that. Some of it's burned out, and there are parts that take three years to build. But every week, you go up on the roof with Walt, and there's a little less of the dark.
-By spring, you can see it from the other side of the ocean. Someone writes to you from Portugal. It's a real letter, with a stamp on it. All it says is, we've got ours, thank you, and there's a drawing of a lamp.
+By spring, somebody's carried it across the ocean, on a ship full of batteries. Someone writes to you from Portugal. It's a real letter, with a stamp on it. All it says is, we've got ours, thank you, and there's a drawing of a lamp.
 And one at a time, the houses on your street come back on. And people come by with your cords. They've rolled them up. They've put labels on them, with their names.
 Danny gets his own bag. He's got a new magnet for your refrigerator. It's a fish.
 And after that, nobody needs anything.
@@ -227,7 +227,7 @@ It's what you always wanted, more or less. You've got your couch back. You've go
 You turn the TV down sometimes, because you think that you heard the bell.
 ```
 
-### 15:01 · Day three hundred and sixty-five
+### 15:11 · Day three hundred and sixty-five
 
 **На экране:** вечер, та же улица, все окна светятся; из домов музыка, запах ужина. Лампа на твоём столе моргает и гаснет. Только она. На часах `7:14`. Ты стоишь у окна: ровно та картина, что в начале, только наоборот — весь мир горит, а твой дом чёрный. Стук. Дверь: яркая улица за спиной у большого старика, прозрачная трубка, в поднятой руке — конец оранжевого удлинителя. Провод тянется за ним через забор. За Уолтом женщина с кастрюлей и мальчик. Обрыв.
 

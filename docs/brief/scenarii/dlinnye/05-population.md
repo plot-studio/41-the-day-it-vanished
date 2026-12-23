@@ -2,7 +2,7 @@
 
 **По-русски:** Людей всё больше и больше. Сколько места останется тебе?
 
-**Длинный 05** · **Длина:** 15:39 · **Слов по-английски:** 2060 · **Факты проверены:** 2026-12-23
+**Длинный 05** · **Длина:** 15:37 · **Слов по-английски:** 2054 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -21,7 +21,7 @@
 
 ## Суть по-русски
 
-Конец света уже был: пятница, 13 ноября 2026 года. Ты, наверное, обедал. В 1960-м трое учёных напечатали эту дату в серьёзном журнале: в этот день людей станет бесконечно много. С днём они ошиблись. А если линия верная? Правило: каждые 35 лет людей вдвое больше, никто не голодает и не воюет. Сколько места достанется тебе?
+Конец света уже был: пятница, 13 ноября 2026 года. Ты, наверное, обедал. В 1960-м трое учёных напечатали эту дату в серьёзном журнале: в этот день людей станет бесконечно много. С днём они ошиблись. А если линия так и не согнётся? Правило: каждые 35 лет людей вдвое больше, никто не голодает и не воюет. Сколько места достанется тебе?
 
 Вот квартира 12B, девяносто шесть метров. На косяке карандашные отметки: кто-то мерит детей. Каждые 35 лет приходят два вежливых строителя и ставят стену посередине.
 
@@ -52,7 +52,7 @@
 ```text
 The world ended on a Friday. The thirteenth of November, 2026. You probably had lunch.
 In 1960, three scientists printed that date in one of the most serious journals on Earth. They'd drawn a line through two thousand years of people, and they followed it up. On that Friday, they wrote, the number of humans would become infinite.
-They were wrong about the day. But what if they were right about the line?
+They were wrong about the day. But what if the line never bends?
 One rule. From now on, the number of people on Earth doubles every thirty-five years. Forever. Nobody starves. Nobody fights. There's just always more of you.
 So how much room do you get?
 Let's find out. This is your apartment. 12B. Three rooms, ninety-six square meters, a big window. And on the door frame, there's a row of pencil marks. Somebody's been measuring their children.
@@ -60,7 +60,7 @@ Every time the world doubles, two men come up in the elevator, and they build a 
 And from now on, "you" means whoever's living in 12B.
 ```
 
-### 1:20 · 2061
+### 1:19 · 2061
 
 **На экране:** стена встаёт посередине гостиной, пианино уносят в коридор. Кухня: крупно мусорное ведро, над ним летит треть всего урожая — хлеб, яблоки, целые поля сыплются внутрь; ведро захлопывается. Девочка четырёх лет прижимается затылком к косяку, карандаш, черта.
 
@@ -69,7 +69,7 @@ And from now on, "you" means whoever's living in 12B.
 ```text
 2061. Sixteen billion people. The men are very polite. They're done by lunchtime.
 Forty-eight square meters. It's fine. You've seen smaller. The piano has to go.
-Everyone always thought it would be the food. Too many mouths, not enough bread. But look at what we were doing before. We grew enough for ten billion people, and then we threw a third of it in the trash. We gave another third of the grain to animals.
+Everyone always thought it would be the food. Too many mouths, not enough bread. But look at what we were doing before. We were feeding eight billion people, and throwing a third of the food in the trash. We gave another third of the grain to animals.
 So we stop doing that. You eat fewer burgers. You finish your lunch. Sixteen billion people, fed. It isn't even hard.
 The world doesn't look like a disaster. It looks like the day before a holiday, at every train station, every day.
 Your daughter's four. She presses her back against the door frame, and she cheats, she always cheats, she goes up on her toes.
@@ -77,7 +77,7 @@ Your daughter's four. She presses her back against the door frame, and she cheat
 And you draw a line.
 ```
 
-### 2:28 · 2096
+### 2:27 · 2096
 
 **На экране:** щелчок, новая стена; кровать складывается в шкаф, стол — в кровать. Рука стучит в стену, из-за неё «bless you». Поезд до конечной: двери открываются в траву и ветер, гора, ни одного человека. Вид сверху: вся суша, разбитая на ровные личные клетки, и в каждой по одной точке.
 
@@ -94,7 +94,7 @@ But nobody wants half a soccer field in the middle of nowhere. You want to be wh
 You get cold, and a little bit bored. You take the next train home.
 ```
 
-### 4:03 · 2166
+### 4:01 · 2166
 
 **На экране:** щелчок, щелчок: двенадцать метров, шесть. Окно осталось за стеной: к нему очередь, на двери расписание по полчаса. Коулун: тёмный узкий проход, провода, с труб капает; лапшичная, зубной кабинет, почтальон с сумкой. Камера вырывается наверх: крыши срослись в одно поле среди антенн, дети с тетрадями, взрослые просто сидят, над самыми головами проходит огромный самолёт.
 
@@ -102,7 +102,7 @@ You get cold, and a little bit bored. You take the next train home.
 
 ```text
 2131. Twelve square meters. The window's on the other side of the wall now. You can rent it, by the half hour. On Sundays there's a line all the way down the stairs. People bring their breakfast. They sit there, side by side, and look out, and nobody says a word.
-2166. Six. You can touch both walls at once. There are a hundred and thirty billion people alive. That's more than had ever been born, in all of history, on the day this started.
+2166. Six. You can touch both walls at once. There are a hundred and thirty billion people alive. That's more people than were born in all of history before this started.
 You'd go crazy in there. Nobody could live like that.
 They already have.
 There was a place in Hong Kong called the Kowloon Walled City. It was about as big as four soccer fields. Thirty-three thousand people lived on it. The buildings leaned against each other so tightly that there weren't any streets, just cracks. At the bottom it was never daytime. The lights were on in the alleys at noon.
@@ -112,7 +112,7 @@ It was torn down in 1993. It's a park now.
 Nobody planned that place. Nobody was in charge of it. And for forty years, it worked.
 ```
 
-### 6:13 · 2271
+### 6:10 · 2271
 
 **На экране:** три метра: пара обуви, чашка, куртка на крючке. Полтора: кровать, она же дом. Три четверти: человек стоит, пристёгнутый ремнём, как в поезде. Строители в дверях: рулетка вытягивается, вытягивается обратно; один снимает кепку. Косяк занимает почти всю стену — отметок на нём уже сотни. Потом камера взмывает: дом растёт этажами, соседние дома срастаются, гаснут поля. Крупно: карандаш за ухом.
 
@@ -128,7 +128,7 @@ So from here on, 12B stays the way it is, and the building grows. Floors go up. 
 You're allowed to keep one thing of your own. You keep the pencil.
 ```
 
-### 7:26 · 2521
+### 7:23 · 2521
 
 **На экране:** коридор, полный людей, стоят плечом к плечу; все щурятся, у каждого очки. Девяностый этаж, дверь с табличкой `10 MIN`: стеклянная комната, четыре берёзы, трава, на которую нельзя садиться. Девочка в очках не смотрит на деревья — смотрит вверх, в квадратное окно на крыше. Рука сжимает руку. Дверь закрывается.
 
@@ -138,7 +138,7 @@ You're allowed to keep one thing of your own. You keep the pencil.
 2521. There's one person for every square meter of land on this planet. So there isn't an outside anymore. There's only upstairs.
 Air? They grow it, in green tanks, under lamps. Water? The water in your cup was somebody's tea this morning, and it'll be somebody's tea again tonight. It's fine. It works. Everything works.
 Everybody wears glasses. The farthest thing you've ever looked at is the end of the corridor.
-You've never been alone, either. Not once, not for a second. There used to be a word for how that felt, and nobody remembers which word.
+You've never been alone, either. Not once, not for a second. There used to be a word for that. Privacy. You had to look it up.
 For her sixth birthday, you take your daughter to the forest. It's on the ninetieth floor. It has four trees in it, and you have to book two years ahead. You get ten minutes, and you're not allowed to sit down.
 She doesn't look at the trees at all. She's staring straight up. Somebody left a window in the roof.
 "What's wrong with the ceiling?" she says.
@@ -146,7 +146,7 @@ She doesn't look at the trees at all. She's staring straight up. Somebody left a
 She gets hold of your hand, and she doesn't let go of it. And when the ten minutes are over, and you're back in the corridor with everybody else, she asks you, very quietly, if it's always up there.
 ```
 
-### 9:00 · 2823
+### 8:58 · 2823
 
 **На экране:** кабинет, 1964: лампа, логарифмическая линейка, силуэт человека смеётся сам себе и пишет цифры. Земля — один сплошной дом в две тысячи этажей, моря тоже закрыты крышей. Крупно: рука на шее, под пальцами тепловизорный жёлтый свет. Рядом загорается старая лампочка. Отъезд: лампочек больше, больше — планета. Крыша мира светлеет от вишнёвого к оранжевому.
 
@@ -163,7 +163,7 @@ From space, the roof of the world is glowing orange. It's a thousand degrees out
 So we never ran out of bread. We never ran out of room. In the end, we'd cook ourselves, just by being alive.
 ```
 
-### 10:51 · The last doubling
+### 10:49 · The last doubling
 
 **На экране:** всё отматывается: этажи складываются вниз, стены выезжают из квартиры, пианино возвращается, солнце на полу. Тот же график 1960 года: линия взлетает — и на самом краю листа перо вздрагивает и плавно гнётся. Люди со спины в квартирах разных стран, за столом сначала восемь детских стульев, потом три, потом один.
 
@@ -175,12 +175,12 @@ You're sitting in 12B. It's ninety-six square meters. And here's something you m
 In 1974, there were four billion people on Earth. In 2022, there were eight. That was a doubling. You may have been around for the whole thing.
 It was probably the last one.
 Those three scientists weren't fools. Their line had fitted two thousand years. It was a beautiful line. They published it in 1960. And about three years later, for the first time, it began to bend.
-Nobody ordered it. In nearly every country, for a hundred different reasons, people had fewer children than their parents did. Babies stopped dying. Girls stayed in school. You didn't need six more hands to bring in the harvest. That's really all it took. Think about it. How many did your great-grandmother have? How many did your mother?
+Mostly, nobody ordered it. In nearly every country, for a hundred different reasons, people had fewer children than their parents did. Babies stopped dying. Girls stayed in school. You didn't need six more hands to bring in the harvest. That's really all it took. Think about it. How many did your great-grandmother have? How many did your mother?
 Today, the United Nations thinks we'll get to a bit over ten billion, sometime in the 2080s. And then there'll be fewer of us every year. That hasn't happened since the Black Death.
 One person in four already lives in a country where it's begun.
 ```
 
-### 12:24 · The village
+### 12:23 · The village
 
 **На экране:** горная дорога в тумане, река: мужчина с удочкой, семья на остановке, рабочие отдыхают у столба. Камера подходит ближе, никто не шевелится; швы на лицах, пуговицы вместо глаз, старые свитера. Женщина со спины шьёт у окна. Школа: пустой коридор, класс, за двумя партами — две куклы в детской одежде; на доске незаконченная строчка мелом.
 
@@ -198,7 +198,7 @@ The school closed in 2012. It had two pupils left. Before they went, each of the
 They're still in there, at their desks, looking at the board.
 ```
 
-### 13:57 · 2090
+### 13:56 · 2090
 
 **На экране:** дверь `12B`. Стук. Два строителя, один с молотком на плече. Удар — и в стене дыра, из неё бьёт солнце. Пыль оседает: пустая светлая комната с окном, никого. Ты ходишь, шаги гулкие. Мимо проносится кто-то маленький, топает два круга, кричит в пустой угол, слушает эхо. Возвращается к косяку, встаёт спиной, поднимается на цыпочки. Рука берёт карандаш. Обрыв до того, как черта проведена.
 
@@ -216,7 +216,7 @@ So what are you going to put in there?
 You stand and think. You really can't come up with anything.
 Then somebody small walks straight past you, through the hole in the wall, and runs around the whole empty room, twice, as loudly as possible. She yells into the corner to see if it'll answer.
 And then she comes back, and puts her back against the door frame, against all those old pencil marks, and goes up on her toes.
-"Do me," she says.
+"My turn," she says.
 You pick up the pencil.
 "Stand up straight."
 ```

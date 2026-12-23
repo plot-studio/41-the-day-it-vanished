@@ -2,7 +2,7 @@
 
 **По-русски:** Свет погас во всём мире. Кроме твоего дома
 
-**Длинный 17** · **Длина:** 16:42 · **Слов по-английски:** 2170 · **Факты проверены:** 2026-12-23
+**Длинный 17** · **Длина:** 16:42 · **Слов по-английски:** 2169 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -75,7 +75,7 @@ Day one. The doorbell rings. It's the only doorbell on Earth that does.
 You turn the TV down. There's nothing on it. You wait. It rings again.
 It's the woman from across the street. She's holding a paper bag with both hands.
 "I saw your light," she says. "I mean, before."
-It's insulin. It's her son's. It's got to be kept cold, and hers is getting warm.
+It's insulin. It's her son's. It's all he's got, and her fridge is getting warm.
 You open the refrigerator. It's full of beer, and something that used to be a cake. You take all of it out. You put the bag on the middle shelf, on its own.
 A refrigerator only uses about as much as one old light bulb. It's just been the most boring thing in your kitchen. As of this morning, it's a hospital.
 "What's his name?" you ask her.
@@ -133,7 +133,7 @@ At three in the morning, somebody tries to sneak in a toaster under his coat.
 Was yours on the no list? Most people say heat. Nearly everybody would've used the last electricity on Earth to boil water.
 ```
 
-### 6:29 · Day six
+### 6:28 · Day six
 
 **На экране:** сумерки. На дорожке у гаража стоят кресла, раскладушки, перевёрнутые вёдра; вся улица со спины. Луч проектора режет темноту, в нём кружат мотыльки; на белых гаражных воротах — чёрно-белая собака бежит через поле. Рядом костёр, над ним прыгает кастрюля с попкорном. Счётчик `640 / 24,000`.
 
@@ -146,7 +146,7 @@ Four hundred people come. They bring their own chairs. The popcorn's done over a
 You've lived here for six years. Tonight, you know eleven names.
 ```
 
-### 7:26 · Day nine
+### 7:25 · Day nine
 
 **На экране:** кран: хрип, капля, ничего. Очередь у реки с вёдрами. Уолт на перевёрнутом ящике рисует палочкой на земле: дом, столб, башня на холме. Крупно серый бак на столбе у твоего дома. Уолт на столбе, медленно, с аппаратом за спиной и длинным-длинным оранжевым шнуром. Рубильник вниз и вверх. Схема: ток, который сто лет бежал в дом, разворачивается и бежит обратно. Башня. В чужой кухне кран кашляет, плюётся ржавчиной — и льёт.
 
@@ -154,7 +154,7 @@ You've lived here for six years. Tonight, you know eleven names.
 
 ```text
 Day nine. The faucets have stopped.
-Nobody thinks about this one. Your water comes out of a tower on a hill, and it needs a pump to get up there. The tower lasted a week. Now people are walking to the river with buckets.
+Nobody thinks about this one. Your water comes out of a tower on a hill, and it takes a pump to get it up there. Everybody's been careful, so it lasted a week. Now people are walking to the river with buckets.
 Walt does the numbers in the dirt, with a stick. One thousand watts will lift enough water for four thousand people. That's less than your kettle.
 "All of it," he says. "Give it everything you've got. That's a hundred thousand people."
 But the pump's three miles away. You don't have a cord like that.
@@ -163,7 +163,7 @@ You know that gray can, on top of the pole outside your house? It takes the big 
 It's a terrible thing to do, unless you know precisely who's on the line. Walt does. He pulls the switches himself, one pole at a time. It takes him all day. He has to stop and breathe.
 Then you turn off everything you own. Danny's bag stays. Walt's machine stays. The rest of it goes up the hill.
 On the other side of town, in the kitchen of somebody you'll never meet, a faucet coughs.
-And that night, for the first time since Tuesday, your house is as dark as everybody else's.
+And that night, for once, your house is as dark as everybody else's.
 ```
 
 ### 9:26 · Day sixteen
@@ -211,7 +211,7 @@ The light stays on.
 It isn't you anymore.
 ```
 
-### 13:38 · The map
+### 13:37 · The map
 
 **На экране:** ночная карта: одна точка; тонкая нить вверх по реке; вторая точка; потом долина, город, соседний город. Огни расходятся от твоего дома, как трещины по льду, только наоборот. Даты летят. Крыльцо: один за другим кладут смотанные оранжевые удлинители, на каждом бирка — имя и «thank you». Полка в холодильнике пустеет, остаётся светлое прямоугольное пятно от пакета.
 
@@ -227,7 +227,7 @@ It's what you always wanted, more or less. You've got your couch back. You've go
 You turn the TV down sometimes, because you think that you heard the bell.
 ```
 
-### 15:11 · Day three hundred and sixty-five
+### 15:10 · Day three hundred and sixty-five
 
 **На экране:** вечер, та же улица, все окна светятся; из домов музыка, запах ужина. Лампа на твоём столе моргает и гаснет. Только она. На часах `7:14`. Ты стоишь у окна: ровно та картина, что в начале, только наоборот — весь мир горит, а твой дом чёрный. Стук. Дверь: яркая улица за спиной у большого старика, прозрачная трубка, в поднятой руке — конец оранжевого удлинителя. Провод тянется за ним через забор. За Уолтом женщина с кастрюлей и мальчик. Обрыв.
 

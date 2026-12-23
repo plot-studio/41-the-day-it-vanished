@@ -2,7 +2,7 @@
 
 **По-русски:** Каждую ночь исчезает половина людей. Сколько ночей до того, как ты останешься один?
 
-**Длинный 18** · **Длина:** 16:46 · **Слов по-английски:** 2119 · **Факты проверены:** 2026-12-23
+**Длинный 18** · **Длина:** 16:45 · **Слов по-английски:** 2118 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -23,7 +23,7 @@
 
 Ты ведёшь ночной эфир на маленькой станции. В полночь исчезает половина человечества: тихо, никому не больно, все самолёты сели. И следующей ночью исчезнет половина оставшихся. И так каждую ночь. Сколько ночей? Запиши число.
 
-**Ночь первая.** 4,1 миллиарда — столько людей жило в 1974 году. Звонят не те, кто плачет, а те, кто не спит. Постоянный слушатель, которого все зовут просто «парень с китами», сообщает: у китов всё хорошо.
+**Ночь первая.** 4,1 миллиарда — примерно столько людей жило в 1974 году. Звонят не те, кто плачет, а те, кто не спит. Постоянный слушатель, которого все зовут просто «парень с китами», сообщает: у китов всё хорошо.
 
 **За пять ночей** мы возвращаемся на две тысячи лет: 1927-й, 1804-й, 1550-й, Римская империя. Каждая полночь теперь как Новый год: все держатся за руки, чтобы знать.
 
@@ -76,7 +76,7 @@ Nobody calls to scream. You'd been worried about that. Dale calls. He drives a t
 A nurse calls. She's got half her patients, and half her nurses, so it comes out even.
 And then there's line one. It's a man who's called you every night for six years, and he's never once told you his name. You just call him the whale guy.
 "The whales are fine, by the way," he says. "In case anybody was wondering."
-You've got to fill four hours. So you look something up. Four point one billion is how many people there were in 1974. That was a perfectly good year. They had a World Cup.
+You've got to fill four hours. So you look something up. Four billion is about how many people there were in 1974. That was a perfectly good year. They had a World Cup.
 "So that's where we are, folks," you say. "It's 1974."
 ```
 
@@ -117,7 +117,7 @@ You think about that. It helps.
 You go around the glass, and you get her headphones. You'll have to do your own calls now.
 ```
 
-### 4:53 · Night ten
+### 4:52 · Night ten
 
 **На экране:** супермаркет, бесконечные ряды полных полок, один покупатель вдалеке. На столе студии сломанный тостер. 2009 год: молодой человек со спины с мешком бурых камней, маленькая печь во дворе, кривая жёлтая оплавленная штука с проводом; он втыкает вилку — спираль краснеет и провисает. Рядом разобранный обычный тостер, сотни деталей ровными рядами.
 
@@ -134,7 +134,7 @@ It's in a museum now. It looks like something that's been left on the dashboard 
 There isn't one person alive who knows how to make a toaster. There never was. There were just an awful lot of people who each knew one little piece of it. And you're losing half of them a night.
 ```
 
-### 6:33 · Night twelve
+### 6:32 · Night twelve
 
 **На экране:** пульт почти тёмный, на стене скрученные провода — самодельная рация подключена к пульту, к каждой кнопке свой провод. Карта мира, приглушённые огоньки. Долина с деревней: чиновник с тетрадью идёт от дома к дому, у каждой двери ставит палочку; вода поднимается, люди ушли на гору. Рядом та же долина на экране компьютера: из десяти домов на карте светятся четыре.
 
@@ -221,7 +221,7 @@ You didn't do anything. You were just there.
 You don't say it on the air. You ask the woman what color the socks are.
 ```
 
-### 13:25 · Night twenty-eight
+### 13:24 · Night twenty-eight
 
 **На экране:** карта: тридцать огоньков, у каждого имя. Пульт: кнопка `LINE 1` тёмная. Подводный мир: в синей толще вертикально висят спящие кашалоты; звук уходит от одного кита кругами через весь океан, и на другом его краю кит поворачивается. Поверхность пуста: ни одного следа от винта.
 
@@ -239,7 +239,7 @@ Nobody says anything.
 Fifteen. Eight. Four.
 ```
 
-### 14:46 · Night thirty-three
+### 14:45 · Night thirty-three
 
 **На экране:** студия, одна лампа, та же, что в начале. На листке столбик чисел, последнее — `2`. Окно: ни одного огня, зато над чёрным городом Млечный Путь до самых крыш. Часы: `11:59:57`. Рука у выключателя микрофона. Табличка `ON AIR`. На пульте в темноте начинает мигать красная кнопка `LINE 1`. Палец нажимает. Обрыв.
 

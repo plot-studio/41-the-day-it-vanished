@@ -2,7 +2,7 @@
 
 **По-русски:** Тяжесть слабеет на один процент в день. День 1 — день 100
 
-**Длинный 28** · **Длина:** 16:22 · **Слов по-английски:** 2068 · **Факты проверены:** 2026-12-23
+**Длинный 28** · **Длина:** 16:23 · **Слов по-английски:** 2069 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -17,7 +17,7 @@
 | Спрос | тема «тяжесть слабеет» — 671 тыс. за 10 дней; соседняя «кислорода всё меньше» — 570 тыс. за 8 дней, замер 23.12.2026 |
 | Чем отличаемся | у всех — взлетающие машины; у нас тяжесть уходит через танцевальный класс для пожилых, а беда — воздух, который ничем не привязан |
 | Настоящие истории | танцор 1911 года, который в прыжке из окна «останавливался», и как он это объяснял |
-| Места для съёмки | танцевальный зал с зеркалом (главное), улица и пляж, грузовой самолёт с пустым салоном, взлётное поле |
+| Места для съёмки | танцевальный зал с зеркалом (главное), улица и пляж, старый пассажирский самолёт, где вынута половина кресел, взлётное поле |
 
 ## Суть по-русски
 
@@ -37,9 +37,9 @@
 
 **День 77.** Луна больше не наша.
 
-**День 85.** Последний класс — в пустом грузовом самолёте: это банка с воздухом.
+**День 85.** Последний класс — в старом пассажирском самолёте, где вынули половину кресел: это банка с воздухом.
 
-**День 94.** Вода закипает сама, рядом со льдом. На девяносто восьмой день закипает океан — белый, как шампанское.
+**День 94.** Лужа на полосе закипает сама, хотя она не горячее ладони. На девяносто восьмой день закипает океан — белый, как шампанское.
 
 **День 99.** Ты весишь полтора фунта — ровно столько, сколько потерял в первый день. И тяжесть всё ещё тебя держит, всем, что у неё осталось.
 
@@ -55,7 +55,7 @@
 
 ```text
 You weigh less than you did last night. It's about a pound and a half.
-It isn't you. It's gravity. It's one percent weaker than it was yesterday. It'll be one percent weaker again tomorrow, and the day after that. On the hundredth day, there won't be any. And on the day after that, I'm going to put it all back.
+It isn't you. It's gravity. It's down to ninety-nine percent. Tomorrow, it'll be ninety-eight. The day after that, it'll be ninety-seven. On the hundredth day, there won't be any. And on the day after that, I'm going to put it all back.
 So you've only got to get through a hundred days. What's going to be the trouble, do you think? Everybody says the same thing. They say that you'll float away. You won't. It's something else, and it gets here first. Take a guess.
 You used to be a dancer. That was thirty years ago, and you've got the knees to prove it. You go down the stairs sideways, like a crab. But every Tuesday, you climb up three floors, to a room with a mirror and a piano, because of Madame.
 Madame's eighty-four. She taught you when you were nine. She's got a hard chair, and a stick, and an old wooden metronome that sits on top of the piano. Tick, it goes. Tock. And she says what she's always said.
@@ -63,7 +63,7 @@ Madame's eighty-four. She taught you when you were nine. She's got a hard chair,
 You go up. It isn't very far. And you come down, and your knees tell the whole room about it.
 ```
 
-### 1:39 · Day ten
+### 1:38 · Day ten
 
 **На экране:** `DAY 10 · 90%`. Лестница: ботинки сбегают вниз прямо, замирают внизу, поворачивают и бегут обратно. Автобус отъезжает, на поручне качаются три забытые трости. Мужчина в шляпе с портфелем скачет вприпрыжку. Больничное окно изнутри: силуэт держится за штору и смотрит на свои тапки. Зал: девятнадцать спин у перекладины, прыжок — и чуть дольше в воздухе.
 
@@ -81,7 +81,7 @@ And up you all go. And you know this one. It's the jump that you had when you we
 Is it just you, or did that take a little bit longer?
 ```
 
-### 3:01 · The good part
+### 3:00 · The good part
 
 **На экране:** `DAY 40 · 60%`. Кухня: соседка в халате приподнимает холодильник одной рукой, заглядывает за него. Двор: девочка перелетает через живую изгородь. Стадион: мяч уходит за трибуны, ещё один, ещё. Двое несут пианино вверх по лестнице, болтая. Зал: руки Фрэнка у тебя на поясе, пол уходит вниз, в зеркале две седые головы под самой лампой.
 
@@ -99,7 +99,7 @@ He puts you down like you're made of glass.
 If you could stop it on one day, wouldn't it be this one?
 ```
 
-### 4:31 · Nobody told the pigeons
+### 4:30 · Nobody told the pigeons
 
 **На экране:** `DAY 45 · 55%`. Метроном крупно, стрелка возвращается нехотя; палка стучит по корпусу. Пляж: волна встаёт стеной, стоит, стоит — и мягко складывается. Капли на стекле с виноградину. Машина тормозит, тормозит и всё едет. Площадь: голуби взлетают, садятся, дерутся за крошку — всё с обычной скоростью. Камера медленно поднимается от голубей в небо, оно темнее, чем должно быть.
 
@@ -114,7 +114,7 @@ Did you catch that?
 The air's getting thinner.
 ```
 
-### 5:57 · It was never you
+### 5:56 · It was never you
 
 **На экране:** схема: Земля и слой воздуха, как глазурь; день за днём он становится выше и бледнее, как поднимающийся тесто-пирог, а у самой земли светлеет. Твоя кухня с чайником — вокруг неё вырастают горы: высокогорный городок с жестяными крышами, потом снег и флажки на верёвке, ветер. Кухня стоит на вершине. Зал: рядом с пианино баллон, на нём шёлковый шарф.
 
@@ -131,7 +131,7 @@ So nobody's ever been able to jump so high, and everybody needs to lie down. And
 "We breathe on the down," says Madame.
 ```
 
-### 7:34 · The ghost of a rose
+### 7:33 · The ghost of a rose
 
 **На экране:** `DAY 69`. Девятнадцать человек сидят на полу у зеркала, маска идёт из рук в руки. 1911 год: театр, свечи рампы, распахнутое окно в ночной сад; фигура, вся в лепестках, со спины бежит через сцену и взлетает — и время у окна замирает, лепесток висит рядом. Лица зрителей снизу, подсвеченные. Зал: Мадам смотрит на стрелку метронома, стрелка висит в верхней точке.
 
@@ -148,7 +148,7 @@ Madame doesn't laugh. She's looking at the metronome.
 "It's the down that ruins it," she says. "I've always thought so."
 ```
 
-### 9:08 · The Moon
+### 9:06 · The Moon
 
 **На экране:** `DAY 77 · 23%`. Крыши города ночью, на них люди в пальто и масках, лица вверх. Луна маленькая, вдвое меньше привычной. Девочка машет варежкой. Схема: петля орбиты раскрывается, Луна уходит по своей дуге вокруг Солнца. Зал: ты под потолком, вид сверху — пыль на крышке пианино, макушки, лицо Мадам, запрокинутое к тебе, губы считают.
 
@@ -164,40 +164,40 @@ Somebody's phone rings. It stops.
 "And down."
 ```
 
-### 10:29 · The freight plane
+### 10:28 · The old airliner
 
-**На экране:** `DAY 85 · 15%`. Поле аэродрома в сумерках, сотни самолётов рядами, все окна горят, в каждом кто-то машет. Воздух снаружи прозрачный и мёртвый, флаг-конус висит. Грузовой салон: пустая белая труба длиной с улицу, вдоль борта прикручена перекладина; пианино на ремнях, стул на ремнях, на стуле Мадам на ремне. Пилот в носках стоит у стены.
+**На экране:** `DAY 85 · 15%`. Поле аэродрома в сумерках, сотни самолётов рядами, все окна горят, в каждом кто-то машет. Воздух снаружи прозрачный и мёртвый, флаг-конус висит. Старый пассажирский салон: в передней половине кресла вынуты, вдоль ряда круглых окон прикручена перекладина, дальше обычные кресла; пианино на ремнях, стул на ремнях, на стуле Мадам на ремне. Пилот в носках стоит у стены.
 
 **Слышно:** гулко, как в колоколе; чужие голоса сквозь металл. Застёжка ремня. Тик. Все ждут. Так. пауза 7 с
 
 ```text
 By day eighty-five, nobody's outside. There isn't enough out there to breathe, not even with a tank.
 I've found everybody somewhere to sit. It took me all week. What you want is something with thick walls, that was made to keep the air in. So there are people in submarines. There are people in tunnels, with the ends sealed up. But the best thing is an airplane. That's all that an airplane is. It's a can of air, with wings on it. They're parked in rows, with their doors shut and their lights on, and everybody waves to everybody, out of the little windows.
-Madame's found you a freight plane. It came with a pilot. They've taken everything out of it, and they've bolted a bar along the wall, and it's the best floor that you've ever had.
+Madame's found you an old airliner. It came with a pilot. They've taken out half of the seats, and they've bolted a bar along the wall, and it's the best floor that you've ever had.
 She has the piano strapped down. She has the hard chair strapped down, and then she has herself strapped to the chair. She puts the metronome where she can see it.
 Tick.
 All of you look at it.
 Tock.
 ```
 
-### 11:53 · The line
+### 11:52 · The line
 
-**На экране:** небо на рассвете; тонкая светящаяся черта высоко-высоко, день за днём она ниже: над горами, над башнями, над крышами самолётов. `DAY 94 · 6%`. Лбы к стёклам. Лужа на бетоне бурлит, а по краю её ползёт ледяная корка. `DAY 98 · 2%`: берег за полосой, океан белеет от берега до горизонта, без звука, пена поднимается стеной света. Рука Мадам стучит палкой по полу.
+**На экране:** небо на рассвете; тонкая светящаяся черта высоко-высоко, день за днём она ниже: над горами, над башнями, над крышами самолётов. `DAY 94 · 6%`. Лбы к стёклам. Лужа на нагретом солнцем бетоне бурлит, рядом лежит термометр: `98 °F · 37 °C`. `DAY 98 · 2%`: берег за полосой, океан белеет от берега до горизонта, без звука, пена поднимается стеной света. Рука Мадам стучит палкой по полу.
 
 **Слышно:** внутри — дыхание на стекле. Снаружи ничего: кипит целый океан, и ни звука. Стук палки. пауза 9 с
 
 ```text
-There's a line up in the sky that pilots know about. It's about twelve miles up. Above that line, the air's so thin that water boils, all by itself. You don't need a stove. It'd boil in the palm of your hand.
-And every day, that line's been coming down.
+There's a line up in the sky that pilots know about. It used to be about twelve miles up. Above that line, the air's so thin that water boils, all by itself. You don't need a stove. It'd boil in the palm of your hand.
+And all this week, that line's been coming down.
 On day ninety-four, it gets to the ground.
-You're all at the windows, with your foreheads on the glass. There's a puddle out there, on the runway, and it's boiling. It isn't hot. There's ice on it. It's doing both.
+You're all at the windows, with your foreheads on the glass. There's a puddle out there, on the runway, and it's boiling. It isn't hot. It's only as warm as your hand.
 On day ninety-eight, it's the ocean. It doesn't look angry. It just goes white, all the way out to the edge of the world, like somebody's opened a bottle of champagne. You can't hear it. There's hardly anything left out there to carry the sound.
 It's the loveliest thing that you've ever seen. And you feel awful for thinking it.
 Nobody can move.
 "Shoes," says Madame.
 ```
 
-### 13:11 · A pound and a half
+### 13:12 · A pound and a half
 
 **На экране:** `DAY 99 · 1%`. Стрелка метронома плывёт в одну сторону, почти стоит. Ночной салон, люди лежат в креслах на ремнях, волосы чуть подняты. Две седые головы рядом, за окном звёзды. Ладонь лежит на груди, под ней ткань едва прижата. Перебивка: твоя лестница, все ступени снизу доверху, пустая.
 
@@ -224,7 +224,7 @@ You're nearly asleep before it says the other thing.
 
 ```text
 And in the morning, it's gone.
-You undo your seat belt, and nothing happens. You're just there. There are nineteen people in that plane, in their socks, and nobody's feet are on anything. Nobody's laughing. It's like being in a church.
+You undo your seat belt, and nothing happens. You're just there. There are nineteen dancers in that plane, in their socks, and nobody's feet are on anything. Nobody's laughing. It's like being in a church.
 The arm of the metronome goes over to one side. And it stays there.
 You've been listening to that thing since you were nine.
 You can't feel your knees. You keep on checking. You can't feel how old you are. Frank's got a hold of your sleeve. He isn't taking any chances.
@@ -250,7 +250,7 @@ So you go up. And you wait a little, up there.
 | Давление воздуха — вес столба над нами, около 14,7 фунта на квадратный дюйм; падает вместе с тяжестью | расчёт |
 | Самый высокий город — Ла-Ринконада, Перу, 5 100 м, около 30 тысяч жителей | Википедия, La Rinconada, Peru |
 | На вершине Эвереста давление — треть обычного | Википедия, Mount Everest |
-| Выше 18–19 км вода кипит при температуре тела: 0,0618 атмосферы | Википедия, Armstrong limit |
+| Выше 18–19 км вода кипит при температуре тела: 0,0618 атмосферы; пока тяжесть слабеет, эта черта сначала поднимается, около 83-го дня поворачивает вниз и на 94-й день приходит к земле | Википедия, Armstrong limit; расчёт |
 | На 98-й день давление 2 %: при нём вода кипит примерно при 17 °C (63 °F) | расчёт |
 | Если слабеет притяжение Земли, Луна к 50-му дню вдвое дальше, а около 77-го уходит совсем | расчёт орбиты |
 | Танцор 1911 года прославился прыжком через окно в конце балета «Видение розы»; на вопрос, как он это делает, отвечал: надо просто подняться и немного там задержаться | Википедия, Le Spectre de la rose; TIME |

@@ -2,7 +2,7 @@
 
 **По-русски:** Ты запер бункер на десять лет. На второй день в дверь постучали
 
-**Длинный 21** · **Длина:** 16:38 · **Слов по-английски:** 2096 · **Факты проверены:** 2026-12-23
+**Длинный 21** · **Длина:** 16:39 · **Слов по-английски:** 2097 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -160,7 +160,7 @@ And then it's year five, and it's ten past eleven, and it's wrong.
 It's quick. It's light. There are only three of them, like there were right at the start. You do your two, and nothing comes back. Whoever that is, they don't know the joke.
 It's the same the next day, and the day after that. It's always on time. It's very polite. And it isn't him.
 That goes on for five weeks.
-You've got a foot of steel, and four thousand cans, and a list on the wall with two hundred things that could go wrong. You sit there and you look at it. This isn't on there. You'd only ever packed for one.
+You've got a foot of steel, and two thousand cans left, and a list on the wall with two hundred things that could go wrong. You sit there and you look at it. This isn't on there. You'd only ever packed for one.
 Then it's a Monday. There's a long, long wait. And it comes. It's slow, and there's a little drag on the last one. Something's happened to him. It might be his hand. It might be his leg. And he's come back anyway.
 You do your two. You do them very gently.
 ```
@@ -215,7 +215,7 @@ The man with the hose is looking at you.
 "It's the first Wednesday of the month," he says. "They test it."
 ```
 
-### 14:25 · Ten past eleven
+### 14:26 · Ten past eleven
 
 **На экране:** ты поворачиваешься к своей двери: стали не видно, она вся в бумажках в сотню слоёв, у порога сугроб из них. Рука вытягивает самую нижнюю, выцветшую: дата, галочка `SIGNATURE REQUIRED`, строка `1 CAN OPENER`, сверху крупно `SORRY WE MISSED YOU`. По дорожке, чуть прихрамывая, идёт немолодой человек в голубой рубашке, на плече сумка, в руке коробочка со стёртыми углами. Останавливается. Смотрит на тебя, на распахнутую дверь. Поднимает руку. Пять ударов. Твои пальцы на стали. Два. Обрыв ровно на втором.
 

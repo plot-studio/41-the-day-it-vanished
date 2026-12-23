@@ -2,7 +2,7 @@
 
 **По-русски:** Йеллоустон взорвался, ты за тысячу миль. День 1 — день 365
 
-**Длинный 30** · **Длина:** 18:26 · **Слов по-английски:** 2357 · **Факты проверены:** 2026-12-23
+**Длинный 30** · **Длина:** 18:34 · **Слов по-английски:** 2376 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -31,9 +31,9 @@
 
 **Ночь.** Приезжают серые машины. «Что-нибудь открыто?» Ничего не открыто, но у тебя ключи. Двести человек в спортзале, у старого фермера только мешок картошки. Ты всё спрашивал, достаточно ли это далеко. Наоборот: это самое далёкое место, докуда они смогли доехать.
 
-**День 6.** На крыше двадцать пять тонн, к полуночи дождь — станет пятьдесят. Все берут лопаты и метлы. Успели за десять минут.
+**День 6.** На крыше двадцать пять тонн, она держит тридцать пять, а к полуночи дождь — станет пятьдесят. Все берут лопаты и метлы. Успели за десять минут.
 
-**День 20.** Учительница находит в кладовке банку чистящего порошка и садится на ведро от смеха: это тот же пепел, с прошлого раза. Ты девятнадцать лет чистил школу Йеллоустоном.
+**День 20.** Учительница находит в кладовке банку чистящего порошка и садится на ведро от смеха: это тот же пепел, с прошлого раза. Девятнадцать лет у тебя в кладовке стоял Йеллоустон.
 
 **Март.** Закаты невероятной красоты. Это и есть третье: дымка, которую не вымоет дождь, встала между тобой и солнцем.
 
@@ -61,11 +61,11 @@ It's 6:10 in the morning. You're a thousand miles away, and you haven't heard a 
 So is that far enough, do you think? A thousand miles?
 There are three things coming. There's a noise. There's something gray. And there's a third one, and nobody's even thought about it yet. Which one would you worry about? It isn't the lava. The lava pretty much stays where it is.
 You take care of a school. You've got the keys, and the boiler, and a broom. And every morning, before anybody gets there, you sweep the front steps.
-There's one girl who's always early, because her mom drives the first bus. Her name's June. She's six. She sits on the top step, and she tells you things.
+There's one girl who's always early, because her mom drives the first city bus of the day. Her name's June. She's six. She sits on the top step, and she tells you things.
 She's got new mittens. They're red. It's the end of November, and they've been promising snow since Friday. So she's been going to bed with her pajamas on inside out. That's how you get it to come.
 ```
 
-### 1:25 · The noise
+### 1:27 · The noise
 
 **На экране:** счётчик `0:00:03 … 0:00:00`. Стёкла дрожат, рябь в ведре с водой, голуби разом с крыши. 1883 год: берег острова, человек с журналом слушает море, в руке часы. Учительская: на экране серый столб, втрое выше белых чёрточек самолётов; бутерброды замерли в воздухе. Карта на столе, линейка, палец, `1,000 MI · 1,609 KM`.
 
@@ -82,7 +82,7 @@ You do what everybody does. You get out a map. It's fifteen hours away, in a car
 "They think that we might get a dusting," you say.
 ```
 
-### 2:42 · It isn't cold
+### 2:44 · It isn't cold
 
 **На экране:** `DAY 2 · 7:00 AM`. Фонарь не гаснет, небо цвета асфальта. В конусе света хлопья: медленные, сухие, ни одной искры. Крылечки вдоль улицы, дети в пижамах швами наружу, руки вверх. Красная рукавица крупно: серая хлопушка, рваный край, ничего не меняется — камера держит её семь секунд. Голый палец касается.
 
@@ -102,21 +102,21 @@ June takes off her other mitten. She puts one finger on it.
 "It isn't cold," she says.
 ```
 
-### 4:06 · A mountain
+### 4:07 · A mountain
 
 **На экране:** крупинка под увеличением: стеклянные осколки и пузырьки. Ступени: метла ведёт чистую полосу, за ней уже серо. Дворники скребут по стеклу, остаются дуги царапин. Шланг — и корка, как цемент. Искра на столбе, улица гаснет дом за домом. Соседи с фонариками на крыльцах, лица подняты к гаснущим окнам. Линейка в сером: `1 IN · 2.5 CM`.
 
 **Слышно:** скрежет дворников. Щелчок, и замолкает холодильник. Метла, метла, метла — и всё глуше. пауза 4 с
 
 ```text
-Snow's water. This is a mountain. It got blown up so hard that it turned to powder. It's rock, and it's glass, and it's never going to melt.
+Snow is water. This is a mountain. It got blown up so hard that it turned to powder. It's rock, and it's glass, and it's never going to melt.
 You get June inside. You tape up the windows. And then you go back out, and you do the steps, because that's your job. By the time that you get to the bottom, you can't see the top.
 It won't do anything that it's supposed to. You put the wipers on, and it scratches the glass. You turn the hose on it, and it sets like cement. It gets damp on a power line, and the whole street goes dark. You've been cleaning things up for nineteen years. You've finally met your match.
 It comes down for three days. When it stops, there's about an inch.
 It doesn't sound like much, does it?
 ```
 
-### 5:12 · As far as they could get
+### 5:14 · As far as they could get
 
 **На экране:** `DAY 2 · 11 PM`. Фары, как две свечи в муке. Машина без цвета, на стекле два чистых полукруга. Связка ключей. Спортзал: свет включается рядами, маты, бархатный занавес со сцены вместо одеял, кот в корзине для белья, альбом, половина индейки. Старый фермер у стены, мешок между ботинок. Карта из второй главы: к одной точке сходятся десятки серых ниток.
 
@@ -135,25 +135,25 @@ You're going around with the blankets, and you stop. You've been asking yourself
 It's as far as they could get.
 ```
 
-### 6:41 · Twenty-five tons
+### 6:43 · Twenty-five tons
 
-**На экране:** `DAY 6`. Оборот школьного меню, карандаш: `25 TONS → 50`. Ведро под каплей. Крыша ночью сверху: сорок фонариков в одну линию, за ними чистая чёрная полоса, с края течёт серая осыпь. У лестницы мелом: `40 MAX`. Полотенца на лицах, совок, метла. Часы `11:50`. Первая капля на тыльной стороне ладони — тёмная. Внизу у лестницы красная рукавица.
+**На экране:** `DAY 6`. Оборот школьного меню, карандаш: `ROOF: 35 TONS · NOW: 25 · RAIN: 50`. Ведро под каплей. Крыша ночью сверху: сорок фонариков в одну линию, за ними чистая чёрная полоса, с края течёт серая осыпь. У лестницы мелом: `40 MAX`. Полотенца на лицах, совок, метла. Часы `11:50`. Первая капля на тыльной стороне ладони — тёмная. Внизу у лестницы красная рукавица.
 
 **Слышно:** скребки в такт, дыхание через ткань, осыпь за край — долгое «ш-ш-ш». Всё стихает. Кап. пауза 6 с
 
 ```text
 So, about that inch. Your gym's got a flat roof. You do the math, on the back of a lunch menu. It comes to twenty-five tons.
-It'll hold twenty-five. But this stuff soaks up water like a sponge. If it rains, it's fifty. And it's a very old roof. There's been a bucket under it since 1983. There are two hundred people asleep down there. Would you risk it?
+It'll hold thirty-five. But this stuff soaks up water like a sponge. If it rains, it's fifty. And it's a very old roof. There's been a bucket under it since 1983. There are two hundred people asleep down there. Would you risk it?
 They say that the rain's going to get here at midnight.
-You've got eleven snow shovels, and your broom. And you don't even have to ask. The whole gym gets up. There's a dentist with a dustpan. There are the lunch ladies, with dish towels tied over their faces.
+You've got eleven snow shovels, and your broom. And you don't even have to ask. The whole gym gets up. You only let them up the ladder forty at a time. You've done that math, too. There's a dentist with a dustpan. There are the lunch ladies, with dish towels tied over their faces.
 You can't see your own feet. So you all get in a line, from one side to the other, and you walk, and you push.
 The last of it goes over the edge at ten minutes to midnight.
-Everybody sits down, right where they are. Nobody says a word. And then you feel something on the back of your hand.
+Everybody sits down, right where they are. And then you feel something on the back of your hand.
 June's supposed to be asleep. She's at the bottom of the ladder, with her mitten out.
 "It's got sand in it," she says.
 ```
 
-### 8:15 · Under the sink
+### 8:22 · Under the sink
 
 **На экране:** `DAY 20`. Кладовка, лампочка на шнуре, ведро, на верхней полке старая жестяная банка без названия, дырочки в крышке. Разрез земли: трава, чернозём, белая полоса, снова чернозём. Сто лет назад: карьер, лопаты, вагонетка, строй банок. Улица: мешки вдоль бордюра, десять метел в ряд, из-под серого проступает разметка. Календарь: `10 WEEKS`, потом `11`.
 
@@ -164,20 +164,20 @@ On day twenty, the science teacher goes into your closet, looking for a mop.
 There's an old can on the top shelf. It's for scrubbing sinks. It's been there longer than you have. She picks it up, and she turns it around, and she starts to laugh. She has to sit down on a bucket.
 This isn't the first time, she says. Six hundred and thirty thousand years ago, it came down on Kansas, and Nebraska, and Iowa. It's still there. It's a white stripe, under the fields.
 And about a hundred years ago, somebody found out that it was wonderful for scrubbing pots. So they dug it up, and they put it in cans. They even put it in toothpaste.
-You've been cleaning this school with Yellowstone for nineteen years.
+You've had Yellowstone in your closet for nineteen years.
 And it's a lot less scary after that. It's only dirt. You know about dirt.
 In 1980, there was a city in Washington State that had to do the same thing. It took them ten weeks.
 It takes you eleven. You would've liked to beat them.
 ```
 
-### 9:36 · Putting out the sunset
+### 9:42 · Putting out the sunset
 
-**На экране:** январь: серый снег, рукавица, в ней тёмная лужица и щепотка крупинок. Вечер, вся улица на ступенях, лица в красном свете: малиновое, лиловое, зелёный край. 1883 год: конная пожарная повозка летит прямо в закат, встаёт на холме, пожарные опускают шланг. Камера уходит вверх: облака, выше облаков, чёрное небо и тонкая молочная плёнка вокруг всей Земли. Полдень: двор, у метлы почти нет тени.
+**На экране:** конец февраля: серый снег, рукавица, в ней тёмная лужица и щепотка крупинок. Вечер, вся улица на ступенях, лица в красном свете: малиновое, лиловое, зелёный край. 1883 год: конная пожарная повозка летит прямо в закат, встаёт на холме, пожарные опускают шланг. Камера уходит вверх: облака, выше облаков, чёрное небо и тонкая молочная плёнка вокруг всей Земли. Полдень: двор, у метлы почти нет тени.
 
 **Слышно:** пожарный колокол, копыта, потом только ветер. На самом верху — ничего, и в нём один тонкий высокий тон. пауза 6 с
 
 ```text
-It does snow, finally, in January. June's out there with her hand up before you've found your boots.
+It does snow, finally, at the end of February. June's out there with her hand up before you've found your boots.
 It's gray, too. It melts, all right. But then she shows you what it's left behind, in the middle of her mitten. It looks like what you get out of a pencil sharpener.
 But the streets are clean, and the school's open. That's two, you think. That's got to be the worst of it.
 And have you seen the sunsets? They're red, and they're purple, and there's even some green in there. Everybody comes out onto the steps to watch. In 1883, after that one in Indonesia, the sky over Poughkeepsie, New York, went so red that they sent out the fire engines. They were trying to put out the sunset.
@@ -188,7 +188,7 @@ You can't hear it. You can't sweep it up.
 It's March. It's the middle of the day, and you've hardly got a shadow.
 ```
 
-### 11:09 · The fifty-yard line
+### 11:17 · The fifty-yard line
 
 **На экране:** `DAY 166`. На проводах птицы с поднятыми плечами. Поле, ни одного ростка. Бензоколонка на цепочке, велосипеды вдоль дороги. Фермер встаёт с мата. Кухни, одна за другой: руки достают из-под раковины проросшие картофелины. Город сверху: крыши, дворы, парковка — и одно ровное поле с белыми линиями. Вечер пятницы: прожекторы, полные трибуны, трактор у середины. Тренер со спины, свисток на шнурке, рука опускает картофелину в борозду.
 
@@ -205,7 +205,7 @@ They plow up the football field on a Friday night. They put the lights on. Someb
 The coach does the first row himself. He doesn't want to talk about it.
 ```
 
-### 12:45 · The seventh of June
+### 12:53 · The seventh of June
 
 **На экране:** `DAY 192 · JUNE 9 · 38 °F · 3 °C`. 1816 год: дорога в Коннектикуте, снег на цветущей ветке, часовщик достаёт из кармана рукавицы. Дом у озера, ливень, свеча, большая тень на стене. Лица, поднятые к мутному небу.  Верхняя ступень, торт, семь свечей, пар от дыхания, дырка на большом пальце красной рукавицы.
 
@@ -221,7 +221,7 @@ There isn't going to be a summer, this year.
 So she's the only June that you get.
 ```
 
-### 14:15 · The Fourth of July
+### 14:22 · The Fourth of July
 
 **На экране:** `DAY 217 · JULY 4 · 33 °F · 1 °C`. Зелёные ряды в белом свете прожекторов, столбик ползёт к нулю. Маты и занавес кончаются у десятиярдовой линии, дальше голо. Дорога, фонарики, люди с охапками. ГЛАВНЫЙ КАДР, сверху: всё поле от ворот до ворот под лоскутными одеялами. Девочка идёт вдоль бровки и подтыкает край. Утро: иней на лоскутах, рука отгибает угол — зелёное.
 
@@ -240,7 +240,7 @@ In the morning, there's ice on the quilts. You turn back one of the corners.
 It's green.
 ```
 
-### 15:48 · That'll do
+### 15:55 · That'll do
 
 **На экране:** `DAY 290`. Весь город вдоль бровки, шапки, пар. Колени в земле, рука уходит по запястье, по локоть. Картофелина на рукаве, лицо фермера против света. Рёв, птицы с трибун. Ящики, ящики; девочка с мелом у стены, палочки пятёрками. Камера вверх: соседний город, следующий, ещё один, и в каждом загораются прожекторы над одним ровным полем.
 
@@ -256,7 +256,7 @@ There are forty thousand of them. You know that, because June counted. It isn't 
 It's got a football field.
 ```
 
-### 16:55 · Day 365
+### 17:03 · Day 365
 
 **На экране:** `DAY 365 · 7:00 AM`. Фонарь гаснет сам: светает. Клумба в разрезе, серая полоска, сверху трава. Одиннадцать ступеней, метла. Красные рукавицы малы, большой палец снаружи. В воздухе хлопья: падают легче, с искрой. Улица замирает, никто не поднимает рук. Палец крупно: белая звёздочка, шесть лучей, край становится водой, капля. Девочка поднимает глаза прямо в камеру. Обрыв.
 
@@ -285,7 +285,7 @@ You don't have to wait very long.
 | Большое извержение предупреждает о себе за дни и недели: рой землетрясений, подъём земли | USGS, обсерватория Йеллоустона |
 | На таком расстоянии выпадают сантиметры: Миннеаполис и Де-Мойн; у восточного берега — миллиметры | USGS, модель 2014 года |
 | Пепел — это камень и стекло, царапает, не растворяется в воде, мокрый проводит ток | USGS |
-| Дюйм пепла на крыше 930 м²: около 23 т сухим и до 46 т мокрым — 25 и 50 американских тонн | расчёт: 1 000–2 000 кг/м³ |
+| Дюйм пепла на крыше 930 м²: около 23 т сухим и до 46 т мокрым — 25 и 50 американских тонн; сорок человек — ещё около трёх | расчёт: 1 000–2 000 кг/м³ |
 | Пепел прошлых извержений Йеллоустона лежит белым слоем в Канзасе, Небраске и Айове | USGS, Geolex: Lava Creek B ash |
 | Этот пепел добывали в Канзасе и продавали как чистящий порошок, добавляли в зубную пасту | Геологическая служба Канзаса, бюллетень 96, 1952 |
 | Якима, 1980 год: улицы очищали десять недель | USGS |

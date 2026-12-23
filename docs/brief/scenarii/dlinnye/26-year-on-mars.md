@@ -2,7 +2,7 @@
 
 **По-русски:** Год на Марсе. День 1 — день 669
 
-**Длинный 26** · **Длина:** 16:57 · **Слов по-английски:** 2122 · **Факты проверены:** 2026-12-23
+**Длинный 26** · **Длина:** 16:57 · **Слов по-английски:** 2121 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -183,7 +183,7 @@ It's Theo. He's lost a tooth.
 **Слышно:** шорох пыли, как мука по фольге. Далёкая старая мелодия без слов, своя, записанная заново, — и тишина после неё. пауза 8 с
 
 ```text
-It's very quiet at the table, for a few days. The commander's taking it personally.
+It's very quiet at the table, for a while. The commander's taking it personally.
 And then, on day three hundred and fifty, somebody turns off the sky.
 It's dust. It's as fine as flour, and it goes all the way around the planet, and it can stay up there for weeks. You can't see your own hand at noon. And everything you've got runs on sunshine. So you turn off the heat in the hallway. You turn off the oven. You get one message home a week.
 You aren't the first. There was a little robot here, about as big as a golf cart. It was only built to last for ninety days, and it kept going for fourteen years. And then, in 2018, a storm like this one came over it, and it stopped answering.
@@ -238,7 +238,7 @@ And you'd have to come back, wouldn't you? If you ever wanted the other half.
 
 ```text
 And then it's the last day. It's like all of the other ones, only with bags.
-The pilot reads the list out loud, one more time, from the top. There are more than four hundred guesses on it. There's only one with a circle around it, and it's got a line through it, too.
+The pilot reads the list out loud, one more time, from the top. There are more than three hundred guesses on it. There's only one with a circle around it, and it's got a line through it, too.
 The Earth went by a month ago. It was four and a half minutes away. You could almost have had a conversation.
 You've been here for six hundred and sixty-nine days. At home, it's been six hundred and eighty-seven. It's those minutes. They add up. Theo's had eighteen more bedtimes than you have.
 You put the chairs up on the table, like it's a diner. You turn off the lights. You're the last one out. You shut the door behind you, and you stand there for a second, on a planet with nobody on it.

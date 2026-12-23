@@ -2,7 +2,7 @@
 
 **По-русски:** Одиннадцать дней без сна. Час 1 — час 264
 
-**Длинный 27** · **Длина:** 16:39 · **Слов по-английски:** 2064 · **Факты проверены:** 2026-12-23
+**Длинный 27** · **Длина:** 16:35 · **Слов по-английски:** 2055 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -50,7 +50,7 @@
 7. Кактус на подоконнике — папоротник. Во время истории про медузу.
 8. На часах пропала цифра 7. Во время истории про мальчика, который отнимал по семь.
 9. Дверь была справа от окна — стала слева. Между восьмым и десятым днём.
-10. Кровать: у дальней стены, каждый день на фут ближе, в конце касается стула.
+10. Кровать: у дальней стены, каждый день на два фута ближе, в конце касается стула.
 11. Голос: каждая глава на треть полутона ниже прошлой, всего около четырёх полутонов; темп на полпроцента медленнее. Первая фраза сохраняется отдельно, как записана.
 
 ## Сценарий
@@ -59,7 +59,7 @@
 
 **На экране:** глаза открываются: белый потолок, утренний свет. Ты садишься. Медленный обход комнаты взглядом, каждая вещь по три секунды: стол, красная кружка, миска мандаринов, картина с парусником, часы, кактус на подоконнике, окно с улицей и домом в четыре этажа, дверь справа от окна, у дальней стены кровать с отогнутым уголком. Стул напротив отодвигает врач: седой пучок, очки на шнурке, жёлтый карандаш в левой руке.
 
-**Слышно:** чистый голос, ближе обычного. Птица за окном, часы тикают, холодильник. Карандаш по бумаге. пауза 3 с
+**Слышно:** чистый голос, ближе обычного. Птица за окном, часы тикают, где-то в стене вода по трубам. Карандаш по бумаге. пауза 3 с
 
 ```text
 You just woke up. You're not going to do that again for eleven days.
@@ -77,22 +77,22 @@ You signed up for this. They're paying you two thousand dollars. And every morni
 
 **На экране:** вечер переходит в ночь одним кадром через окно: в доме напротив гаснут окна, этаж за этажом. Твои руки на столе, красная кружка. Полоска света под дверью, тень швабры проплывает. Кровать в лунном свете, уже чуть ближе, чем утром. Часы показывают три.
 
-**Слышно:** город стихает слоями: машины, голоса, лифт. Остаётся холодильник: он бормочет, вздыхает, замолкает. пауза 5 с
+**Слышно:** город стихает слоями: машины, голоса, лифт. Остаются часы: тик, тик, всё громче. пауза 5 с
 
 ```text
 It's midnight. And you do feel fine.
 They've tested people at this hour, though. If you've been up for seventeen hours, you're about as sharp as you'd be after a couple of drinks. By tomorrow morning, you wouldn't be allowed to drive a car. And you'd tell the policeman that you felt fine.
 Across the street, the windows go out, one at a time.
-Have you ever been the only one up? It's nice, for about an hour. You're getting away with something. And then it's three o'clock, and there's nobody in the entire city but you, and a man with a mop. The refrigerator's got a lot to say.
+Have you ever been the only one up? It's nice, for about an hour. You're getting away with something. And then it's three o'clock, and there's nobody in the entire city but you, and a man with a mop. The clock's got a lot to say.
 You look over at the bed.
 It isn't doing anything. It's just lying there.
 ```
 
-### 2:24 · Hour forty
+### 2:24 · Hour twenty-seven
 
-**На экране:** `HOUR 40`. Стол, кружка в твоей руке, пар. Веко сверху медленно опускается на кадр — нет, поднялось. На слове «that you'd» экран гаснет полностью. Три секунды черноты. Свет: всё как было, рука держит синюю кружку. Шоссе из-за руля: белая разметка летит, черта поля со столбами-воротами. Врач садится, карандаш в левой руке.
+**На экране:** `HOUR 27`. Стол, кружка в твоей руке, пар. Веко сверху медленно опускается на кадр — нет, поднялось. На слове «that you'd» экран гаснет полностью. Три секунды черноты. Свет: всё как было, рука держит синюю кружку. Шоссе из-за руля: белая разметка летит, черта поля со столбами-воротами. Врач садится, карандаш в левой руке.
 
-**Слышно:** голос обрывается вместе со светом, даже холодильник молчит. Потом всё включается с полуслова. Шины по стыкам. пауза 7 с
+**Слышно:** голос обрывается вместе со светом, даже часы молчат. Потом всё включается с полуслова. Шины по стыкам. пауза 7 с
 
 ```text
 On day two, you find out about the holes.
@@ -109,16 +109,16 @@ You look around, and you tell her. You take a sip out of your mug, to show her h
 
 ### 3:42 · Hour sixty-five
 
-**На экране:** `HOUR 65`. Крупно и слишком ярко: мыло, луч, пылинки, кожура мандарина рвётся, брызги в свете. Камера уходит в окно: дождь, дом в четыре этажа, прохожий с портфелем. Возвращается — в миске лимоны, твоя рука лежит рядом. Стены уже цвета сливочного масла с зеленью. Тостер, перед ним сложенные руки, будто идут переговоры.
+**На экране:** `HOUR 65`. Крупно и слишком ярко: ладони, луч, пылинки, кожура мандарина рвётся, брызги в свете. Камера уходит в окно: дождь, дом в четыре этажа, прохожий с портфелем. Возвращается — в миске лимоны, твоя рука лежит рядом. Стены уже цвета сливочного масла с зеленью. Кактус крупно, перед ним сложенные руки, будто идут переговоры.
 
 **Слышно:** звуки преувеличены: капля, шаги этажом ниже, яйцо о край сковороды. Кожура рвётся сочно. пауза 4 с
 
 ```text
 Day three smells terrible.
-That's a real thing. It's all too strong. The soap's too strong. Somebody's frying an egg, two floors down, and you'd like to call the police. There was a boy who really did this, back in 1964, and he had it, too. The only thing that helped him was oranges and tangerines. That's what the bowl's for.
+That's a real thing. It's all too strong. The soap on your hands is too strong. Somebody's frying an egg, two floors down, and you'd like to call the police. There was a boy who really did this, back in 1964, and he had it, too. The only thing that helped him was oranges and tangerines. That's what the bowl's for.
 So you peel one, and you sit by the window for a while. It does help.
-You aren't very nice, by the way. Nobody's told you yet. The doctor said good morning, and you said, "Is it?" You've had a disagreement with the toaster. You still think that you were right.
-The nights are the worst. There's a stretch between about three and six, when your whole body thinks that somebody's made a mistake. You walk up and down. It's nine steps to the wall. Then it's nine steps back. You've read the back of the soap. You've read it in French.
+You aren't very nice, by the way. Nobody's told you yet. The doctor said good morning, and you said, "Is it?" You've had a disagreement with the cactus. You still think that you were right.
+The nights are the worst. There's a stretch between about three and six, when your whole body thinks that somebody's made a mistake. You walk up and down. It's nine steps to the wall. Then it's nine steps back. You've counted the tangerines. You've counted them in French.
 How are you doing? How many have you got so far?
 If it's none, don't worry. That's interesting.
 ```
@@ -139,11 +139,11 @@ He made it to two hundred and one hours. Then he went home, and he went to bed. 
 Did you just look at the clock?
 ```
 
-### 6:38 · Day five
+### 6:39 · Day five
 
-**На экране:** `HOUR 100`. Врач записывает левой рукой, поднимается, выходит; дверь справа закрывается. Очень долгий кадр на двери, матовое стекло, силуэты проходят. Входит халат, рука ставит чашку — правая; тёмная стрижка, очков нет, жёлтый карандаш тот же. Камера не задерживается: взгляд на кофе, на пар, на свои руки. Кровать на заднем плане уже посреди комнаты.
+**На экране:** `HOUR 100`. Врач записывает левой рукой, поднимается, выходит; дверь справа закрывается. Очень долгий кадр на двери, матовое стекло, силуэты проходят. Входит халат, рука ставит бумажный стаканчик — правая; тёмная стрижка, очков нет, жёлтый карандаш тот же. Камера не задерживается: взгляд на кофе, на пар, на свои руки. Кровать на заднем плане уже посреди комнаты.
 
-**Слышно:** каблуки уходят по коридору, автомат жужжит, каблуки возвращаются — чуть другим шагом. Фарфор о стол. пауза 6 с
+**Слышно:** каблуки уходят по коридору, автомат жужжит, каблуки возвращаются — чуть другим шагом. Картон о стол. пауза 6 с
 
 ```text
 On day five, the words start to go. You know exactly what you want to say, and you reach up for it, and it isn't on the shelf.
@@ -152,7 +152,7 @@ It takes you a second.
 She looks at you. She puts down her pencil. "I'm going to get a coffee," she says. "Do you want one?"
 "Please," you say.
 The door closes. You listen to her going down the hall. You look at the back of the door. It's a good door. You've gotten very fond of it.
-And then it opens, and there's your coffee.
+And then it opens, and there's a paper cup.
 "Careful," says the doctor. "It's hot." She sits down across from you, and she picks up her pencil. "Now, then. Where were we?"
 "What's in the room," you say.
 "What's in the room?" says the doctor.
@@ -184,22 +184,21 @@ You call him Walter. He looks like one. And he never asks you what's in the room
 **Слышно:** подводный гул, медленные мягкие хлопки: раз… раз… раз. Они похожи на дыхание спящего. пауза 6 с
 
 ```text
-Why do we even do it? You've got plenty of time to think about that.
-It's a silly way to run an animal. You lie down in the dark, for a third of your life, and you're no use to anybody. If something wanted to eat you, that'd be the time.
-But everything does it. Dogs do, and fish do, and flies do. In 2017, some people in California stayed up all night, to watch a jellyfish. A jellyfish doesn't have a brain. There's nobody in there to get tired. And every night, it slowed down, and it went quiet, just like you would. So they squirted water at it, to keep it up. And the next day, it could hardly be bothered.
+Why do we even do it? You've got plenty of time to think about that. You've asked Walter, through the glass. He thought about it, and he shrugged.
+And everything does it. Dogs do, and fish do, and flies do. In 2017, some people in California stayed up all night, to watch a jellyfish. A jellyfish doesn't have a brain. There's nobody in there to get tired. And every night, it slowed down, and it went quiet, just like you would. So they squirted water at it, to keep it up. And the next day, it could hardly be bothered.
 So it isn't your brain that wants to go to bed. It's older than that. It's older than brains are. It's one of the oldest things that anything alive has ever wanted.
 And nobody's completely sure what it's for. They only know what happens if you take it away.
 Are you still counting?
 ```
 
-### 10:35 · Take away seven
+### 10:27 · Take away seven
 
-**На экране:** `HOUR 210`. 1964 год: комната подростка, плакат с кометой, двое друзей с тетрадкой; зал с автоматом для пинбола, шарик, вспышки ламп, рука мальчика спокойная, рука врача дёргается. Стол, врач напротив, губы мальчика считают; цифры повисают в воздухе: 93, 86, 79, 72, 65 — и пустое место. Возврат: твоя комната, дверь теперь слева от окна; на часах вместо семёрки гладкое место.
+**На экране:** `HOUR 195`. 1964 год: комната подростка, плакат с кометой, двое друзей с тетрадкой; зал с автоматом для пинбола, шарик, вспышки ламп, рука мальчика спокойная, рука врача дёргается. Стол, врач напротив, губы мальчика считают; цифры повисают в воздухе: 93, 86, 79, 72, 65 — и пустое место. Возврат: твоя комната, дверь теперь слева от окна; на часах вместо семёрки гладкое место.
 
 **Слышно:** пинбол звенит, публика в три человека. Потом сухой стук метронома на каждое число — и он не бьёт в шестой раз. пауза 7 с
 
 ```text
-The boy was seventeen. He did it at home, in San Diego, with a couple of friends to keep him up. And he went the whole way. He did two hundred and sixty-four hours.
+On the ninth day, you ask the doctor about that boy. He was seventeen, she says. He did it at home, in San Diego, with a couple of friends to keep him up. And he went the whole way. He did two hundred and sixty-four hours.
 On the tenth day, a famous sleep doctor played him at pinball. And the boy won. The doctor told that story for years. There you are, he said. The kid's fine.
 On the eleventh day, somebody else sat him down. They asked him to start at a hundred, and take away seven, and keep on going.
 Ninety-three, he said. Eighty-six. Seventy-nine. Seventy-two. Sixty-five.
@@ -210,11 +209,11 @@ So which one of them was right? Was it the pinball, or was it the sevens? They b
 And when he was a lot older, there were years when he couldn't sleep at all. He said that it was payback.
 ```
 
-### 12:00 · Hour two hundred and sixty-four
+### 11:57 · Hour two hundred and sixty-four
 
 **На экране:** последнее утро. Обход комнаты взглядом — тот же путь и та же скорость, что в первой главе, кадр в кадр: стол, синяя кружка, лимоны, парусник вправо, часы без семёрки, папоротник, окно с пятиэтажным домом, дверь слева, зелёные стены. Кровать касается твоего стула, уголок отогнут. Врач номер два пишет правой рукой.
 
-**Слышно:** та же птица, те же часы, тот же холодильник, что в первой главе. Карандаш. Очень медленное дыхание. пауза 6 с
+**Слышно:** та же птица, те же часы, та же вода по трубам, что в первой главе. Карандаш. Очень медленное дыхание. пауза 6 с
 
 ```text
 It's the last morning. The sun's coming up. You can't feel your face.
@@ -233,7 +232,7 @@ She writes it all down.
 "I feel fine," you say.
 ```
 
-### 13:14 · Count them
+### 13:10 · Count them
 
 **На экране:** щелчок — и каждая вещь по очереди: слева первый день, справа одиннадцатый, вспышкой, в ритме голоса. Красная — синяя. Мандарины — лимоны. Влево — вправо. Кактус — папоротник. Циферблаты. Дверь. Стены: ускоренная съёмка, цвет ползёт. Кровать: одиннадцать положений разом, как следы. Дом напротив: четыре этажа, над крышей пустое небо — ровно там, где горело окно.
 
@@ -248,14 +247,14 @@ The cactus is a fern.
 There isn't a seven on the clock.
 The door used to be over there.
 And the walls were white. Look at them. They've been getting greener ever since you sat down, a tiny bit at a time, and you watched them do it.
-The bed was all the way across the room. It's been coming about a foot closer, every night. It's touching your chair.
+The bed was all the way across the room. It's been coming about two feet closer, every night. It's touching your chair.
 And you remember Walter? He was on the top floor. He lived on the fifth.
 That building's only got four.
 ```
 
-### 14:14 · The other doctor
+### 14:11 · The other doctor
 
-**На экране:** врач выходит — повтор кадра пятого дня, теперь медленно; входит другая. Обе рядом, пополам: пучок и стрижка, левая рука и правая. 1998 год, дорожка между деревьями: человек с картой, прохожий показывает рукой, между ними двое проносят дверь; дверь ушла — с картой стоит другой. Прохожий продолжает показывать. Твои руки, чашка.
+**На экране:** врач выходит — повтор кадра пятого дня, теперь медленно; входит другая. Обе рядом, пополам: пучок и стрижка, левая рука и правая. 1998 год, дорожка между деревьями: человек с картой, прохожий показывает рукой, между ними двое проносят дверь; дверь ушла — с картой стоит другой. Прохожий продолжает показывать. Твои руки, бумажный стаканчик.
 
 **Слышно:** шаги по коридору — те самые, второй раз слышно, что они другие. Листья, велосипед, «налево и до конца». пауза 6 с
 
@@ -270,7 +269,7 @@ You had one room. You had sixteen minutes, and a good night's sleep.
 If you got four, that's very good. If you got all ten, I don't believe you.
 ```
 
-### 16:01 · Eleven
+### 15:57 · Eleven
 
 **На экране:** пустая комната, утренний свет, никого. Камера медленно подходит к столу; на нём старый радиоприёмник, которого раньше в кадре не было видно, шкала светится. На словах «It's me» — только шкала. Первая фраза: на секунду возвращается самый первый кадр, белый потолок. Чернота. Последняя фраза — в полной темноте.
 

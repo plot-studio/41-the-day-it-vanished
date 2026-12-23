@@ -23,7 +23,7 @@
 
 Ты зашёл в маленький музей, чтобы переждать дождь. Сторож спит за газетой. В глубине коридор и тринадцать дверей: за первой — вчера, за второй — десять дней назад, дальше сто, тысяча… Каждая уводит в десять раз дальше. На стене просьба: ничего не трогать и ничего после себя не оставлять. За одной из дверей нет воздуха. За какой?
 
-**Двери 1–5.** Вчерашний ты мокнешь на остановке без зонта. Сентябрь. 2024 год. А за пятой — 1999-й: ты звонишь домой из автомата, и трубку берёт мама, которая моложе тебя. «Ошиблись номером», — говорит она кому-то маленькому.
+**Двери 1–5.** Вчерашний ты мокнешь на остановке без зонта. Сто дней назад погода другая, и на неё тоже все жалуются. 2024 год. А за пятой — 1999-й: ты звонишь домой из автомата, и трубку берёт мама, она моложе тебя. «Ошиблись номером», — говорит она кому-то маленькому.
 
 **Дверь 6, 1753 год.** В Лондоне мужчина с зонтом один на весь город, и извозчики швыряют в него мусор. Тебе тоже достаётся.
 
@@ -65,7 +65,7 @@ You open the first door.
 
 ### 0:58 · Yesterday
 
-**На экране:** через дверной проём — та же улица, тот же дождь. На остановке человек в твоём пальто, со спины, без зонта, насквозь мокрый. Дверь закрывается, открывается следующая: осень, жара, вентилятор в окне. Ещё одна: телевизор в витрине, счёт матча. Каждая дверь — один взмах, без склеек.
+**На экране:** через дверной проём — та же улица, тот же дождь. На остановке человек в твоём пальто, со спины, без зонта, насквозь мокрый. Дверь закрывается, открывается следующая: погода другая, лица такие же недовольные. Ещё одна: телевизор в витрине, счёт матча. Каждая дверь — один взмах, без склеек.
 
 **Слышно:** дождь то есть, то нет, как радио, у которого крутят ручку. Щелчок, щелчок, щелчок.
 
@@ -75,7 +75,7 @@ You look awful from behind. Everybody does.
 You don't have an umbrella. You remember this. You got soaked, and that's why you bought one this morning. You could go over there and hold it over yourself. But nobody did that. You'd have remembered.
 So that's how it works. You can't change anything back here. Whatever you do, it's already been done.
 Door two, ten days. There's a message on your phone that you're going to answer badly.
-Door three, a hundred days. It's September, and everybody's complaining about the heat.
+Door three, a hundred days. It's different weather, and everybody's complaining about that, too.
 Door four, a thousand days. It's 2024. You know who wins every single game. You could be rich by Sunday, if you could only remember one of the scores.
 ```
 
@@ -89,7 +89,7 @@ Door four, a thousand days. It's 2024. You know who wins every single game. You 
 Door five. Ten thousand days. That's twenty-seven years, so it's 1999.
 If you're any younger than that, you don't exist yet. Try not to think about it.
 There's a phone booth on the corner. Everyone's worried that the computers are all going to stop at New Year's. And there's one number from back then that you still know by heart.
-You put in a quarter. It rings.
+You put in thirty-five cents. It rings.
 "Hello?"
 It's your mother. She's younger than you are.
 You had something to say. You've had it ready for years. You can't find it.
@@ -111,7 +111,7 @@ So you put up your umbrella. And the whole street stops, and turns around, and l
 A man doesn't carry one of those here. It just isn't done. There's exactly one who does. His name's Jonas Hanway. The cab drivers can't stand him, because when it rains, that's when they make their money. So they yell at him, and they throw garbage. He carried that umbrella for thirty years anyway.
 They throw some at you.
 Could you live here? You could talk to them, more or less. The food's brown, but it's food. That isn't the trouble.
-The trouble's that somebody's coughing. There's smallpox in this city. It takes four hundred thousand people a year in Europe, and there's nothing that anyone can do. And you've never had a shot for it. Hardly anybody your age has. By the time you were born, it was gone.
+The trouble's that somebody's coughing. There's smallpox in this city. It takes four hundred thousand people a year in Europe, and nobody's got a cure. And you've never had a shot for it. Hardly anybody your age has. By the time you were born, it was gone.
 So how long would you last behind door six? Until the next person sneezes on you.
 You hold your breath, and you back out slowly.
 ```
@@ -165,7 +165,7 @@ Then he moves over, and he pats the log.
 You could last a winter here. It'd be up to him.
 ```
 
-### 8:56 · A billion days
+### 8:55 · A billion days
 
 **На экране:** жёлтая саванна, вечер. По грудь тебе — маленькие фигуры со спины; одна бьёт камнем о камень, летят искры. В траве за ними две вертикальные полоски — не трава. Рука кладёт на ладонь обломок челюсти с зубами; на той же ладони крошки бутерброда. Солнце касается горизонта — дверь захлопывается сама.
 
@@ -179,7 +179,7 @@ And there's a cat watching you, with teeth like bread knives.
 So how long have you got? You're slow. You're loud. You smell like cheese. You've got until it gets dark.
 ```
 
-### 9:49 · Ten billion days
+### 9:48 · Ten billion days
 
 **На экране:** светлая степь, редкие деревья. Холм посреди кадра поднимает голову — это зверь ростом с двухэтажный дом, с длинной шеей и без рога. Ты проходишь у него почти под животом, не закрывая зонта. Он тянется губой к верхушке дерева. До горизонта — ни дыма, ни тропы.
 
@@ -193,9 +193,9 @@ There's fruit. It's warm. You might last a year. But you'd start talking to the 
 And it's all right. I know what you're waiting for. Everybody is. They must be behind the next door.
 ```
 
-### 10:52 · Door twelve
+### 10:51 · Door twelve
 
-**На экране:** дверь открывается на пустой берег реки: красная глина, папоротники, ни цветка, ни птицы. Табличка-лента времени разматывается вдоль коридора между дверями 11 и 12: на ней мелькают все динозавры разом и заканчиваются, не дойдя до ручки. На берегу разворачивается зверь длиной с машину, на спине парус выше человека. Он идёт. Зонт раскрывается — красный, полосатый, шире паруса. Зверь замирает, косит глазом, делает шаг назад и уходит, стараясь держаться с достоинством.
+**На экране:** дверь открывается на пустой берег реки: красная глина, папоротники, ни цветка, ни птицы. Табличка-лента времени разматывается вдоль коридора между дверями 11 и 12: на ней мелькают все динозавры разом и заканчиваются, не дойдя до ручки. На берегу разворачивается зверь длиной с машину, на спине парус, его верхний край тебе по глаза. Он идёт. Зонт раскрывается — красный, полосатый, шире паруса. Зверь замирает, косит глазом, делает шаг назад и уходит, стараясь держаться с достоинством.
 
 **Слышно:** лента трещит, как рулетка. Тишина без единой птицы. Тяжёлые шаги по глине — и хлопок зонта, самый громкий звук ролика. пауза 3 с
 
@@ -205,7 +205,7 @@ And there aren't any dinosaurs.
 You've missed them. They showed up, and they took over the whole world, and they had it for a hundred and sixty-five million years. And every one of them lived and died in between those last two doors. You walked straight past. That's how big these steps have gotten.
 There isn't a flower, either. There isn't a bird. There isn't one blade of grass. It's the quietest place you've ever been.
 Then something turns around on the riverbank.
-It's as long as a car. It's got a mouth full of steak knives, in two different sizes. And it's got a sail on its back that's taller than you are.
+It's as long as a car. It's got a mouth full of steak knives, in two different sizes. And it's got a sail on its back that comes up to your eyes.
 It isn't a dinosaur. It's much closer family to you than it ever was to them. You can see it a little, around the teeth.
 People argued about that sail for a hundred years. It turned out to be no use for keeping cool. So the best guess is that it was for showing off. You'd stand side by side, and whoever had the bigger one won, and nobody had to get hurt.
 It's coming down the bank. You can't outrun it. You don't have anything in your hands.

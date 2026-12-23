@@ -164,7 +164,7 @@ Ten oh four. That's sixty-four minutes, and the old lady says that there's a sto
 You know the one. A man invents chess, and the king tells him to ask for anything, and he asks for wheat. One grain on the first square of the board. Two on the second. Four on the next.
 The king thinks it's a bargain.
 The first row comes to a spoonful. By the end of the second row, it's a small sack. In the third row, they need a cart. And for the whole board, there isn't enough. There isn't enough on Earth. It's more wheat than we could grow in a thousand years.
-There are sixty-four squares on a chessboard, and you're standing on the last one. The king never saw it coming, and he was a king. You're only a plumber.
+There are sixty-four squares on a chessboard, and you've just run out of them. The king never saw it coming, and he was a king. You're only a plumber.
 ```
 
 ### 8:18 · Ten twenty-five

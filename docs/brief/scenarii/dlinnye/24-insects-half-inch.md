@@ -2,7 +2,7 @@
 
 **По-русски:** Каждое насекомое растёт на полдюйма в день. День 1 — день 30
 
-**Длинный 24** · **Длина:** 15:52 · **Слов по-английски:** 2051 · **Факты проверены:** 2026-12-23
+**Длинный 24** · **Длина:** 15:57 · **Слов по-английски:** 2062 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -29,7 +29,7 @@
 
 **День 5.** Улей лопнул, пчёлы висят на яблоне, их почти тонна. Зато теперь виден танец, которым пчела рассказывает, где цветы. Его разгадал человек, который тоже ставил им точки краской.
 
-**Ночь шестая.** Света нет, и из травы сотнями поднимаются светлячки величиной с ладонь. Двадцать минут никто на улице ничего не боится.
+**Ночь шестая.** Света нет, и из травы сотнями поднимаются светлячки длиной с палец. Двадцать минут никто на улице ничего не боится.
 
 **День 7.** Никто не выходит. Комар хотел бы столовую ложку тебя.
 
@@ -39,7 +39,7 @@
 
 **Ночью** ты читаешь: триста миллионов лет назад летали стрекозы размером с ворону — в воздухе было больше кислорода. А у тебя в сарае сварочный баллон.
 
-**День 16.** Жёлтая точка сидит у крыльца, еле дышит. Прозрачная коробка, садовый шланг. Поднимается один усик.
+**День 16.** Жёлтая точка сидит у крыльца, еле дышит. Прозрачная коробка на спину, как панцирь, садовый шланг. Поднимается один усик.
 
 **Пикап.** Летать она не может, но помнит всё: танцует на приборной доске, показывая, куда ехать.
 
@@ -49,7 +49,7 @@
 
 ### 0:00 · Half an inch
 
-**На экране:** рассвет, двор: белый улей под яблоней в бутонах. Кружка кофе на перилах; на край садится пчела размером с большой палец, на спине жёлтая точка краски. Рядом монета для сравнения. В доме: муха на стекле, что-то шевелится за холодильником — усы. Линейка на экране: `+½ IN · 1.3 CM` каждый рассвет.
+**На экране:** рассвет, двор: белый улей под яблоней в бутонах. Кружка кофе на перилах; на край садится пчела с кончик большого пальца, на спине жёлтая точка краски. Рядом монета для сравнения. В доме: муха на стекле, что-то шевелится за холодильником — усы. Линейка на экране: `+½ IN · 1.3 CM` каждый рассвет.
 
 **Слышно:** утро, птицы, знакомое жужжание — чуть ниже обычного. Лапки по фарфору. пауза 2 с
 
@@ -59,10 +59,10 @@ Tomorrow, it'll be half an inch more. And another half, the day after that. The 
 So which day do you stop going outside? Pick one. I'll tell you now that you're going to be wrong. There's a day coming when you'll throw open every window in the house. And that's the one that you ought to have been scared of.
 Spiders don't count, by the way. A spider isn't an insect. That's all the good news I've got.
 You keep bees. You've got forty thousand of them, in a white box at the end of the yard. And there's one that you can always pick out, because she's got a dot of yellow paint on her back. You put it there yourself. She kept on landing in your coffee.
-This morning, she's landed in it again. She's as big as your thumb, and there isn't much room left for the coffee.
+This morning, she's landed in it again. She's as big as the end of your thumb, and there isn't much room left for the coffee.
 ```
 
-### 1:18 · Day three
+### 1:20 · Day three
 
 **На экране:** кухонное окно изнутри: оса длиной с палец идёт по стеклу снаружи, слышно каждый шаг. Божья коровка на лужайке рядом с мячиком для гольфа — одинаковые. Очередь за сетками, люди с теннисными ракетками под мышкой. Ночь: мотылёк бьётся в фонаре, вся улица мигает его тенью. Учёный даёт интервью из закрытой машины.
 
@@ -76,7 +76,7 @@ And something's happening to the noise. A small wing goes fast, and a big one go
 There's a scientist on the news, telling everyone not to panic. He's doing it from inside a car.
 ```
 
-### 2:23 · The dance
+### 2:24 · The dance
 
 **На экране:** день 5: улей лопнул по швам, пчёлы величиной с мышь висят на яблоне тёплой мохнатой гроздью, дерево кренится. Ты со спины, на складном стуле. Пчела с жёлтой точкой идёт вверх по стволу, мелко дрожа, забирает влево, петля — и снова. Поверх кадра тонкая линия: вверх — солнце, влево — поле клевера. 1920-е: рука с кисточкой, пчёлы за стеклом, тетрадь, исчерченная стрелками.
 
@@ -93,9 +93,9 @@ You've never been able to read it without a magnifying glass. But there she goes
 You go and look. She's right.
 ```
 
-### 4:12 · The sixth night
+### 4:13 · The sixth night
 
-**На экране:** улица без света. Тёмный двор, трава по колено. Одна зелёно-золотая лампа медленно загорается за яблоней и гаснет; вторая, десятая; сотни светлячков длиной с ладонь поднимаются из травы, свет дышит по стенам домов. В окнах лица, подсвеченные снизу. Один садится на перила рядом с рукой: читается пакетик с семенами.
+**На экране:** улица без света. Тёмный двор, трава по колено. Одна зелёно-золотая лампа медленно загорается за яблоней и гаснет; вторая, десятая; сотни светлячков длиной с палец поднимаются из травы, свет дышит по стенам домов. В окнах лица, подсвеченные снизу. Один садится на перила рядом с рукой: читается пакетик с семенами.
 
 **Слышно:** гул смолкает к ночи до бархатного. Мягкие тяжёлые крылья. Кто-то на соседнем крыльце тихо говорит «oh». пауза 7 с
 
@@ -103,14 +103,14 @@ You go and look. She's right.
 On the sixth night, the power goes out on your street. Something's sitting on the wires.
 So it's dark. And then, out past the apple tree, somebody turns on a lamp. It goes off. Then there's another one.
 It's the fireflies.
-They're as long as your hand. They're coming up out of the grass by the hundred, very slowly, on and off, on and off. It's like looking at a city that can't make up its mind.
+They're as long as your finger. They're coming up out of the grass by the hundred, very slowly, on and off, on and off. It's like looking at a city that can't make up its mind.
 They're all saying the same thing. It's what they've always said. I'm here. Is there anybody there? And from down in the grass, somebody answers.
 There are faces in all of the windows. Nobody screams. For about twenty minutes, there isn't anyone on your street who's afraid of anything.
 One of them lands on the porch rail, right next to your hand. You could read by it.
 So you do. You read the back of a packet of seeds. It's the best thing you've ever read.
 ```
 
-### 5:32 · Day seven
+### 5:33 · Day seven
 
 **На экране:** улица пустая, ставни, скотч на щелях. В ряд стоят машины, в каждой кто-то спит, полотенце вдоль двери. Комар длиной с ладонь на стекле, рядом для сравнения столовая ложка. Тёмный коридор: таракан не спеша выходит из коробки с крекерами на свет фонарика и не убегает. Задняя дверь подпёрта комодом. Удар в окно, ещё удар.
 
@@ -127,7 +127,7 @@ Thump.
 Thump.
 ```
 
-### 6:33 · Day nine
+### 6:34 · Day nine
 
 **На экране:** утро, полоска солнца на стене, ничего не дрожит. Занавеска. Окна распахиваются по всей улице. Панорама: на почтовых ящиках, на крышах машин, вдоль всего забора, как птицы на проводах, сидят сотни больших насекомых. Ни одно крыло не движется, только брюшки ходят — вдох, выдох. Разрез: тоненькие трубочки ветвятся внутрь, светлая точка воздуха ползёт по ним и не доходит до середины.
 
@@ -146,7 +146,7 @@ You'd been so busy being scared of them. It never crossed your mind that they mi
 So that's the day. It was this one.
 ```
 
-### 8:35 · The quietest spring
+### 8:36 · The quietest spring
 
 **На экране:** день 14, вид сверху: сады цветут бело-розовым до холмов. Проход между рядами, лепестки, ни одной точки в воздухе. Крупно цветок какао — крошечный, на стволе; рядом мошка, которая его опыляла, — теперь длиной с ладонь. Китай: люди на лестницах среди грушевых цветов, на бамбуковых палках пучки куриных перьев; счётчик деревьев `30`, рядом счётчик улья `3,000,000 FLOWERS`.
 
@@ -161,7 +161,7 @@ You could do it by hand. There's a valley in China where they've been doing the 
 One hive can do three million flowers. It does that between breakfast and dinner. And it only ever asked for lunch.
 ```
 
-### 10:07 · Out in the barn
+### 10:08 · Out in the barn
 
 **На экране:** ночь, лампа, раскрытая книга: рисунок болотного леса, над водой стрекоза с размахом как у вороны. Картинка оживает: она проходит над самой камерой. Стеклянные садки в Аризоне, стрекозы внутри, цифра `31% O₂`. Ты садишься в кровати. Окно, двор, сарай; луч фонарика скользит по трактору, по маске сварщика и останавливается на баллоне с кислородом.
 
@@ -174,18 +174,18 @@ You sit up.
 It was the air. There was more oxygen in it. When there's more of it in every breath, it gets all the way in, even if you're enormous. In 2010, some people in Arizona raised a few dragonflies in air like that, just to see. They came out fifteen percent bigger.
 So the bees aren't too big. The air's too thin.
 You look out the window, at the barn. You fix tractors, on the side. You do a little welding.
-You've got a tank of it out there.
+You've got a tank of oxygen out there.
 ```
 
-### 11:14 · The yellow dot
+### 11:15 · The yellow dot
 
-**На экране:** день 16, серое утро. На нижней ступеньке пчела величиной с кошачью голову и туловищем с буханку, голова опущена; жёлтая точка стала пятном с ладонь. Прозрачная коробка от торта, в стенке дырка, в ней садовый шланг. Вентиль, четверть оборота. Очень долгий неподвижный кадр. Один усик поднимается. Второй. Лапка протирает глаз — три маленьких блестящих глазка между двумя большими.
+**На экране:** день 16, серое утро. На нижней ступеньке пчела величиной с кошачью голову и туловищем с буханку, голова опущена; жёлтая точка стала пятном с ладонь. Прозрачная коробка от торта, в стенке дырка, в ней садовый шланг; коробка накрывает спину и бока, как панцирь, голова и лапы снаружи. Вентиль, четверть оборота. Очень долгий неподвижный кадр. Один усик поднимается. Второй. Лапка протирает глаз — три маленьких блестящих глазка между двумя большими.
 
 **Слышно:** шипение шланга. Секунды. Первый щелчок лапки. Потом гудение такое низкое, что дрожит ступенька и вода в миске. пауза 9 с
 
 ```text
 You find her by the back step. She's eight inches long, and she's got her head down. Her sides are hardly moving.
-You've got a plastic cake box, with a hole cut in it, and you've got a garden hose. You feel like an idiot. You put the box over her head, like a helmet, and you open up the valve. You only give it a quarter of a turn.
+You've got a plastic cake box, with a hole cut in it, and you've got a garden hose. You feel like an idiot. You put the box over her back, so that only her head's sticking out. She looks like a turtle. You open up the valve. You only give it a quarter of a turn.
 Nothing happens.
 You wait.
 One of her feelers comes up. Then there's the other one. She wipes her face. She's got five eyes, and she turns every one of them on you.
@@ -194,9 +194,9 @@ You sit down next to her.
 "Morning," you say.
 ```
 
-### 12:23 · The passenger seat
+### 12:28 · The passenger seat
 
-**На экране:** кабина пикапа: на пассажирском сиденье баллон, пристёгнутый ремнём, на приборной доске пчела в прозрачном шлеме. Она идёт по доске прямо, дрожа всем телом, забирая вправо, петля, снова; дребезжат ключи. Твой палец показывает туда же, за лобовое стекло, — сад за холмом. Поворотник. Пыль за машиной.
+**На экране:** кабина пикапа: на пассажирском сиденье баллон, пристёгнутый ремнём, на приборной доске пчела в прозрачном панцире из коробки, голова снаружи. Она идёт по доске прямо, дрожа всем телом, забирая вправо, петля, снова; дребезжат ключи. Твой палец показывает туда же, за лобовое стекло, — сад за холмом. Поворотник. Пыль за машиной.
 
 **Слышно:** танец на пластике — громкий, как дробь. Нетерпеливая пауза. Мотор заводится. Стрекочет поворотник. пауза 3 с
 
@@ -213,15 +213,15 @@ The Hendersons are watching from the porch.
 Their daughter's filming it on her phone. By the next morning, it's been all the way around the world, and there isn't a cake box left in the state.
 ```
 
-### 13:59 · Day thirty
+### 14:04 · Day thirty
 
-**На экране:** закат, вся долина: в каждом саду фигуры в сапогах, тележки с баллонами, шланги, на концах шлангов пчёлы величиной с терьера, все в жёлтой пыльце. Последнее дерево в конце ряда. Она стоит, бока ходят. Смотрит на дерево, на тебя. Нижняя ветка гнётся до травы под её весом; лицо больше цветка осторожно касается лепестков. Потом она спускается и прислоняется к сапогу. Рука в перчатке ложится на жёлтое пятно. Обрыв.
+**На экране:** закат, вся долина: в каждом саду фигуры в сапогах, тележки с баллонами, шланги, на концах шлангов пчёлы величиной с терьера, в прозрачных панцирях из коробок и вёдер, все в жёлтой пыльце. Последнее дерево в конце ряда. Она стоит, бока ходят. Смотрит на дерево, на тебя. Нижняя ветка гнётся до травы под её весом; лицо больше цветка осторожно касается лепестков. Потом она спускается и прислоняется к сапогу. Рука в перчатке ложится на жёлтое пятно. Обрыв.
 
 **Слышно:** низкий хор на всю долину — снова виолончели. Ветка скрипит. Одинокое гудение, цветок за цветком. Стихает. Её вздох. пауза 9 с
 
 ```text
 Day thirty. It turns out that there's an old tank in nearly every barn. There are the ones that they gave the welders, and the divers, and somebody's grandfather. So in every orchard, all the way up the valley, there's a person in rubber boots, pulling a tank on wheels. There's a hose. And on the other end of the hose, there's a bee.
-A month ago, these people wouldn't get out of their cars. Now they're standing around in the grass, saying, "Watch her feet."
+Three weeks ago, these people wouldn't get out of their cars. Now they're standing around in the grass, saying, "Watch her feet."
 She's fifteen and a half inches long. She'll be sixteen tomorrow. You've done eleven orchards. You're both yellow from head to toe.
 There's one tree left. It's at the end of the row, and the sun's going down, and she stops. Her sides are going in and out.
 "We can leave it," you tell her. "We'll get it in the morning."

@@ -2,7 +2,7 @@
 
 **По-русски:** Ты идёшь к краю плоской Земли. Это двенадцать лет
 
-**Длинный 25** · **Длина:** 17:29 · **Слов по-английски:** 2250 · **Факты проверены:** 2026-12-23
+**Длинный 25** · **Длина:** 17:33 · **Слов по-английски:** 2258 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -31,7 +31,7 @@
 
 **Второй год.** Дно Тихого океана. Даг находит шар для боулинга, ставит на землю — и тот катится домой, через час будет в Фэрбенксе. «Надо бы их предупредить».
 
-**Третий год.** Ночью внизу золотая полоска: все люди на свете. «А куда девается солнце?» — «На ту сторону». Вы смотрите себе под ноги.
+**Третий год.** Ночью внизу золотая полоска: все люди на свете. «А куда девается солнце?» — «Уходит на дно». Вы смотрите себе под ноги.
 
 **Рассказ у костра без костра.** Пари 1870 года: победитель жалел о нём всю жизнь. «А тот хоть раз пошёл искать край?» — «Нет. Писал письма». А Даг — пошёл.
 
@@ -89,13 +89,13 @@ Doug's waited his whole life for this. He puts it down on the ground, and he get
 The bubble goes straight up to one end, and it stays there.
 "It's broken," says Doug.
 It isn't broken. The ground's flat, all right. It's as flat as a table. But everything's pulling you back toward the water, so it feels like a hill. Flat and level aren't the same thing. You've been telling people that for twenty years.
-And it's an odd kind of hill. The farther you go, the steeper it gets. In Fairbanks, it's a wheelchair ramp. At the edge, it's a ladder. And it's ten thousand, seven hundred miles.
+And it's an odd kind of hill. The farther you go, the steeper it gets. In Fairbanks, it's a wheelchair ramp. At the edge, it's a ladder. It's ten thousand, seven hundred miles long, and it's forty-three hundred miles high.
 So here's the deal. You'll go up by one mile, every day. That's like taking the stairs to the top of the Empire State Building, four times, before dinner. I've given you a cart, with air in it, and sandwiches, and it's never going to run out. That's my present. You've still got to do the walking.
 It's going to take you nearly twelve years.
 With Doug.
 ```
 
-### 4:31 · Nothing but Doug
+### 4:33 · Nothing but Doug
 
 **На экране:** шлемы защёлкиваются. Небо из синего в чёрное за один длинный проход камеры вверх. Снег без ветра, следы не заносит. `DAY 26`: старый деревянный пирс на сваях торчит над пустой долиной, лодка лежит на боку, чайка-флюгер не крутится. Две фигуры проходят под досками пирса и дальше, по серому мягкому дну, на нём первые в истории следы.
 
@@ -113,7 +113,7 @@ It goes on for months. It's gray, and it's soft, and you leave footprints.
 "Flat," says Doug.
 ```
 
-### 5:48 · The bowling ball
+### 5:50 · The bowling ball
 
 **На экране:** `YEAR 2`. Чёрное небо, серая равнина без конца; далеко справа гора целиком, от подножия до вершины, на середине её — полоска отелей и пальм. В иле шар для боулинга, бирюзовый, с тремя дырками. Даг несёт его, как младенца. Ставит, завязывает ботинок. Шар трогается. Долгий неподвижный кадр: шар уходит вниз по равнине, всё быстрее, точка, искра на солнце.
 
@@ -130,7 +130,7 @@ It gets smaller, and smaller. You can see it for a very long time.
 It's the first time that either one of you has laughed since the beach.
 ```
 
-### 7:23 · The gold line
+### 7:25 · The gold line
 
 **На экране:** `YEAR 3`. Солнце гаснет разом над всем миром, тень проходит по равнине за один вдох. Два силуэта сидят спиной к камере, ноги вниз по склону. Внизу, у самого края темноты, загорается золотая нить; варежка подносит к ней линейку — нить такой же длины. Потом оба шлема медленно наклоняются: смотрят вниз, под свои ботинки. Луч фонаря на камне.
 
@@ -138,25 +138,25 @@ It's the first time that either one of you has laughed since the beach.
 
 ```text
 In the third year, you cross the equator. And by then, you've gotten into the habit of stopping at sundown, and turning around.
-On a plate, the sun goes down for everybody in the same second. There aren't any time zones. It's like somebody's found the switch. And then, way down at the bottom of the hill, there's a line. It's thin, and it's gold. It's all of the lights along the beach.
+On a plate, the sun goes down for everybody in the same second. There aren't any time zones. It's like somebody's found the switch. And then, way down at the foot of the hill, there's a line. It's thin, and it's gold. It's all of the lights along the beach.
 Everybody that you've ever met is on that line. If you hold up a ruler in front of you, it's about that long.
 For once, nobody says that it's flat.
 "Where does it go?" says Doug.
 "Where does what go?"
 "The sun. When it's dark."
-You've never thought about it. "It goes around to the other side," you say.
+You've never thought about it. "It goes around to the bottom," you say.
 And the two of you sit there, in the dark, and you look down at your boots.
 It had never crossed your mind that there was one.
 ```
 
-### 8:40 · The canal
+### 8:41 · The canal
 
 **На экране:** крутая улица с домиками, врытыми в склон, — и та же крутизна на голом камне, две фигуры идут, согнувшись. Рассказ оживает: 1870 год, прямой как линейка канал, камыши, туман; телескоп на перилах моста, круглое поле зрения, в нём две метки — и одна выше другой. Руки пишут письмо, ещё письмо, стопка растёт до потолка. Снова склон: Даг останавливается, смотрит вверх, идёт дальше.
 
 **Слышно:** вода у моста, утка, щелчок трубы телескопа. Злое перо по бумаге, быстрее и быстрее. Обрыв — и опять дыхание Дага. пауза 4 с
 
 ```text
-There's a street in New Zealand that's so steep, they had to make the top part of it out of concrete. It's the steepest one in the world. You go past that in the spring. There are five thousand, eight hundred miles left, and all of them are worse.
+There's a street in New Zealand that's so steep, they had to make the top part of it out of concrete. It's the steepest one in the world. By spring, the ground's steeper than that. There are five thousand, eight hundred miles left, and all of them are worse.
 So you tell him a story, to pass the time. This one's true.
 In 1870, there was a man in England who was so sure the Earth was flat that he put up five hundred pounds. Anybody could have it, if they could show him a curve. And a surveyor took him up on it. He was a famous scientist, too, but he'd been a surveyor first, and he was short of money.
 They found a canal that ran dead straight for six miles. The surveyor put up two markers, at exactly the same height above the water, and he looked at them through a telescope. If the Earth was flat, they'd line up.
@@ -168,7 +168,7 @@ Doug walks along for a while.
 And you've got to hand it to Doug. He came to look.
 ```
 
-### 10:40 · The sandwich
+### 10:42 · The sandwich
 
 **На экране:** `YEAR 7`. Склон как лестница без ступеней, оба на четвереньках, между ними тележка на тросе; каждый смотрит в свою сторону. Половинка бутерброда на камне, никто её не берёт. Ночь: двое лежат на склоне, ботинки упёрты в уступ, звёзды сплошь. Крупно только шлем: в стекле звёзды, лица не видно. Рука протягивает фольгу через пустоту.
 
@@ -187,11 +187,11 @@ You look at the stars for a while.
 He takes a long time with that one.
 "You'd argue with me," he says. "The rest of the time, you'd just look at your phone."
 You think about that. You think about fifteen years of pie.
-"It's pretty flat, though," you say. "I've got to give you that."
+"It's pretty flat, though," you say. "I owe you twenty dollars."
 "Thanks," says Doug.
 ```
 
-### 12:11 · The wall of ice
+### 12:13 · The wall of ice
 
 **На экране:** `YEAR 10`. Карта в гараже Дага: тарелка с белой каёмкой по краю, флажок. Гребень, над ним должны показаться белые зубцы — и ничего: тот же бурый камень до чёрного неба. Даг садится. Ты шаришь фонарём в трещине, там блестит. Кусок льда величиной с кирпич ставят торчком на камень; Даг присаживается рядом, позирует, большой палец вверх. Вспышка.
 
@@ -212,27 +212,27 @@ He looks at it for a long time.
 You take his picture with it.
 ```
 
-### 13:53 · The ladder
+### 13:55 · The ladder
 
 **На экране:** `YEAR 12`. Отвесно, рука за рукой, верёвка между двумя поясами, тележка висит ниже. Варежка Дага под твоим ботинком. Разворот камеры вместе с тобой: весь мир уходит вниз одной стеной, горы торчат из неё вбок, как гвозди, и в самом низу тонкая синяя чешуйка с белым ободком. Твоя рука машет.
 
 **Слышно:** два дыхания, теперь в один такт. Звонок в шлеме. Голос сестры с треском, за ним на пляже собака и чайки. пауза 8 с
 
 ```text
-By the twelfth year, nobody's walking. It's a ladder. It's one hand, and then it's the other hand. There's a rope between the two of you. You tied it on the winter before last, and neither one of you has ever mentioned it.
+By the twelfth year, nobody's walking. It's a ladder. It's one hand, and then it's the other hand. There's a rope. It goes from you, to Doug, to the cart. You tied it on the winter before last, and neither one of you has ever mentioned it.
 Your sister calls. It's Thanksgiving.
 "Are you two still fighting?" she says.
 You look down. Doug's got his hand under your boot, so that it won't slip.
 "No," you say. "We ran out."
 She doesn't say anything for a second. Then she says, "What can you see?"
 So you hold on tight, and you turn around.
-There isn't any curve, and there isn't any air. There's nothing in the way. It's all of it. It's every place that there is, going down, and down, and down. And right at the bottom, there's a sliver of blue. It looks like somebody's dropped a contact lens.
+There isn't any curve, and there isn't any air. There's nothing in the way. It's all of it. It's every place that there is, going down, and down, and down. And right in the middle, there's a sliver of blue. It looks like somebody's dropped a contact lens.
 "Everything," you tell her.
 "Can you see me? I'm waving."
 You wave back.
 ```
 
-### 15:14 · The edge
+### 15:17 · The edge
 
 **На экране:** рука тянется вверх и хватает пустоту. Кромка: острая, как конёк крыши, тянется в обе стороны без конца. Одна нога перекинута, за ней другой склон, такой же голый, уходит вниз, на нём свет с другой стороны. Уровень ложится поперёк кромки, два шлема склоняются, пузырёк приплывает ровно между рисками. Долго. Потом у дальнего конца уровня появляется перчатка, шарит. Шлем, жёлтый уровень за спиной, позади ещё одна фигура, руки в боки. Шлем касается шлема. Обрыв.
 

@@ -2,7 +2,7 @@
 
 **По-русски:** Поезд каждую секунду едет на милю в час быстрее и не останавливается
 
-**Длинный 23** · **Длина:** 16:15 · **Слов по-английски:** 2070 · **Факты проверены:** 2026-12-23
+**Длинный 23** · **Длина:** 16:24 · **Слов по-английски:** 2090 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -37,13 +37,13 @@
 
 **День шестой.** Пол теперь — задняя стена вагона. Она не может отгадать слово в кроссворде; ты знаешь его с четверга. «Мармелад». Марс вы пропустили.
 
-**День двадцать седьмой, Сатурн.** Она считает на полях: тормозить столько же, сколько разгонялись, и всё это время улетать дальше. Каждый день стоит пяти. «Надо бы кому-нибудь дёрнуть». — «Надо бы». Она сдаёт карты.
+**День двадцать седьмой, Сатурн.** Она считает на полях: тормозить столько же, сколько разгонялись, и всё это время улетать дальше. Каждый день стоит четырёх. «Надо бы кому-нибудь дёрнуть». — «Надо бы». Она сдаёт карты.
 
 **День сто двадцать четвёртый.** Обгоняете «Вояджер». На нём золотая пластинка со звуками Земли: дождь, собака, смех, поцелуй. И поезд.
 
 **Станция.** Она рассказывает про свой любимый поезд: в снегах Японии он каждое утро останавливался ради одной школьницы. «Вот это поезд». Вы берётесь за ручку вдвоём.
 
-**Вторник, 8:14.** Шестьсот дней спустя поезд останавливается. «С вас пятьдесят долларов», — говорит кондуктор. Вы платите пополам. Она смотрит на часы, потом на тебя: «Завтра в то же время?»
+**Вторник, 8:14.** Через шестнадцать месяцев поезд останавливается. «С вас пятьдесят долларов», — говорит кондуктор. Вы платите пополам. Она смотрит на часы, потом на тебя: «Завтра в то же время?»
 
 ## Сценарий
 
@@ -66,7 +66,7 @@ It's the only thing in here that knows.
 
 ### 1:34 · That was my stop
 
-**На экране:** за окном поля сливаются в полосы. Скорость `375 MPH · 603 KM/H`, рядом встаёт силуэт белого японского поезда без колёс — и остаётся позади. Платформа: люди, часы, скамейка — смазанный мазок на полсекунды. Две головы поворачиваются вслед. Ручка с колпачком ложится на газету. Оба смотрят на красную ручку. `767 MPH` — в вагоне ничего, чай наклонён ровно так же.
+**На экране:** за окном поля сливаются в полосы. Скорость `375 MPH · 603 KM/H`, рядом встаёт силуэт белого японского поезда, парящего над путём, — и остаётся позади. Платформа: люди, часы, скамейка — смазанный мазок на полсекунды. Две головы поворачиваются вслед. Ручка с колпачком ложится на газету. Оба смотрят на красную ручку. `767 MPH` — в вагоне ничего, чай наклонён ровно так же.
 
 **Слышно:** колёса сливаются в гул. Платформа — «вжух» с обрывком чужого разговора. Потом воздух снаружи замолкает совсем. пауза 3 с
 
@@ -74,7 +74,7 @@ It's the only thing in here that knows.
 After one minute, you're doing sixty. That's about right.
 After two, it's a hundred and twenty, and she looks up.
 I've cleared the track, by the way. There's nothing in front of you. I've taken the air out, too, so nothing's going to catch fire. There's only one thing happening here, and it's that number.
-At twenty past eight, you're on the fastest train that there's ever been. There was one in Japan, in 2015, that got up to three hundred and seventy-five miles an hour. It didn't have any wheels. You go past that with your coat on.
+At twenty past eight, you're on the fastest train that there's ever been. There was one in Japan, in 2015, that got up to three hundred and seventy-five miles an hour. Its wheels weren't even touching. You go past that with your coat on.
 And then there's a platform, and some people, and a clock. And it's gone.
 She puts the cap back on her pen.
 "That was my stop," she says.
@@ -107,7 +107,7 @@ You've gone all the way around the world. It took you three hours and forty-thre
 
 ### 4:17 · Eight minutes past one
 
-**На экране:** волосы женщины понемногу поднимаются, как под водой. Уроненная ручка опускается к полу медленно, как лист. Разрез: Земля, поезд бежит по её краю, стрелка веса тает: `100% … 43% … 0`. Чай набухает над краем чашки, отрывается и повисает дрожащим янтарным шаром, в нём перевёрнутое окно и два лица. Вид снаружи: колёса зацеплены за рельс снизу и держат поезд, чтобы не улетел.
+**На экране:** волосы женщины понемногу поднимаются, как под водой. Уроненная ручка опускается к полу медленно, как лист. Разрез: Земля, поезд бежит по её краю, стрелка веса тает: `100% … 43% … 0`. Чай набухает над краем чашки, отрывается и повисает дрожащим янтарным шаром, в нём перевёрнутое окно и два лица; потом шар не спеша уплывает к задней стене вагона. Вид снаружи: колёса зацеплены за рельс снизу и держат поезд, чтобы не улетел.
 
 **Слышно:** гул стихает до тишины. Мягкое «блуп» — чай вышел из чашки. Смех, неожиданный, громкий. пауза 6 с
 
@@ -116,20 +116,20 @@ There's something wrong with your legs. They feel wonderful.
 It's because the world's round. You're going around the outside of it, very fast. And it's trying to throw you off, like a dog with water on its back. It's noon, and you weigh less than half of what you did this morning.
 She drops her pen. It takes its time.
 She holds up the cup. "Look at this," she says.
-And at eight minutes past one, the tea gets out. It comes up over the edge, all in one piece, and it stays there, in the air, between the two of you. It's wobbling. It's a ball. It's about as big as a plum.
+And at eight minutes past one, the tea gets out. It comes up over the edge, all in one piece, and it hangs there, for a second, in the air, between the two of you. It's wobbling. It's a ball. It's about as big as a plum. And then, very slowly, it sets off for the back of the car.
 You're both floating an inch above your seats.
 Up to now, the rails have been holding you up. From here on, they're holding you down.
 And she laughs. You didn't expect it to be like that. It's a great big laugh, and it goes all the way up to the ceiling. You've been sitting across from that for eleven years, and you never knew.
 ```
 
-### 5:41 · Eleven minutes past three
+### 5:48 · Eleven minutes past three
 
 **На экране:** рельс кончается посреди океана, поезд сходит с него плавно, как лодка с причала. Земля наклоняется и начинает уходить. 1969 год: маленький конус с тремя людьми падает в огненном хвосте, цифра `24,791 MPH`; рядом `2026` — чуть меньше. Счётчик проходит мимо. Она ищет под сиденьем вторую перчатку. Тонкая светящаяся граница вокруг Земли — поезд пересекает её, и ничего не меняется.
 
 **Слышно:** последний стук последнего стыка. Дальше ни звука снаружи. Шарят по ткани. Тиканье часов. пауза 5 с
 
 ```text
-And then you run out of track. It doesn't matter. You weren't really using it. The train lets go, very gently, and the world begins to fall away from the window.
+And then you run out of track. It doesn't matter. It was only holding you back. The train lets go, very gently, and the world begins to fall away from the window.
 In 1969, three men were on their way home from the Moon, and they got up to twenty-four thousand, seven hundred and ninety-one miles an hour. Nobody's ever gone any faster than that. Four people took a shot at it in 2026, on the same road home. They missed it by about a hundred and thirty.
 You go past it at seven minutes past three. She's looking for her other glove.
 And four minutes later, you go past something else. There isn't a sign. You don't feel a bump. But if you'd stopped speeding up before that, the Earth would've gotten you back. You'd have come down by yourself. And after it, you won't. You're too fast to fall.
@@ -137,7 +137,7 @@ It's eleven minutes past three. That was the last moment when this was only goin
 Did you feel anything? Neither did she.
 ```
 
-### 7:03 · The Moon
+### 7:10 · The Moon
 
 **На экране:** `8:45 PM`. Окно медленно заливает белым: кратеры, длинные тени, край с горами. Свет Луны проходит по вагону, по двум лицам в профиль силуэтом, по пустым пакетикам от чипсов. Три минуты — в одном плане без склейки. Потом Луна сзади, уменьшается. Обе руки лежат на подлокотниках, между ними красная ручка вдалеке.
 
@@ -149,12 +149,12 @@ And the Moon's in the window.
 It isn't a light. It's a place. It's got hills, and every one of the hills has a shadow. It gets bigger, and bigger, and it fills up the whole of the glass. And neither one of you says a word. It takes three minutes. Then it's behind you.
 "That was on a list," she says after a while. "I had it down for when I retired."
 Only twenty-eight people have ever come this far.
-Was that your number? It's a good one. If you pull the handle now, you'll be home by Saturday night.
+Was that your pick? It's a good one. If you pull the handle now, you'll be home by Saturday morning.
 You look at the handle. She looks at the handle.
 "I don't have anything going on tomorrow," she says.
 ```
 
-### 8:19 · Which way is down
+### 8:26 · Which way is down
 
 **На экране:** вагон стоит торчком: задняя стена стала полом, проход уходит вверх, как шахта, сиденья торчат из стен полками. Ложка падает две с половиной секунды. Прыжок к вагону с едой — плавный, метров на восемь. Чай в чашке впервые стоит ровно. Газета вверх ногами между ними; палец показывает на клеточки. В окне за их спинами проходит рыжий Марс, никто не оборачивается.
 
@@ -176,18 +176,18 @@ She looks at it. She counts the boxes. Then she looks at you, for a good long ti
 Mars goes by. You both miss it.
 ```
 
-### 10:00 · Somebody ought to pull it
+### 10:07 · Somebody ought to pull it
 
-**На экране:** Юпитер — полосы во всё окно, три минуты; ужин на двоих на откидном столике, за ним Сатурн с кольцами, как люстра. Поля газеты исписаны её цифрами: стрелка туда, стрелка дальше, длинная стрелка домой, `27 → 130`. Две головы над столиком, оба смотрят вверх, на ручку. Карты раздаются, каждая плывёт.
+**На экране:** Юпитер — полосы во всё окно, три минуты; ужин на двоих на откидном столике, за ним Сатурн с кольцами, как люстра. Поля газеты исписаны её цифрами: четыре равные стрелки, две от дома и две к дому, `27 × 4 = 108`. Две головы над столиком, оба смотрят вверх, на ручку. Карты раздаются, каждая плывёт.
 
 **Слышно:** вилки. Ручка по бумаге. Долгое молчание с обеих сторон. Колода шелестит. пауза 6 с
 
 ```text
-Day nineteen's Jupiter. It takes three minutes to go by. It's forty times wider than the Moon was, but you're going nearly forty times faster.
+Day nineteen is Jupiter. It takes three minutes to go by. It's forty times wider than the Moon was, but you're going nearly forty times faster.
 On day twenty-seven, you have dinner next to Saturn. And that's when she does the arithmetic. She does it in the margin, in pen.
 "That handle isn't much of a brake," she says. "It's only this, backward. It's one mile an hour less, every second. So it took us twenty-seven days to get up to this. It'll take twenty-seven days to stop."
 "That's not so bad."
-"And we'd be going away from home that whole time." She turns the paper around, so that you can see it. "We'd stop twice as far out. Then we've got to come all the way back. It's a hundred and thirty days. Every day that we sit here, it costs us nearly five."
+"And we'd be going away from home that whole time." She turns the paper around, so that you can see it. "We'd stop twice as far out. Then we've got to come all the way back. It's a hundred and eight days. Every day that we sit here, it costs us four."
 You both look up at the handle.
 "Somebody ought to pull it," you say.
 "Somebody should," she says.
@@ -195,25 +195,25 @@ She's got a deck of cards in her bag. She deals. She cheats, and you let her.
 You could reach it from there. That was never the problem.
 ```
 
-### 11:30 · The other passenger
+### 11:37 · The other passenger
 
 **На экране:** день 51: синяя точка Нептуна остаётся позади, дальше только звёзды. `DAY 124`. В окне появляется белая чаша на паутине из стержней, с золотым кружком на боку. Крупно: диск, бороздки. 1977 год: руки у микрофона, магнитофон, люди в студии смеются, кто-то целует кого-то в щёку. Аппарат проплывает мимо, её ладонь на стекле.
 
 **Слышно:** игла ложится на пластинку: дождь, собака, смех, поцелуй — и далёкий старый поезд, стук колёс. Он уходит. пауза 9 с
 
 ```text
-Day fifty-one's Neptune. And after that, there isn't anything on the map.
+Day fifty-one is Neptune. And after that, there isn't anything on the map.
 You tell her something that you've never told anyone. It's easy. You're eight billion miles away from anybody who'd repeat it. She thinks about it for a while, and then she tells you one back. Some days, neither of you talks at all. That turns out to be fine, too.
-And on day one hundred and twenty-four, there's something in the window.
+And on day one hundred and twenty-four, there's something in the window. I'll hold it still for you.
 It's small. It's got a white dish on it, like a hat. It left home in 1977, and it hasn't stopped since. It's called Voyager, and it's farther away than anything that people have ever made. It takes a whole day for its voice to get back.
-There's a record on the side of it, made of gold, in case it ever meets anybody. They tried to put down what it sounded like to live on Earth. So there's rain on it. There's a dog. There's somebody laughing. The hardest one to get was a kiss. They had to do that one over and over again.
+There's a golden record on the side of it, in case it ever meets anybody. They tried to put down what it sounded like to live on Earth. So there's rain on it. There's a dog. There's somebody laughing. The hardest one to get was a kiss. They had to do that one over and over again.
 And there's a train.
 That's true. You can look it up. It's out there in the dark, all by itself, with the sound of a train on it.
 You go past at ten million miles an hour. She's got her hand flat against the glass.
 "It's been going for fifty years," she says. "And it isn't ever going to get anywhere."
 ```
 
-### 13:24 · Both hands
+### 13:33 · Both hands
 
 **На экране:** Япония, север: снег по колено, деревянная будка, одна лампа. Огни поезда в метели, он замедляется — весь длинный состав ради одной маленькой фигуры с портфелем. Двери открываются, тёплый свет на снегу. Вагон: два силуэта поднимаются, две руки ложатся на красную ручку рядом. Рывок. Чай, карты, газета медленно отрываются от пола и плывут к передней стене.
 
@@ -230,14 +230,14 @@ You put your hand on the handle. She puts hers next to it.
 And very slowly, everything in the car changes its mind about which way is down.
 ```
 
-### 14:45 · Tuesday
+### 14:54 · Tuesday
 
 **На экране:** обратный путь коротко: Нептун, Сатурн, Марс — теперь оба у окна и смотрят. Колёса ловят рельс, чай снова наклоняется — в другую сторону. Мост, башня, платформа: замедляется, замедляется, и часы на ней видно целиком: `8:14`. Двери. Дождь. Кондуктор с блокнотиком. Две купюры. Два человека в пальто стоят, их обтекает толпа с зонтами. Она смотрит на часы, на тебя. Обрыв.
 
 **Слышно:** стук колёс, который замедляется весь эпизод — тот же, что в начале, задом наперёд. Долгий вздох тормозов. Дождь по крыше платформы. пауза 9 с
 
 ```text
-It takes you six hundred days, there and back.
+It takes you sixteen months, there and back.
 You finish the crossword. You make some more of your own. You find out what her boss was humming. And they all come back, one at a time. There's Neptune. There's Saturn. This time, you both look at Mars.
 Then there's a rail, and the wheels find it. Your coat's heavy. Your knees have got something to say about it. Your phone wakes up, and it's got four thousand messages. You turn it over.
 And on a Tuesday, at 8:14 in the morning, the train comes into your station. And it stops.
@@ -245,7 +245,7 @@ It really does stop. The doors open.
 It's raining. There's a man on the platform with a cap on, and he's got a little pad.
 "That'll be fifty dollars," he says.
 You split it.
-And you're standing there, the two of you, in your coats, and everybody's pushing past. You're six hundred days late for work. She's got the newspaper under her arm. She looks up at the clock. She looks at you.
+And you're standing there, the two of you, in your coats, and everybody's pushing past. You're sixteen months late for work. She's got the newspaper under her arm. She looks up at the clock. She looks at you.
 "Well," she says. "Same time tomorrow?"
 ```
 
@@ -261,7 +261,7 @@ And you're standing there, the two of you, in your coats, and everybody's pushin
 | 15:11 — вторая космическая скорость; 20:45 — Луна, мимо за 172 секунды | расчёт |
 | У Луны побывали 28 человек: 24 на «Аполлонах» и 4 на «Артемиде-2» | Википедия, List of people who have flown to the Moon |
 | В космосе тело в 70 кг давит на заднюю стену как 7 фунтов; ложка падает 1,5 м за 2,6 с | расчёт |
-| Дни: Марс 6, Юпитер 19, Сатурн 27, Нептун 51, «Вояджер-1» 124; домой — через 4,83 времени разгона: 27 → 130, 124 → 600 дней | расчёт |
+| Дни: Марс 6, Юпитер 19, Сатурн 27, Нептун 51, «Вояджер-1» 124; домой — вчетверо дольше, чем разгонялись: столько же тормозить, столько же разгоняться назад и столько же тормозить у дома; 27 → 108 дней, 124 → 495, это вторник; от Луны — к утру субботы | расчёт |
 | «Вояджер-1» в ноябре 2026 года ушёл на световой день от Земли | Википедия, Voyager 1 |
 | На золотой пластинке есть дождь, собака, смех, поцелуй и поезд; поцелуй дался труднее всего: пробы выходили то слишком тихими, то слишком громкими | NASA, Golden Record; Smithsonian Magazine |
 | Станция Кю-Сиратаки на Хоккайдо: последние годы ею пользовалась одна школьница, 1 марта 2016 года ехала последний раз, в конце месяца станцию закрыли | Википедия, Kyū-Shirataki Station |

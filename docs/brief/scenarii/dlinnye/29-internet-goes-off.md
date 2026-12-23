@@ -2,7 +2,7 @@
 
 **По-русски:** Интернет выключился. День 1 — день 365
 
-**Длинный 29** · **Длина:** 16:09 · **Слов по-английски:** 2062 · **Факты проверены:** 2026-12-23
+**Длинный 29** · **Длина:** 16:13 · **Слов по-английски:** 2070 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -75,10 +75,10 @@ By lunchtime, the cards don't work, and nobody's got any cash. The woman at the 
 "I know where you live," she says. "Pay me Friday."
 Then it's the food. A supermarket doesn't have a back room, not really. It's got a truck that comes in the night, and it's the internet that tells the truck what to bring. So on day three, the truck comes, and it's all mustard.
 If you picked the money, or the food, you were right, for about three weeks. Then somebody finds a man with a telephone and a list. He's seventy-four. He used to do the whole thing by himself, and he's thrilled.
-So that gets fixed. It's the other one that doesn't.
+So that gets fixed. It's the third one that doesn't. It's you.
 ```
 
-### 3:13 · How do you ask?
+### 3:15 · How do you ask?
 
 **На экране:** `DAY 2`. Зал пуст. Мальчик в капюшоне у стола, лица не видно, рука теребит ремень рюкзака; он читает табличку, оглядывается, наклоняется. Перебивка: синеватый свет экрана в тёмной комнате, пальцы печатают. Снова стол: он пишет шариковой ручкой на тыльной стороне ладони `6`. Кухня: яйцо в рюмке, желток течёт. Одна тарелка.
 
@@ -101,7 +101,7 @@ He writes it on the back of his hand. And the next day, he's there again.
 "It worked," he says.
 ```
 
-### 4:20 · Around the corner
+### 4:21 · Around the corner
 
 **На экране:** `DAY 4`. Двери распахнуты, очередь по ступеням, за угол, мимо банка; пар изо ртов, зонты, коляска, невеста с пятном на платье. Счётчик `160,000 QUESTIONS A SECOND`. Ящик: дуб, латунная рамка, карточки с почерком разных лет, пальцы бегут по ним. 1963 год: руки телефонистки, марка под лупой, трубка — и по ту сторону провода зал почты, мешки с письмами.
 
@@ -118,7 +118,7 @@ The librarian said that she couldn't tell them that, not quickly. Why didn't the
 "This is the post office," they said.
 ```
 
-### 5:57 · It's the belt
+### 5:58 · It's the belt
 
 **На экране:** `DAY 19`. Женщина у стола надувает щёки и трясёт руками, изображая машину; вся очередь слушает, склонив головы. За ней мужчина в рабочей куртке поднимает палец. Твой взгляд вдоль очереди, дверь, ступени, лица под снегом, руки: в муке, в масле, с нотной папкой, с пчелиной сеткой. Новый ящик, пустой; первая карточка, на ней не вопрос, а имя.
 
@@ -138,7 +138,7 @@ So you start another drawer. There aren't any answers in this one. There are onl
 By the end of the month, there are nine hundred of them.
 ```
 
-### 7:25 · The shovel
+### 7:26 · The shovel
 
 **На экране:** `DAY 60`. Морское дно в луче: чёрный кабель толщиной с черенок метлы лежит в иле, рядом краб. 2011 год: сухой склон, платок, лопата, медный блеск в земле. Удар. Перебивка: в чужом городе ночью гаснут экраны в окнах, один квартал за другим. Крыльцо, двое в плащах с блокнотом, старые руки на коленях; она пожимает плечами.
 
@@ -154,7 +154,7 @@ It's day sixty. Nobody's found the shovel, this time.
 But people have stopped asking you when it's coming back.
 ```
 
-### 8:37 · Texas
+### 8:38 · Texas
 
 **На экране:** `DAY 90`. Стена у двери вся в бумажках: рисунок серого кота, ноты, рецепты, стрелки ниточками от вопроса к ответу; под одной запиской четыре банки супа. К столу подходят двое мужчин, держат друг друга за рукава. Огромный атлас, два пальца, линейка. Один поднимает кулак, другой чешет затылок. Они идут к двери, на пороге поворачиваются.
 
@@ -173,7 +173,7 @@ They get as far as the door.
 "What about Spain?" says the second one.
 ```
 
-### 9:59 · The man in the green hat
+### 10:00 · The man in the green hat
 
 **На экране:** `DAY 112`. Каждое утро в десять: зелёная шляпа над краем стола, всегда один и тот же кадр, за окном меняется погода. Лебедь, глобус, корабль в книге. Он выходит и стоит на ступенях, никуда не идёт. Твоя рука берёт второй стул, скрип через весь зал, ставит рядом со своим. Шляпа ложится на ящик.
 
@@ -192,7 +192,7 @@ It turns out that he was on them for forty-one years. He takes off his hat. He p
 "And what if I don't know?"
 ```
 
-### 11:24 · Lo
+### 11:25 · Lo
 
 **На экране:** `DAY 200`. Мальчик без капюшона за телефоном, карандаш за ухом; очередь теперь сидит на стульях кружками, у каждого кружка свой разговор. 1969 год: ночь, комната с железным шкафом, один человек у клавиатуры, трубка у уха; на листе появляются две буквы: `LO`. Лампочки гаснут. Мальчик пишет эти две буквы на карточке.
 
@@ -209,7 +209,7 @@ So that's the first thing that the internet ever said. "Lo."
 "Like half of it," you say.
 ```
 
-### 12:41 · The card
+### 12:42 · The card
 
 **На экране:** `DAY 290`. Дождь, очереди нет, лампа. Из самого конца ящика — пожелтевшая карточка: на лицевой стороне точки вверх и вниз, как след птицы, и номер телефона; оборот пустой. Ты напеваешь. Бутерброд останавливается у рта. Он встаёт, снимает шляпу. Кухня из памяти: мыльные руки, окно, пар, девочка на табуретке. Палец набирает номер. Лицо мальчика, рука у рта. Телефонный провод под дождём.
 
@@ -231,7 +231,7 @@ It rings nine times.
 "Good afternoon," you say. "This is the library. We found your song."
 ```
 
-### 14:39 · 9:14 again
+### 14:40 · 9:14 again
 
 **На экране:** `DAY 365`. Утро, очередь за угол, как в четвёртый день, только все друг друга знают. Двое грузчиков с тележкой ждут у стены, шапки в руках. Часы `9:14`. Экран загорается, ещё, ещё, по залу бежит голубой свет, все головы опускаются разом. Людской отлив через двери. Пустые стулья кружками. Стол приподнят за один край. Мальчик: телефон светится, рука, карман. Он поднимает глаза на табличку. Обрыв.
 
@@ -240,11 +240,11 @@ It rings nine times.
 ```text
 It's been a year. They've sent two men, with a dolly, for the desk.
 There's a line. It goes out the door, and down the steps, and around the corner.
-And at 9:14, every single phone in the building goes off at once.
+And at 9:14, every single phone in the building starts buzzing at once.
 It sounds like a flock of birds getting up. Everybody looks down. And there it all is. It's just how they left it. Somebody laughs. Somebody says, "Oh, thank God."
 It takes about four minutes. They're very nice about it. Some of them wave. You've never seen a room get so empty.
 The man in the green hat's looking at his hands.
-And then there's the boy. He's standing right there in front of the desk, where he stood the first time. His pocket won't stop buzzing.
+And then there's the boy. He ought to be in school. He's standing right there in front of the desk, where he stood the first time. His pocket won't stop buzzing.
 "It's back," you tell him. "You can go and look it up."
 He takes it out. He looks at it for a while. The two men have picked up one end of the desk.
 He puts it back in his pocket.

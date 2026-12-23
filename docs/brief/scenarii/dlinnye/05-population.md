@@ -2,7 +2,7 @@
 
 **По-русски:** Людей всё больше и больше. Сколько места останется тебе?
 
-**Длинный 05** · **Длина:** 15:37 · **Слов по-английски:** 2054 · **Факты проверены:** 2026-12-23
+**Длинный 05** · **Длина:** 15:48 · **Слов по-английски:** 2079 · **Факты проверены:** 2026-12-23
 
 ## Паспорт
 
@@ -171,16 +171,17 @@ So we never ran out of bread. We never ran out of room. In the end, we'd cook ou
 
 ```text
 Stop. Take it all down. Floor by floor, wall by wall, all the way back to today.
-You're sitting in 12B. It's ninety-six square meters. And here's something you may have missed, because nobody rang a bell.
+That was the story where the line never bends. Here's the real one. It ends with a knock on the door of 12B, too.
+You're sitting in there now. It's ninety-six square meters. And there's something you may have missed, because nobody rang a bell.
 In 1974, there were four billion people on Earth. In 2022, there were eight. That was a doubling. You may have been around for the whole thing.
 It was probably the last one.
-Those three scientists weren't fools. Their line had fitted two thousand years. It was a beautiful line. They published it in 1960. And about three years later, for the first time, it began to bend.
+Those three scientists weren't fools. Their line fit two thousand years of people. It was a beautiful line. They published it in 1960. And about three years later, for the first time, it began to bend.
 Mostly, nobody ordered it. In nearly every country, for a hundred different reasons, people had fewer children than their parents did. Babies stopped dying. Girls stayed in school. You didn't need six more hands to bring in the harvest. That's really all it took. Think about it. How many did your great-grandmother have? How many did your mother?
 Today, the United Nations thinks we'll get to a bit over ten billion, sometime in the 2080s. And then there'll be fewer of us every year. That hasn't happened since the Black Death.
 One person in four already lives in a country where it's begun.
 ```
 
-### 12:23 · The village
+### 12:34 · The village
 
 **На экране:** горная дорога в тумане, река: мужчина с удочкой, семья на остановке, рабочие отдыхают у столба. Камера подходит ближе, никто не шевелится; швы на лицах, пуговицы вместо глаз, старые свитера. Женщина со спины шьёт у окна. Школа: пустой коридор, класс, за двумя партами — две куклы в детской одежде; на доске незаконченная строчка мелом.
 
@@ -188,7 +189,7 @@ One person in four already lives in a country where it's begun.
 
 ```text
 If you want to know what that looks like, there's a village in the mountains of Japan. It's called Nagoro.
-As you drive in, there's a man fishing in the river. There's a family waiting at the bus stop. Some workers are having a rest by the side of the road. You wave.
+As you drive in, there's a man fishing in the river. There's a family waiting at the bus stop. Some workers are taking a break by the side of the road. You wave.
 Nobody waves back.
 They're dolls. They're as big as people, and they're wearing people's clothes.
 About three hundred people used to live there. Twenty-something years ago, a woman came home to look after her father. She needed a scarecrow for the field. So she made one that looked like him. And the next morning, the neighbors walked past, and they said hello to it.
@@ -198,7 +199,7 @@ The school closed in 2012. It had two pupils left. Before they went, each of the
 They're still in there, at their desks, looking at the board.
 ```
 
-### 13:56 · 2090
+### 14:07 · 2090
 
 **На экране:** дверь `12B`. Стук. Два строителя, один с молотком на плече. Удар — и в стене дыра, из неё бьёт солнце. Пыль оседает: пустая светлая комната с окном, никого. Ты ходишь, шаги гулкие. Мимо проносится кто-то маленький, топает два круга, кричит в пустой угол, слушает эхо. Возвращается к косяку, встаёт спиной, поднимается на цыпочки. Рука берёт карандаш. Обрыв до того, как черта проведена.
 
@@ -208,7 +209,7 @@ They're still in there, at their desks, looking at the board.
 2090. One more time. 12B, and this one's real.
 There's a knock. It's two men. They're very polite. One of them's got a hammer over his shoulder.
 But they haven't come to put a wall up. It's the apartment next door. Nobody's asked for it in eleven years. So if you'd like it...
-It only takes them a morning. One of them says it's his fourth wall this week. He says it's a good job, this. People are always pleased to see you.
+It only takes them a morning. One of them says it's his fourth wall this week. He says it's a good job. People are always happy to see you.
 When the dust comes down, there's another room. It has a window. There's sunshine all over the floor.
 You walk around in it. Your steps sound different.
 That's a hundred and ninety-two square meters. Nobody in 12B has ever had so much space.
@@ -226,7 +227,7 @@ You pick up the pencil.
 | Что говорим | Опора |
 |---|---|
 | Пятница, 13 ноября 2026 года, «Doomsday» | von Foerster, Mora, Amiot, Science, 1960, том 132, с. 1291 |
-| Еды выращивают примерно на 10 млрд человек, около трети теряется, около трети зерна идёт скоту | ФАО; Holt-Giménez и др., 2012; Cassidy и др., 2013 |
+| Около трети еды теряется, около трети зерна идёт скоту; выращивают примерно на 10 млрд человек | ФАО; Holt-Giménez и др., 2012; Cassidy и др., 2013 |
 | 33 млрд человек — по 4 490 м² суши на каждого | наш расчёт: 149 млн км²; футбольное поле — 7 140 м² |
 | За всю историю родилось около 117 млрд человек | Population Reference Bureau, 2022 |
 | Коулун: 33 тысячи человек на 2,6 га, почти без солнца внизу, лампы в проулках, дантисты, уроки и отдых на крышах, лес антенн, снос с 1993 года | Википедия, Kowloon Walled City; Girard, Lambot, «City of Darkness» |

@@ -34,6 +34,7 @@
 | `docs\brief\tehnika.md` | устройство, свободные материалы, приёмы, звук |
 | `docs\brief\golos.md` | голос: модель, установка, подбор, запись |
 | `docs\brief\pasport-kanala.md` | канал: имя, обещание, запреты |
+| `docs\brief\oformlenie-kanala.md` | аватар и шапка канала: что в кадре, размеры, проверка |
 | `docs\research\obrazcy.md` | образцы: ролики и каналы, что берём у каждого |
 | `docs\research\ustrojstvo-hitov.md` | как построены тексты хитов на 20–47 млн |
 | `docs\research\zamery-zelva.md`, `rezhissura-zelva.md` | замеры ритма и правила камеры, откуда взяты нормы |

@@ -26,6 +26,7 @@
 | `docs\brief\01-everyone-vanished\zadanie.md` | задание на первый ролик: порядок работы, что сдать |
 | `docs\brief\01-everyone-vanished\scenarij.md` | сценарий: текст голоса и 27 кадров по словам |
 | `docs\brief\01-everyone-vanished\fakty.md` | на что опирается каждое утверждение |
+| `docs\brief\sleduyushchie-roliki.md` | ролики 4 и 5: концепция, динамика, текст голоса |
 | `docs\brief\scenarii\` | сценарии следующих роликов: 30 коротких и 30 длинных, порядок выпуска, произношение имён |
 | `docs\brief\uderzhanie.md` | как держать внимание: десять законов и нормы |
 | `docs\brief\kino.md` | каким обязан быть кадр: герои, кадр-город, оператор, воздух, плавность, 27 кадров |

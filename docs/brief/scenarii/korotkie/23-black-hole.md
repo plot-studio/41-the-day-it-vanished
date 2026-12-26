@@ -1,5 +1,7 @@
 # Короткий 23 · What If a Black Hole Passed Through Our Solar System?
 
+Голос и кадры заменены 2026-12-26: снимать по `docs/brief/sleduyushchie-roliki.md`, ролик 5.
+
 | | |
 |---|---|
 | Лестница | планеты — от Нептуна к Земле |

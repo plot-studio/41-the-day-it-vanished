@@ -23,7 +23,7 @@
 
 *Аккаунт Google — это ваша почта Gmail и пароль от неё. С ним же вы заходите на YouTube.*
 
-[<kbd> <br> Войти в Google <br> </kbd>](https://accounts.google.com)
+<a href="https://accounts.google.com"><img src="knopki/01.svg" height="48" alt="Войти в Google"></a>
 
 - Аккаунт есть → войти в тот, которым пользуетесь каждый день. Новая почта не нужна
 - Аккаунта нет → «Создать аккаунт» → «Для личного использования» → заполнить свои настоящие данные
@@ -32,7 +32,7 @@
 
 *Чтобы канал не украли и чтобы вы сами не потеряли доступ.*
 
-[<kbd> <br> Открыть безопасность аккаунта <br> </kbd>](https://myaccount.google.com/security)
+<a href="https://myaccount.google.com/security"><img src="knopki/02.svg" height="48" alt="Открыть безопасность аккаунта"></a>
 
 - «Двухэтапная аутентификация» → включить. Теперь одного пароля для входа мало, нужен ещё ваш телефон
 - «Резервные коды» → переписать на бумагу. Они пустят в аккаунт, если телефон потерян
@@ -41,7 +41,7 @@
 
 *Именно на этой странице: тогда у канала будет своё имя и им смогут управлять несколько человек. Старый канал останется как был.*
 
-[<kbd> <br> Открыть список каналов <br> </kbd>](https://www.youtube.com/channel_switcher)
+<a href="https://www.youtube.com/channel_switcher"><img src="knopki/03.svg" height="48" alt="Открыть список каналов"></a>
 
 - Нажать «Создать канал»
 - Вставить название и псевдоним. Псевдоним — это адрес канала
@@ -69,7 +69,7 @@ The Impossible Day
 
 *Откроет свои обложки и видео длиннее 15 минут.*
 
-[<kbd> <br> Открыть подтверждение телефона <br> </kbd>](https://www.youtube.com/verify)
+<a href="https://www.youtube.com/verify"><img src="knopki/04.svg" height="48" alt="Открыть подтверждение телефона"></a>
 
 - Нажать на своё фото справа вверху → «Сменить аккаунт» → The Impossible Day
 - Выбрать страну → ввести номер → ввести код из СМС
@@ -79,7 +79,7 @@ The Impossible Day
 
 *Страна, где вы живёте. Нужна, чтобы канал потом зарабатывал.*
 
-[<kbd> <br> Открыть Творческую студию <br> </kbd>](https://studio.youtube.com)
+<a href="https://studio.youtube.com"><img src="knopki/05.svg" height="48" alt="Открыть Творческую студию"></a>
 
 - Слева внизу «Настройки» → «Канал» → «Основная информация» → «Страна проживания» → Молдова → «Сохранить»
 
@@ -87,7 +87,7 @@ The Impossible Day
 
 *Скачать две картинки и поставить их вместе с описанием.*
 
-[<kbd> <br> Открыть Творческую студию <br> </kbd>](https://studio.youtube.com)
+<a href="https://studio.youtube.com"><img src="knopki/05.svg" height="48" alt="Открыть Творческую студию"></a>
 
 - Слева «Настройка канала» → «Профиль»
 - «Фото профиля» → загрузить avatar.png
@@ -99,13 +99,13 @@ The Impossible Day
 
 <img src="avatar.png" height="180" alt="Фото профиля">
 
-[<kbd> <br> ⬇ Скачать avatar.png <br> </kbd>](avatar.png?raw=true)
+<a href="avatar.png?raw=true"><img src="knopki/06.svg" height="48" alt="Скачать avatar.png"></a>
 
 **Баннер**
 
 <img src="shapka.jpg" height="180" alt="Баннер">
 
-[<kbd> <br> ⬇ Скачать shapka.jpg <br> </kbd>](shapka.jpg?raw=true)
+<a href="shapka.jpg?raw=true"><img src="knopki/07.svg" height="48" alt="Скачать shapka.jpg"></a>
 
 **Описание**
 
@@ -125,13 +125,13 @@ The day is made up. The science is real.
 
 *Файл 01-sun-out.mp4 сохранится в папку «Загрузки». Он большой, 337 МБ: подождать, пока докачается.*
 
-[<kbd> <br> ⬇ Скачать первый ролик <br> </kbd>](https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/01-sun-out.mp4)
+<a href="https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/01-sun-out.mp4"><img src="knopki/08.svg" height="48" alt="Скачать первый ролик"></a>
 
 ### 2. Загрузить на YouTube
 
 *Ролик вертикальный и короче трёх минут, поэтому YouTube сам поместит его в Shorts.*
 
-[<kbd> <br> Открыть Творческую студию <br> </kbd>](https://studio.youtube.com)
+<a href="https://studio.youtube.com"><img src="knopki/05.svg" height="48" alt="Открыть Творческую студию"></a>
 
 - Нажать на своё фото справа вверху → «Сменить аккаунт» → The Impossible Day
 - Справа вверху «Создать» → «Добавить видео» → выбрать 01-sun-out.mp4 в папке «Загрузки»
@@ -206,13 +206,13 @@ You have 8 minutes, and you’re the only one who knows. What do you do?
 
 *Файл 02-humans-gone.mp4 сохранится в папку «Загрузки». Он большой, 494 МБ: подождать, пока докачается.*
 
-[<kbd> <br> ⬇ Скачать второй ролик <br> </kbd>](https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/02-humans-gone.mp4)
+<a href="https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/02-humans-gone.mp4"><img src="knopki/09.svg" height="48" alt="Скачать второй ролик"></a>
 
 ### 2. Загрузить на YouTube
 
 *Ролик вертикальный и короче трёх минут, поэтому YouTube сам поместит его в Shorts.*
 
-[<kbd> <br> Открыть Творческую студию <br> </kbd>](https://studio.youtube.com)
+<a href="https://studio.youtube.com"><img src="knopki/05.svg" height="48" alt="Открыть Творческую студию"></a>
 
 - Нажать на своё фото справа вверху → «Сменить аккаунт» → The Impossible Day
 - Справа вверху «Создать» → «Добавить видео» → выбрать 02-humans-gone.mp4 в папке «Загрузки»
@@ -289,13 +289,13 @@ You get to add one message to the Golden Record. What do you say?
 
 *Файл 03-earth-stops.mp4 сохранится в папку «Загрузки». Он большой, 316 МБ: подождать, пока докачается.*
 
-[<kbd> <br> ⬇ Скачать третий ролик <br> </kbd>](https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/03-earth-stops.mp4)
+<a href="https://github.com/plot-studio/41-the-day-it-vanished/releases/download/v1.0/03-earth-stops.mp4"><img src="knopki/10.svg" height="48" alt="Скачать третий ролик"></a>
 
 ### 2. Загрузить на YouTube
 
 *Ролик вертикальный и короче трёх минут, поэтому YouTube сам поместит его в Shorts.*
 
-[<kbd> <br> Открыть Творческую студию <br> </kbd>](https://studio.youtube.com)
+<a href="https://studio.youtube.com"><img src="knopki/05.svg" height="48" alt="Открыть Творческую студию"></a>
 
 - Нажать на своё фото справа вверху → «Сменить аккаунт» → The Impossible Day
 - Справа вверху «Создать» → «Добавить видео» → выбрать 03-earth-stops.mp4 в папке «Загрузки»
